@@ -1,0 +1,1146 @@
+{
+ "answers": {
+  "https://api.github.com/repos/pallets/click": {
+   "body": {
+    "archived": false,
+    "created_at": "2014-04-24T09:52:19Z",
+    "default_branch": "main",
+    "fork": false,
+    "full_name": "pallets/click",
+    "has_pull_requests": true,
+    "html_url": "https://github.com/pallets/click",
+    "id": 19103692,
+    "mirror_url": null,
+    "name": "click",
+    "pull_request_creation_policy": "collaborators_only",
+    "updated_at": "2026-12-22T01:32:21Z",
+    "url": "https://api.github.com/repos/pallets/click"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/pallets/click/commits?path=CHANGES.md&per_page=10&sha=656c391b60c93f2cb052967f7e9c66a8d678900d": {
+   "body": [
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Add pr to changelog."
+     },
+     "html_url": "https://github.com/pallets/click/commit/e283178caea06b0cd36c3b57a6f5387c07d43ad3",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/b55b5e23b195bd63c63610333f8fe16fa5b71791",
+       "sha": "b55b5e23b195bd63c63610333f8fe16fa5b71791",
+       "url": "https://api.github.com/repos/pallets/click/commits/b55b5e23b195bd63c63610333f8fe16fa5b71791"
+      }
+     ],
+     "sha": "e283178caea06b0cd36c3b57a6f5387c07d43ad3",
+     "url": "https://api.github.com/repos/pallets/click/commits/e283178caea06b0cd36c3b57a6f5387c07d43ad3"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Remove more deprecated functionality\n\n- click.utils.LazyFile\n- click.utils.KeepOpenFile\n- click.utils.make_default_short_help\n- click.utils.PacifyFlushWrapper\n- click.utils.safecall\n- Parameter.human_readable_name\n- CliRunner.isolated_filesystem"
+     },
+     "html_url": "https://github.com/pallets/click/commit/b55b5e23b195bd63c63610333f8fe16fa5b71791",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/4b302e62fd7b8bb3904209876d4ad3938172c87e",
+       "sha": "4b302e62fd7b8bb3904209876d4ad3938172c87e",
+       "url": "https://api.github.com/repos/pallets/click/commits/4b302e62fd7b8bb3904209876d4ad3938172c87e"
+      }
+     ],
+     "sha": "b55b5e23b195bd63c63610333f8fe16fa5b71791",
+     "url": "https://api.github.com/repos/pallets/click/commits/b55b5e23b195bd63c63610333f8fe16fa5b71791"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Remove BaseCommand, MultiCommand, get_binary_stream, get_text_stream."
+     },
+     "html_url": "https://github.com/pallets/click/commit/4b302e62fd7b8bb3904209876d4ad3938172c87e",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+       "sha": "4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+       "url": "https://api.github.com/repos/pallets/click/commits/4f776f287abe8ccccad8085ecfd8e1dbf33466f0"
+      }
+     ],
+     "sha": "4b302e62fd7b8bb3904209876d4ad3938172c87e",
+     "url": "https://api.github.com/repos/pallets/click/commits/4b302e62fd7b8bb3904209876d4ad3938172c87e"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Apply patches, add tests, fix typos to get branch to mergeable state\n\n- Note _base_utils use for unwinding core.py circular imports.\n- Remove empty _parser.py and note better parse error messages.\n- Test negative integers as option values.\n- Note Context.protected_args is removed.\n- Restore invalid start character error for option names.\n- Test suggestions with token_normalize_func.\n- Suggest names using the normalized token, show the typed token.\n- Raise error when option declared more than once.\n- Deprecate Parameter.consume_value.\n- Hide handle_parse_result implementation.\n- Ensure _consume_value only gets list for multiple.\n- Restore shell completion action to pre parser rewrite.\n- Disallow optional arguments before variadatics unless both are optional.\n- Update CHANGES.md\n- Apply patch to use old parser behavior for arguments after variadic."
+     },
+     "html_url": "https://github.com/pallets/click/commit/7a81527cb44fad28614e214b9c1089a6b0757659",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4",
+       "sha": "1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4",
+       "url": "https://api.github.com/repos/pallets/click/commits/1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4"
+      }
+     ],
+     "sha": "7a81527cb44fad28614e214b9c1089a6b0757659",
+     "url": "https://api.github.com/repos/pallets/click/commits/7a81527cb44fad28614e214b9c1089a6b0757659"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge branch 'main' into parser-rewrite-2"
+     },
+     "html_url": "https://github.com/pallets/click/commit/51054b8472203ddb65c607945d007344be1301d8",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/73686c28ffb3e9b03fd945137052fea924e69770",
+       "sha": "73686c28ffb3e9b03fd945137052fea924e69770",
+       "url": "https://api.github.com/repos/pallets/click/commits/73686c28ffb3e9b03fd945137052fea924e69770"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44",
+       "sha": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+       "url": "https://api.github.com/repos/pallets/click/commits/08b803cf32ceb2ae6a772c62d5da42757a897d44"
+      }
+     ],
+     "sha": "51054b8472203ddb65c607945d007344be1301d8",
+     "url": "https://api.github.com/repos/pallets/click/commits/51054b8472203ddb65c607945d007344be1301d8"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Remove parser deprecations. Make split_arg_string public."
+     },
+     "html_url": "https://github.com/pallets/click/commit/23c6b93077936e08d82f69a65d78deb274e1d6b1",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/7e2545f4d99bf0233020e6e1c04d2f4e2f46b259",
+       "sha": "7e2545f4d99bf0233020e6e1c04d2f4e2f46b259",
+       "url": "https://api.github.com/repos/pallets/click/commits/7e2545f4d99bf0233020e6e1c04d2f4e2f46b259"
+      }
+     ],
+     "sha": "23c6b93077936e08d82f69a65d78deb274e1d6b1",
+     "url": "https://api.github.com/repos/pallets/click/commits/23c6b93077936e08d82f69a65d78deb274e1d6b1"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Fix name clash after normalization such that name becomes unreachable"
+     },
+     "html_url": "https://github.com/pallets/click/commit/7e2545f4d99bf0233020e6e1c04d2f4e2f46b259",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/6ca1f700e9d8c79517b04f6b004d92f6271c9183",
+       "sha": "6ca1f700e9d8c79517b04f6b004d92f6271c9183",
+       "url": "https://api.github.com/repos/pallets/click/commits/6ca1f700e9d8c79517b04f6b004d92f6271c9183"
+      }
+     ],
+     "sha": "7e2545f4d99bf0233020e6e1c04d2f4e2f46b259",
+     "url": "https://api.github.com/repos/pallets/click/commits/7e2545f4d99bf0233020e6e1c04d2f4e2f46b259"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Rip out old parser."
+     },
+     "html_url": "https://github.com/pallets/click/commit/50b6889be925ae4959814d09749f7fcdfaa9a1ff",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/af64958a2847c4c0a696af79afcc7d4d7b6136f6",
+       "sha": "af64958a2847c4c0a696af79afcc7d4d7b6136f6",
+       "url": "https://api.github.com/repos/pallets/click/commits/af64958a2847c4c0a696af79afcc7d4d7b6136f6"
+      }
+     ],
+     "sha": "50b6889be925ae4959814d09749f7fcdfaa9a1ff",
+     "url": "https://api.github.com/repos/pallets/click/commits/50b6889be925ae4959814d09749f7fcdfaa9a1ff"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Drop `Sentinel.__copy__` and `__deepcopy__`, test its `object()` values"
+     },
+     "html_url": "https://github.com/pallets/click/commit/34e513b402804d0ab489b586ab3d7eb90a261bda",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/884772088134d701385458a99bb6da0a5bb80d42",
+       "sha": "884772088134d701385458a99bb6da0a5bb80d42",
+       "url": "https://api.github.com/repos/pallets/click/commits/884772088134d701385458a99bb6da0a5bb80d42"
+      }
+     ],
+     "sha": "34e513b402804d0ab489b586ab3d7eb90a261bda",
+     "url": "https://api.github.com/repos/pallets/click/commits/34e513b402804d0ab489b586ab3d7eb90a261bda"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Drop support for Python 3.10 (#3920)"
+     },
+     "html_url": "https://github.com/pallets/click/commit/e38188e9e205005d5af5f9e59df51904c984586a",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/8d0cd41bb5c36b792cc3a22d2c668472b8b9b079",
+       "sha": "8d0cd41bb5c36b792cc3a22d2c668472b8b9b079",
+       "url": "https://api.github.com/repos/pallets/click/commits/8d0cd41bb5c36b792cc3a22d2c668472b8b9b079"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/a2b9b2f29580aa253fdbc210718f047a1e98b916",
+       "sha": "a2b9b2f29580aa253fdbc210718f047a1e98b916",
+       "url": "https://api.github.com/repos/pallets/click/commits/a2b9b2f29580aa253fdbc210718f047a1e98b916"
+      }
+     ],
+     "sha": "e38188e9e205005d5af5f9e59df51904c984586a",
+     "url": "https://api.github.com/repos/pallets/click/commits/e38188e9e205005d5af5f9e59df51904c984586a"
+    }
+   ],
+   "headers": {
+    "link": "<https://api.github.com/repositories/19103692/commits?path=CHANGES.md&per_page=10&sha=656c391b60c93f2cb052967f7e9c66a8d678900d&page=2>; rel=\"next\", <https://api.github.com/repositories/19103692/commits?path=CHANGES.md&per_page=10&sha=656c391b60c93f2cb052967f7e9c66a8d678900d&page=7>; rel=\"last\""
+   },
+   "status": 200
+  },
+  "https://api.github.com/repos/pallets/click/commits?per_page=30&sha=656c391b60c93f2cb052967f7e9c66a8d678900d": {
+   "body": [
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Remove deprecations 9.0 (#3929)"
+     },
+     "html_url": "https://github.com/pallets/click/commit/656c391b60c93f2cb052967f7e9c66a8d678900d",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+       "sha": "4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+       "url": "https://api.github.com/repos/pallets/click/commits/4f776f287abe8ccccad8085ecfd8e1dbf33466f0"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/e283178caea06b0cd36c3b57a6f5387c07d43ad3",
+       "sha": "e283178caea06b0cd36c3b57a6f5387c07d43ad3",
+       "url": "https://api.github.com/repos/pallets/click/commits/e283178caea06b0cd36c3b57a6f5387c07d43ad3"
+      }
+     ],
+     "sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+     "url": "https://api.github.com/repos/pallets/click/commits/656c391b60c93f2cb052967f7e9c66a8d678900d"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Add pr to changelog."
+     },
+     "html_url": "https://github.com/pallets/click/commit/e283178caea06b0cd36c3b57a6f5387c07d43ad3",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/b55b5e23b195bd63c63610333f8fe16fa5b71791",
+       "sha": "b55b5e23b195bd63c63610333f8fe16fa5b71791",
+       "url": "https://api.github.com/repos/pallets/click/commits/b55b5e23b195bd63c63610333f8fe16fa5b71791"
+      }
+     ],
+     "sha": "e283178caea06b0cd36c3b57a6f5387c07d43ad3",
+     "url": "https://api.github.com/repos/pallets/click/commits/e283178caea06b0cd36c3b57a6f5387c07d43ad3"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Remove more deprecated functionality\n\n- click.utils.LazyFile\n- click.utils.KeepOpenFile\n- click.utils.make_default_short_help\n- click.utils.PacifyFlushWrapper\n- click.utils.safecall\n- Parameter.human_readable_name\n- CliRunner.isolated_filesystem"
+     },
+     "html_url": "https://github.com/pallets/click/commit/b55b5e23b195bd63c63610333f8fe16fa5b71791",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/4b302e62fd7b8bb3904209876d4ad3938172c87e",
+       "sha": "4b302e62fd7b8bb3904209876d4ad3938172c87e",
+       "url": "https://api.github.com/repos/pallets/click/commits/4b302e62fd7b8bb3904209876d4ad3938172c87e"
+      }
+     ],
+     "sha": "b55b5e23b195bd63c63610333f8fe16fa5b71791",
+     "url": "https://api.github.com/repos/pallets/click/commits/b55b5e23b195bd63c63610333f8fe16fa5b71791"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Remove BaseCommand, MultiCommand, get_binary_stream, get_text_stream."
+     },
+     "html_url": "https://github.com/pallets/click/commit/4b302e62fd7b8bb3904209876d4ad3938172c87e",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+       "sha": "4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+       "url": "https://api.github.com/repos/pallets/click/commits/4f776f287abe8ccccad8085ecfd8e1dbf33466f0"
+      }
+     ],
+     "sha": "4b302e62fd7b8bb3904209876d4ad3938172c87e",
+     "url": "https://api.github.com/repos/pallets/click/commits/4b302e62fd7b8bb3904209876d4ad3938172c87e"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Parser rewrite 2 (#3924)"
+     },
+     "html_url": "https://github.com/pallets/click/commit/4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44",
+       "sha": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+       "url": "https://api.github.com/repos/pallets/click/commits/08b803cf32ceb2ae6a772c62d5da42757a897d44"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/7a81527cb44fad28614e214b9c1089a6b0757659",
+       "sha": "7a81527cb44fad28614e214b9c1089a6b0757659",
+       "url": "https://api.github.com/repos/pallets/click/commits/7a81527cb44fad28614e214b9c1089a6b0757659"
+      }
+     ],
+     "sha": "4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+     "url": "https://api.github.com/repos/pallets/click/commits/4f776f287abe8ccccad8085ecfd8e1dbf33466f0"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Apply patches, add tests, fix typos to get branch to mergeable state\n\n- Note _base_utils use for unwinding core.py circular imports.\n- Remove empty _parser.py and note better parse error messages.\n- Test negative integers as option values.\n- Note Context.protected_args is removed.\n- Restore invalid start character error for option names.\n- Test suggestions with token_normalize_func.\n- Suggest names using the normalized token, show the typed token.\n- Raise error when option declared more than once.\n- Deprecate Parameter.consume_value.\n- Hide handle_parse_result implementation.\n- Ensure _consume_value only gets list for multiple.\n- Restore shell completion action to pre parser rewrite.\n- Disallow optional arguments before variadatics unless both are optional.\n- Update CHANGES.md\n- Apply patch to use old parser behavior for arguments after variadic."
+     },
+     "html_url": "https://github.com/pallets/click/commit/7a81527cb44fad28614e214b9c1089a6b0757659",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4",
+       "sha": "1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4",
+       "url": "https://api.github.com/repos/pallets/click/commits/1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4"
+      }
+     ],
+     "sha": "7a81527cb44fad28614e214b9c1089a6b0757659",
+     "url": "https://api.github.com/repos/pallets/click/commits/7a81527cb44fad28614e214b9c1089a6b0757659"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Move methods to invocation order."
+     },
+     "html_url": "https://github.com/pallets/click/commit/1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/0ba0f958969076b1c7bff3dc7a3bbb27007d3762",
+       "sha": "0ba0f958969076b1c7bff3dc7a3bbb27007d3762",
+       "url": "https://api.github.com/repos/pallets/click/commits/0ba0f958969076b1c7bff3dc7a3bbb27007d3762"
+      }
+     ],
+     "sha": "1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4",
+     "url": "https://api.github.com/repos/pallets/click/commits/1ef22c0d2d94b7d52c0d17a80f09ee2e0a85e8f4"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Factor into _scan_tokens."
+     },
+     "html_url": "https://github.com/pallets/click/commit/0ba0f958969076b1c7bff3dc7a3bbb27007d3762",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/4e32cda76eaf0026f58cf70d060a255ebd486e0a",
+       "sha": "4e32cda76eaf0026f58cf70d060a255ebd486e0a",
+       "url": "https://api.github.com/repos/pallets/click/commits/4e32cda76eaf0026f58cf70d060a255ebd486e0a"
+      }
+     ],
+     "sha": "0ba0f958969076b1c7bff3dc7a3bbb27007d3762",
+     "url": "https://api.github.com/repos/pallets/click/commits/0ba0f958969076b1c7bff3dc7a3bbb27007d3762"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Use dataclass for tables."
+     },
+     "html_url": "https://github.com/pallets/click/commit/4e32cda76eaf0026f58cf70d060a255ebd486e0a",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/0fde8db332b13ea7e9218d895b70ea16ce301930",
+       "sha": "0fde8db332b13ea7e9218d895b70ea16ce301930",
+       "url": "https://api.github.com/repos/pallets/click/commits/0fde8db332b13ea7e9218d895b70ea16ce301930"
+      }
+     ],
+     "sha": "4e32cda76eaf0026f58cf70d060a255ebd486e0a",
+     "url": "https://api.github.com/repos/pallets/click/commits/4e32cda76eaf0026f58cf70d060a255ebd486e0a"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Factor out assign_args."
+     },
+     "html_url": "https://github.com/pallets/click/commit/0fde8db332b13ea7e9218d895b70ea16ce301930",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/c12397bcc06f923e45b1779031ea91365f07b19e",
+       "sha": "c12397bcc06f923e45b1779031ea91365f07b19e",
+       "url": "https://api.github.com/repos/pallets/click/commits/c12397bcc06f923e45b1779031ea91365f07b19e"
+      }
+     ],
+     "sha": "0fde8db332b13ea7e9218d895b70ea16ce301930",
+     "url": "https://api.github.com/repos/pallets/click/commits/0fde8db332b13ea7e9218d895b70ea16ce301930"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Convert _build_opt_tables to static method."
+     },
+     "html_url": "https://github.com/pallets/click/commit/c12397bcc06f923e45b1779031ea91365f07b19e",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/e08755d07896d9f1bb3841ed1912add26168c56b",
+       "sha": "e08755d07896d9f1bb3841ed1912add26168c56b",
+       "url": "https://api.github.com/repos/pallets/click/commits/e08755d07896d9f1bb3841ed1912add26168c56b"
+      }
+     ],
+     "sha": "c12397bcc06f923e45b1779031ea91365f07b19e",
+     "url": "https://api.github.com/repos/pallets/click/commits/c12397bcc06f923e45b1779031ea91365f07b19e"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Factor build opt tables into method."
+     },
+     "html_url": "https://github.com/pallets/click/commit/e08755d07896d9f1bb3841ed1912add26168c56b",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/733b6f7c948d4fce0850e67a7c50943f99abe21c",
+       "sha": "733b6f7c948d4fce0850e67a7c50943f99abe21c",
+       "url": "https://api.github.com/repos/pallets/click/commits/733b6f7c948d4fce0850e67a7c50943f99abe21c"
+      }
+     ],
+     "sha": "e08755d07896d9f1bb3841ed1912add26168c56b",
+     "url": "https://api.github.com/repos/pallets/click/commits/e08755d07896d9f1bb3841ed1912add26168c56b"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Make parse args private."
+     },
+     "html_url": "https://github.com/pallets/click/commit/733b6f7c948d4fce0850e67a7c50943f99abe21c",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/5fa30a17220f50dee33f5d3d3319376cfa7222a2",
+       "sha": "5fa30a17220f50dee33f5d3d3319376cfa7222a2",
+       "url": "https://api.github.com/repos/pallets/click/commits/5fa30a17220f50dee33f5d3d3319376cfa7222a2"
+      }
+     ],
+     "sha": "733b6f7c948d4fce0850e67a7c50943f99abe21c",
+     "url": "https://api.github.com/repos/pallets/click/commits/733b6f7c948d4fce0850e67a7c50943f99abe21c"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Unwind factor into own function due to circular imports."
+     },
+     "html_url": "https://github.com/pallets/click/commit/5fa30a17220f50dee33f5d3d3319376cfa7222a2",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/9016a2b6766da05538b22f44ca3d82b863024676",
+       "sha": "9016a2b6766da05538b22f44ca3d82b863024676",
+       "url": "https://api.github.com/repos/pallets/click/commits/9016a2b6766da05538b22f44ca3d82b863024676"
+      }
+     ],
+     "sha": "5fa30a17220f50dee33f5d3d3319376cfa7222a2",
+     "url": "https://api.github.com/repos/pallets/click/commits/5fa30a17220f50dee33f5d3d3319376cfa7222a2"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Factor command parser into function. Unwind circular imports a bit."
+     },
+     "html_url": "https://github.com/pallets/click/commit/9016a2b6766da05538b22f44ca3d82b863024676",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/d77c32b28743b93111a2835133605d4a2abfe949",
+       "sha": "d77c32b28743b93111a2835133605d4a2abfe949",
+       "url": "https://api.github.com/repos/pallets/click/commits/d77c32b28743b93111a2835133605d4a2abfe949"
+      }
+     ],
+     "sha": "9016a2b6766da05538b22f44ca3d82b863024676",
+     "url": "https://api.github.com/repos/pallets/click/commits/9016a2b6766da05538b22f44ca3d82b863024676"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Move parser to _parser."
+     },
+     "html_url": "https://github.com/pallets/click/commit/d77c32b28743b93111a2835133605d4a2abfe949",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/51054b8472203ddb65c607945d007344be1301d8",
+       "sha": "51054b8472203ddb65c607945d007344be1301d8",
+       "url": "https://api.github.com/repos/pallets/click/commits/51054b8472203ddb65c607945d007344be1301d8"
+      }
+     ],
+     "sha": "d77c32b28743b93111a2835133605d4a2abfe949",
+     "url": "https://api.github.com/repos/pallets/click/commits/d77c32b28743b93111a2835133605d4a2abfe949"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge branch 'main' into parser-rewrite-2"
+     },
+     "html_url": "https://github.com/pallets/click/commit/51054b8472203ddb65c607945d007344be1301d8",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/73686c28ffb3e9b03fd945137052fea924e69770",
+       "sha": "73686c28ffb3e9b03fd945137052fea924e69770",
+       "url": "https://api.github.com/repos/pallets/click/commits/73686c28ffb3e9b03fd945137052fea924e69770"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44",
+       "sha": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+       "url": "https://api.github.com/repos/pallets/click/commits/08b803cf32ceb2ae6a772c62d5da42757a897d44"
+      }
+     ],
+     "sha": "51054b8472203ddb65c607945d007344be1301d8",
+     "url": "https://api.github.com/repos/pallets/click/commits/51054b8472203ddb65c607945d007344be1301d8"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Upgrade to 3.11 plus."
+     },
+     "html_url": "https://github.com/pallets/click/commit/73686c28ffb3e9b03fd945137052fea924e69770",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/23c6b93077936e08d82f69a65d78deb274e1d6b1",
+       "sha": "23c6b93077936e08d82f69a65d78deb274e1d6b1",
+       "url": "https://api.github.com/repos/pallets/click/commits/23c6b93077936e08d82f69a65d78deb274e1d6b1"
+      }
+     ],
+     "sha": "73686c28ffb3e9b03fd945137052fea924e69770",
+     "url": "https://api.github.com/repos/pallets/click/commits/73686c28ffb3e9b03fd945137052fea924e69770"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Remove parser deprecations. Make split_arg_string public."
+     },
+     "html_url": "https://github.com/pallets/click/commit/23c6b93077936e08d82f69a65d78deb274e1d6b1",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/7e2545f4d99bf0233020e6e1c04d2f4e2f46b259",
+       "sha": "7e2545f4d99bf0233020e6e1c04d2f4e2f46b259",
+       "url": "https://api.github.com/repos/pallets/click/commits/7e2545f4d99bf0233020e6e1c04d2f4e2f46b259"
+      }
+     ],
+     "sha": "23c6b93077936e08d82f69a65d78deb274e1d6b1",
+     "url": "https://api.github.com/repos/pallets/click/commits/23c6b93077936e08d82f69a65d78deb274e1d6b1"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Fix name clash after normalization such that name becomes unreachable"
+     },
+     "html_url": "https://github.com/pallets/click/commit/7e2545f4d99bf0233020e6e1c04d2f4e2f46b259",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/6ca1f700e9d8c79517b04f6b004d92f6271c9183",
+       "sha": "6ca1f700e9d8c79517b04f6b004d92f6271c9183",
+       "url": "https://api.github.com/repos/pallets/click/commits/6ca1f700e9d8c79517b04f6b004d92f6271c9183"
+      }
+     ],
+     "sha": "7e2545f4d99bf0233020e6e1c04d2f4e2f46b259",
+     "url": "https://api.github.com/repos/pallets/click/commits/7e2545f4d99bf0233020e6e1c04d2f4e2f46b259"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Add test cases to cover corner cases."
+     },
+     "html_url": "https://github.com/pallets/click/commit/6ca1f700e9d8c79517b04f6b004d92f6271c9183",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/50b6889be925ae4959814d09749f7fcdfaa9a1ff",
+       "sha": "50b6889be925ae4959814d09749f7fcdfaa9a1ff",
+       "url": "https://api.github.com/repos/pallets/click/commits/50b6889be925ae4959814d09749f7fcdfaa9a1ff"
+      }
+     ],
+     "sha": "6ca1f700e9d8c79517b04f6b004d92f6271c9183",
+     "url": "https://api.github.com/repos/pallets/click/commits/6ca1f700e9d8c79517b04f6b004d92f6271c9183"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Rip out old parser."
+     },
+     "html_url": "https://github.com/pallets/click/commit/50b6889be925ae4959814d09749f7fcdfaa9a1ff",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/af64958a2847c4c0a696af79afcc7d4d7b6136f6",
+       "sha": "af64958a2847c4c0a696af79afcc7d4d7b6136f6",
+       "url": "https://api.github.com/repos/pallets/click/commits/af64958a2847c4c0a696af79afcc7d4d7b6136f6"
+      }
+     ],
+     "sha": "50b6889be925ae4959814d09749f7fcdfaa9a1ff",
+     "url": "https://api.github.com/repos/pallets/click/commits/50b6889be925ae4959814d09749f7fcdfaa9a1ff"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Python 3.11 cleanups (#3921)"
+     },
+     "html_url": "https://github.com/pallets/click/commit/08b803cf32ceb2ae6a772c62d5da42757a897d44",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/e38188e9e205005d5af5f9e59df51904c984586a",
+       "sha": "e38188e9e205005d5af5f9e59df51904c984586a",
+       "url": "https://api.github.com/repos/pallets/click/commits/e38188e9e205005d5af5f9e59df51904c984586a"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/34e513b402804d0ab489b586ab3d7eb90a261bda",
+       "sha": "34e513b402804d0ab489b586ab3d7eb90a261bda",
+       "url": "https://api.github.com/repos/pallets/click/commits/34e513b402804d0ab489b586ab3d7eb90a261bda"
+      }
+     ],
+     "sha": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+     "url": "https://api.github.com/repos/pallets/click/commits/08b803cf32ceb2ae6a772c62d5da42757a897d44"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Drop `Sentinel.__copy__` and `__deepcopy__`, test its `object()` values"
+     },
+     "html_url": "https://github.com/pallets/click/commit/34e513b402804d0ab489b586ab3d7eb90a261bda",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/884772088134d701385458a99bb6da0a5bb80d42",
+       "sha": "884772088134d701385458a99bb6da0a5bb80d42",
+       "url": "https://api.github.com/repos/pallets/click/commits/884772088134d701385458a99bb6da0a5bb80d42"
+      }
+     ],
+     "sha": "34e513b402804d0ab489b586ab3d7eb90a261bda",
+     "url": "https://api.github.com/repos/pallets/click/commits/34e513b402804d0ab489b586ab3d7eb90a261bda"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Use `t.Self` and `catch_warnings()` filter arguments"
+     },
+     "html_url": "https://github.com/pallets/click/commit/884772088134d701385458a99bb6da0a5bb80d42",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/e38188e9e205005d5af5f9e59df51904c984586a",
+       "sha": "e38188e9e205005d5af5f9e59df51904c984586a",
+       "url": "https://api.github.com/repos/pallets/click/commits/e38188e9e205005d5af5f9e59df51904c984586a"
+      }
+     ],
+     "sha": "884772088134d701385458a99bb6da0a5bb80d42",
+     "url": "https://api.github.com/repos/pallets/click/commits/884772088134d701385458a99bb6da0a5bb80d42"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Drop support for Python 3.10 (#3920)"
+     },
+     "html_url": "https://github.com/pallets/click/commit/e38188e9e205005d5af5f9e59df51904c984586a",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/8d0cd41bb5c36b792cc3a22d2c668472b8b9b079",
+       "sha": "8d0cd41bb5c36b792cc3a22d2c668472b8b9b079",
+       "url": "https://api.github.com/repos/pallets/click/commits/8d0cd41bb5c36b792cc3a22d2c668472b8b9b079"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/a2b9b2f29580aa253fdbc210718f047a1e98b916",
+       "sha": "a2b9b2f29580aa253fdbc210718f047a1e98b916",
+       "url": "https://api.github.com/repos/pallets/click/commits/a2b9b2f29580aa253fdbc210718f047a1e98b916"
+      }
+     ],
+     "sha": "e38188e9e205005d5af5f9e59df51904c984586a",
+     "url": "https://api.github.com/repos/pallets/click/commits/e38188e9e205005d5af5f9e59df51904c984586a"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "The parameter receives an open file object, not a path (#3918)"
+     },
+     "html_url": "https://github.com/pallets/click/commit/8d0cd41bb5c36b792cc3a22d2c668472b8b9b079",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+       "sha": "a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+       "url": "https://api.github.com/repos/pallets/click/commits/a46a95c733d0ed72f63cd2915f2bc4a09a7179f9"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/cad975587f91ca2c9dde0ccaaaa75aa33a39554c",
+       "sha": "cad975587f91ca2c9dde0ccaaaa75aa33a39554c",
+       "url": "https://api.github.com/repos/pallets/click/commits/cad975587f91ca2c9dde0ccaaaa75aa33a39554c"
+      }
+     ],
+     "sha": "8d0cd41bb5c36b792cc3a22d2c668472b8b9b079",
+     "url": "https://api.github.com/repos/pallets/click/commits/8d0cd41bb5c36b792cc3a22d2c668472b8b9b079"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Help pages no longer break a line within a hyphenated word (#3902)"
+     },
+     "html_url": "https://github.com/pallets/click/commit/a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/8abb77a8432e03ed14a95f972b44f905279415a7",
+       "sha": "8abb77a8432e03ed14a95f972b44f905279415a7",
+       "url": "https://api.github.com/repos/pallets/click/commits/8abb77a8432e03ed14a95f972b44f905279415a7"
+      },
+      {
+       "html_url": "https://github.com/pallets/click/commit/7996a89c5a4ce1c451e2e1c9c5a00eb0c844d4ce",
+       "sha": "7996a89c5a4ce1c451e2e1c9c5a00eb0c844d4ce",
+       "url": "https://api.github.com/repos/pallets/click/commits/7996a89c5a4ce1c451e2e1c9c5a00eb0c844d4ce"
+      }
+     ],
+     "sha": "a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+     "url": "https://api.github.com/repos/pallets/click/commits/a46a95c733d0ed72f63cd2915f2bc4a09a7179f9"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Drop support for Python 3.10"
+     },
+     "html_url": "https://github.com/pallets/click/commit/a2b9b2f29580aa253fdbc210718f047a1e98b916",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/8abb77a8432e03ed14a95f972b44f905279415a7",
+       "sha": "8abb77a8432e03ed14a95f972b44f905279415a7",
+       "url": "https://api.github.com/repos/pallets/click/commits/8abb77a8432e03ed14a95f972b44f905279415a7"
+      }
+     ],
+     "sha": "a2b9b2f29580aa253fdbc210718f047a1e98b916",
+     "url": "https://api.github.com/repos/pallets/click/commits/a2b9b2f29580aa253fdbc210718f047a1e98b916"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "The parameter receives an open file object, not a path"
+     },
+     "html_url": "https://github.com/pallets/click/commit/cad975587f91ca2c9dde0ccaaaa75aa33a39554c",
+     "parents": [
+      {
+       "html_url": "https://github.com/pallets/click/commit/8abb77a8432e03ed14a95f972b44f905279415a7",
+       "sha": "8abb77a8432e03ed14a95f972b44f905279415a7",
+       "url": "https://api.github.com/repos/pallets/click/commits/8abb77a8432e03ed14a95f972b44f905279415a7"
+      }
+     ],
+     "sha": "cad975587f91ca2c9dde0ccaaaa75aa33a39554c",
+     "url": "https://api.github.com/repos/pallets/click/commits/cad975587f91ca2c9dde0ccaaaa75aa33a39554c"
+    }
+   ],
+   "headers": {
+    "link": "<https://api.github.com/repositories/19103692/commits?per_page=30&sha=656c391b60c93f2cb052967f7e9c66a8d678900d&page=2>; rel=\"next\", <https://api.github.com/repositories/19103692/commits?per_page=30&sha=656c391b60c93f2cb052967f7e9c66a8d678900d&page=115>; rel=\"last\""
+   },
+   "status": 200
+  },
+  "https://api.github.com/repos/pallets/click/community/profile": {
+   "body": {
+    "files": {
+     "code_of_conduct_file": {
+      "html_url": "https://github.com/pallets/.github/blob/main/CODE_OF_CONDUCT.md",
+      "url": "https://api.github.com/repos/pallets/.github/contents/CODE_OF_CONDUCT.md"
+     },
+     "contributing": {
+      "html_url": "https://github.com/pallets/click/blob/main/docs/contributing.md",
+      "url": "https://api.github.com/repos/pallets/click/contents/docs/contributing.md"
+     },
+     "pull_request_template": {
+      "html_url": "https://github.com/pallets/click/blob/main/.github/pull_request_template.md",
+      "url": "https://api.github.com/repos/pallets/click/contents/.github/pull_request_template.md"
+     }
+    },
+    "updated_at": "2026-08-08T05:50:43Z"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/pallets/click/git/trees/HEAD?recursive=1": {
+   "body": {
+    "sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+    "tree": [
+     {
+      "path": ".devcontainer/devcontainer.json",
+      "type": "blob"
+     },
+     {
+      "path": ".devcontainer/on-create-command.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".editorconfig",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/bug-report.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/feature-request.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/pull_request_template.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/lock.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/nightly.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/pre-commit.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/publish.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/tests.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/zizmor.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".gitignore",
+      "type": "blob"
+     },
+     {
+      "path": ".pre-commit-config.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".readthedocs.yaml",
+      "type": "blob"
+     },
+     {
+      "path": "CHANGES.md",
+      "type": "blob"
+     },
+     {
+      "path": "LICENSE.txt",
+      "type": "blob"
+     },
+     {
+      "path": "README.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/advanced.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/api.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/arguments.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/changes.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/click-concepts.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/command-line-reference.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/commands-and-groups.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/commands.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/complex.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/contrib.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/contributing.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/design-opinions.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/documentation.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/entry-points.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/exceptions.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/extending-click.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/faqs.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/handling-files.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/index.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/license.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/option-decorators.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/options.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/parameter-types.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/parameters.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/prompts.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/quickstart.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/setuptools.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/shell-completion.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/standalone-apps-briefcase.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/standalone-apps-nuitka.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/support-multiple-versions.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/testing.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/unicode-support.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/upgrade-guides.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/utils.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/virtualenv.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/why.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/wincmd.md",
+      "type": "blob"
+     },
+     {
+      "path": "pyproject.toml",
+      "type": "blob"
+     },
+     {
+      "path": "uv.lock",
+      "type": "blob"
+     }
+    ],
+    "truncated": false,
+    "url": "https://api.github.com/repos/pallets/click/git/trees/656c391b60c93f2cb052967f7e9c66a8d678900d"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pallets/.github/HEAD/.github/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/pallets/.github/HEAD/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/pallets/.github/main/CODE_OF_CONDUCT.md": {
+   "body": "# Contributor Covenant Code of Conduct\n\n## Our Pledge\n\nWe as members, contributors, and leaders pledge to make participation in our\ncommunity a harassment-free experience for everyone, regardless of age, body\nsize, visible or invisible disability, ethnicity, sex characteristics, gender\nidentity and expression, level of experience, education, socio-economic status,\nnationality, personal appearance, race, caste, color, religion, or sexual\nidentity and orientation.\n\nWe pledge to act and interact in ways that contribute to an open, welcoming,\ndiverse, inclusive, and healthy community.\n\n## Our Standards\n\nExamples of behavior that contributes to a positive environment for our\ncommunity include:\n\n* Demonstrating empathy and kindness toward other people\n* Being respectful of differing opinions, viewpoints, and experiences\n* Giving and gracefully accepting constructive feedback\n* Accepting responsibility and apologizing to those affected by our mistakes,\n  and learning from the experience\n* Focusing on what is best not just for us as individuals, but for the overall\n  community\n\nExamples of unacceptable behavior include:\n\n* The use of sexualized language or imagery, and sexual attention or advances of\n  any kind\n* Trolling, insulting or derogatory comments, and personal or political attacks\n* Public or private harassment\n* Publishing others' private information, such as a physical or email address,\n  without their explicit permission\n* Other conduct which could reasonably be considered inappropriate in a\n  professional setting\n\n## Enforcement Responsibilities\n\nCommunity leaders are responsible for clarifying and enforcing our standards of\nacceptable behavior and will take appropriate and fair corrective action in\nresponse to any behavior that they deem inappropriate, threatening, offensive,\nor harmful.\n\nCommunity leaders have the right and responsibility to remove, edit, or reject\ncomments, commits, code, wiki edits, issues, and other contributions that are\nnot aligned to this Code of Conduct, and will communicate reasons for moderation\ndecisions when appropriate.\n\n## Scope\n\nThis Code of Conduct applies within all community spaces, and also applies when\nan individual is officially representing the community in public spaces.\nExamples of representing our community include using an official email address,\nposting via an official social media account, or acting as an appointed\nrepresentative at an online or offline event.\n\n## Enforcement\n\nInstances of abusive, harassing, or otherwise unacceptable behavior may be\nreported to the community leaders responsible for enforcement at\n[somebody@example.com](mailto:somebody@example.com).\nAll complaints will be reviewed and investigated promptly and fairly.\n\nAll community leaders are obligated to respect the privacy and security of the\nreporter of any incident.\n\n## Enforcement Guidelines\n\nCommunity leaders will follow these Community Impact Guidelines in determining\nthe consequences for any action they deem in violation of this Code of Conduct:\n\n### 1. Correction\n\n**Community Impact**: Use of inappropriate language or other behavior deemed\nunprofessional or unwelcome in the community.\n\n**Consequence**: A private, written warning from community leaders, providing\nclarity around the nature of the violation and an explanation of why the\nbehavior was inappropriate. A public apology may be requested.\n\n### 2. Warning\n\n**Community Impact**: A violation through a single incident or series of\nactions.\n\n**Consequence**: A warning with consequences for continued behavior. No\ninteraction with the people involved, including unsolicited interaction with\nthose enforcing the Code of Conduct, for a specified period of time. This\nincludes avoiding interactions in community spaces as well as external channels\nlike social media. Violating these terms may lead to a temporary or permanent\nban.\n\n### 3. Temporary Ban\n\n**Community Impact**: A serious violation of community standards, including\nsustained inappropriate behavior.\n\n**Consequence**: A temporary ban from any sort of interaction or public\ncommunication with the community for a specified period of time. No public or\nprivate interaction with the people involved, including unsolicited interaction\nwith those enforcing the Code of Conduct, is allowed during this period.\nViolating these terms may lead to a permanent ban.\n\n### 4. Permanent Ban\n\n**Community Impact**: Demonstrating a pattern of violation of community\nstandards, including sustained inappropriate behavior, harassment of an\nindividual, or aggression toward or disparagement of classes of individuals.\n\n**Consequence**: A permanent ban from any sort of public interaction within the\ncommunity.\n\n## Attribution\n\nThis Code of Conduct is adapted from the [Contributor Covenant][homepage],\nversion 2.1, available at\n[https://www.contributor-covenant.org/version/2/1/code_of_conduct.html][v2.1].\n\nCommunity Impact Guidelines were inspired by\n[Mozilla's code of conduct enforcement ladder][Mozilla CoC].\n\nFor answers to common questions about this code of conduct, see the FAQ at\n[https://www.contributor-covenant.org/faq][FAQ]. Translations are available at\n[https://www.contributor-covenant.org/translations][translations].\n\n[homepage]: https://www.contributor-covenant.org\n[v2.1]: https://www.contributor-covenant.org/version/2/1/code_of_conduct.html\n[Mozilla CoC]: https://github.com/mozilla/diversity\n[FAQ]: https://www.contributor-covenant.org/faq\n[translations]: https://www.contributor-covenant.org/translations\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/.github/pull_request_template.md": {
+   "body": "<!--\nBefore opening a PR, open a ticket describing the issue or feature the\nPR will address. An issue is not required for fixing typos in\ndocumentation, or other simple non-code changes.\n\nReplace this comment with a description of the change. Describe how it\naddresses the linked ticket.\n-->\n\n<!--\nLink to relevant issues or previous PRs, one per line. Use \"fixes\" to\nautomatically close an issue.\n\nfixes #<issue number>\n-->\n\n<!--\nEnsure each step in CONTRIBUTING.rst is complete, especially the following:\n\n- Add tests that demonstrate the correct behavior of the change. Tests\n  should fail without the change.\n- Add or update relevant docs, in the docs folder and in code.\n- Add an entry in CHANGES.rst summarizing the change and linking to the issue.\n- Add `.. versionchanged::` entries in any relevant code docs.\n-->\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/README.md": {
+   "body": "<div align=\"center\"><img src=\"https://raw.githubusercontent.com/pallets/click/refs/heads/stable/docs/_static/click-name.svg\" alt=\"\" height=\"150\"></div>\n\n# Click\n\nClick is a Python package for creating beautiful command line interfaces\nin a composable way with as little code as necessary. It's the \"Command\nLine Interface Creation Kit\". It's highly configurable but comes with\nsensible defaults out of the box.\n\nIt aims to make the process of writing command line tools quick and fun\nwhile also preventing any frustration caused by the inability to\nimplement an intended CLI API.\n\nClick in three points:\n\n-   Arbitrary nesting of commands\n-   Automatic help page generation\n-   Supports lazy loading of subcommands at runtime\n\n\n## A Simple Example\n\n```python\nimport click\n\n@click.command()\n@click.option(\"--count\", default=1, help=\"Number of greetings.\")\n@click.option(\"--name\", prompt=\"Your name\", help=\"The person to greet.\")\ndef hello(count, name):\n    \"\"\"Simple program that greets NAME for a total of COUNT times.\"\"\"\n    for _ in range(count):\n        click.echo(f\"Hello, {name}!\")\n\nif __name__ == '__main__':\n    hello()\n```\n\n```\n$ python hello.py --count=3\nYour name: Click\nHello, Click!\nHello, Click!\nHello, Click!\n```\n\n\n## Donate\n\nThe Pallets organization develops and supports Click and other popular\npackages. In order to grow the community of contributors and users, and\nallow the maintainers to devote more time to the projects, [please\ndonate today][].\n\n[please donate today]: https://palletsprojects.com/donate\n\n## Contributing\n\nSee our [detailed contributing documentation][contrib] for many ways to\ncontribute, including reporting issues, requesting features, asking or answering\nquestions, and making PRs.\n\n[contrib]: https://palletsprojects.com/contributing/\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/docs/contributing.md": {
+   "body": "# Contributing\n\nThis is a quick reference for Click-specific development\ntasks. For setting up the development environment and the\ngeneral contribution workflow, see the Pallets [quick\nreference](https://palletsprojects.com/contributing/quick/)\nand the [detailed contributing\nguide](https://palletsprojects.com/contributing/).\n\n## Extra Test Environments\n\nClick includes some extra test environments:\n\n-   `tox r -e stress` runs stress tests for race conditions\n    in Click's test runner.\n\n    ```shell-session\n    $ tox r -e stress\n    ```\n\n-   `tox r -e random` runs tests in parallel in a random\n    order to detect test pollution.\n\n    ```shell-session\n    $ tox r -e random\n    ```\n\n-   The nightly workflow\n    (`.github/workflows/nightly.yaml`) runs Flask's test\n    suite against `main` and `stable` to catch downstream\n    regressions.\n\n## Code Style\n\nAvoid ternary expressions (`x if cond else y`): coverage\ncannot measure both branches. Use an explicit `if`/`else`\nblock instead.\n\nDo not add unnecessary dependencies. If a feature can be\nimplemented with the standard library, do not pull in an\nexternal package for it.\n\n## Formatting\n\nWrap lines in Markdown files at 80 characters.\n",
+   "headers": {},
+   "status": 200
+  }
+ },
+ "argv": [
+  "pallets/click"
+ ],
+ "recorded": "2026-12-22T13:56:53Z"
+}

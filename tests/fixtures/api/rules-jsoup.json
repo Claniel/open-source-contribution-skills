@@ -1,0 +1,905 @@
+{
+ "answers": {
+  "https://api.github.com/repos/jhy/jsoup": {
+   "body": {
+    "archived": false,
+    "created_at": "2009-12-19T01:29:58Z",
+    "default_branch": "master",
+    "fork": false,
+    "full_name": "jhy/jsoup",
+    "has_pull_requests": true,
+    "html_url": "https://github.com/jhy/jsoup",
+    "id": 442430,
+    "mirror_url": null,
+    "name": "jsoup",
+    "pull_request_creation_policy": "all",
+    "updated_at": "2026-12-20T15:37:32Z",
+    "url": "https://api.github.com/repos/jhy/jsoup"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/jhy/jsoup/commits?path=CHANGES.md&per_page=10&sha=d90d57521d931db7bf7ee464a4c0a1a9293db088": {
+   "body": [
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Add `RcDataRecover` tag option\n\nThis enables a RcData tag (like `<title>`) to recover its contents as HTML vs text (as was the effective default before 1.23.2)\n\nFixes #2640"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/d90d57521d931db7bf7ee464a4c0a1a9293db088",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/659b7d27d32a9bbe082bcc19224693bc1e957b4d",
+       "sha": "659b7d27d32a9bbe082bcc19224693bc1e957b4d",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/659b7d27d32a9bbe082bcc19224693bc1e957b4d"
+      }
+     ],
+     "sha": "d90d57521d931db7bf7ee464a4c0a1a9293db088",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/d90d57521d931db7bf7ee464a4c0a1a9293db088"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Exclude cached children from attribute clone\n\nFixes #2638"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/659b7d27d32a9bbe082bcc19224693bc1e957b4d",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/b85c4ab23020632871216a3be9925e99bdead540",
+       "sha": "b85c4ab23020632871216a3be9925e99bdead540",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/b85c4ab23020632871216a3be9925e99bdead540"
+      }
+     ],
+     "sha": "659b7d27d32a9bbe082bcc19224693bc1e957b4d",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/659b7d27d32a9bbe082bcc19224693bc1e957b4d"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "1.24.1 release date"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/b85c4ab23020632871216a3be9925e99bdead540",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/5b0dede7f77be0c4f17ace3aa4c6346bd7080d69",
+       "sha": "5b0dede7f77be0c4f17ace3aa4c6346bd7080d69",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/5b0dede7f77be0c4f17ace3aa4c6346bd7080d69"
+      }
+     ],
+     "sha": "b85c4ab23020632871216a3be9925e99bdead540",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/b85c4ab23020632871216a3be9925e99bdead540"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Link fix"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/5d638209c063b4264e848e5d5abd592ef2b31fda",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/55aa51ec123660781103f79cb090ae5233230ee3",
+       "sha": "55aa51ec123660781103f79cb090ae5233230ee3",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/55aa51ec123660781103f79cb090ae5233230ee3"
+      }
+     ],
+     "sha": "5d638209c063b4264e848e5d5abd592ef2b31fda",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/5d638209c063b4264e848e5d5abd592ef2b31fda"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Improve query complexity accounting"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/76c125d1a260478ea2b92d31383e11416795be18",
+       "sha": "76c125d1a260478ea2b92d31383e11416795be18",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/76c125d1a260478ea2b92d31383e11416795be18"
+      }
+     ],
+     "sha": "e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "HTML TreeBuilder optimizations (#2646)\n\nEnsures processing steps are bounded"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/82aa791756e99272bd9c3052eaff008dbb6f8317",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/bcf979840fdc986893cce9eb54b88cabe74b18ff",
+       "sha": "bcf979840fdc986893cce9eb54b88cabe74b18ff",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/bcf979840fdc986893cce9eb54b88cabe74b18ff"
+      }
+     ],
+     "sha": "82aa791756e99272bd9c3052eaff008dbb6f8317",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/82aa791756e99272bd9c3052eaff008dbb6f8317"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Apply a max depth of 128 to nested selector queries."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/bcf979840fdc986893cce9eb54b88cabe74b18ff",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/4f7d3838333049bc6867b93927594354bbe40423",
+       "sha": "4f7d3838333049bc6867b93927594354bbe40423",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/4f7d3838333049bc6867b93927594354bbe40423"
+      }
+     ],
+     "sha": "bcf979840fdc986893cce9eb54b88cabe74b18ff",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/bcf979840fdc986893cce9eb54b88cabe74b18ff"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Add a Web query mode and migration (#2642)\n\nThis gives us a path to align jsoup's selectors with CSS and Web DOM standards."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/4f7d3838333049bc6867b93927594354bbe40423",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865",
+       "sha": "4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865"
+      }
+     ],
+     "sha": "4f7d3838333049bc6867b93927594354bbe40423",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/4f7d3838333049bc6867b93927594354bbe40423"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Clean up comment and incomplete tag tokenisation (#2636)\n\nThis fixes a couple tokeniser states to align to the HTML spec:\n\n- `<!---x` keeps the dash in the comment.\n- `<p id=` is discarded at EOF, while `<p id=>` still emits a paragraph\nwith an empty `id`.\n- Parse errors report the correct position, and `<script><` no longer\nproduces an extra tokeniser error.\n\nI kept the XML parser’s existing recovery for a tag ending after `=` at\nEOF as we had specific coverage for it and don't see anything in that\nspec either way."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/1aa1234ef75311db6e0fc73504d2815d9b67b4ff",
+       "sha": "1aa1234ef75311db6e0fc73504d2815d9b67b4ff",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/1aa1234ef75311db6e0fc73504d2815d9b67b4ff"
+      }
+     ],
+     "sha": "0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Cleanup malformed doctype tokenisation (#2635)\n\nThis better aligns to the spec, and removes duplicate tokens and errors\nwhen in bogus states.\n\nThe tokeniser now follows the specs's reconsume and bogus DOCTYPE\ntransitions:\n\n- `<!DOCTYPE >Hello` puts `Hello` in the body, not the doctype\n- `<!DOCTYPE html SYSTEMfoo>Hi` emits one DOCTYPE instead of repeatedly\nemitting tokens.\n \nAlso removes duplicate EOF and valid-quote errors, and reports null\ncharacters in bogus DOCTYPEs."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/1aa1234ef75311db6e0fc73504d2815d9b67b4ff",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3",
+       "sha": "f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3"
+      }
+     ],
+     "sha": "1aa1234ef75311db6e0fc73504d2815d9b67b4ff",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/1aa1234ef75311db6e0fc73504d2815d9b67b4ff"
+    }
+   ],
+   "headers": {
+    "link": "<https://api.github.com/repositories/442430/commits?path=CHANGES.md&per_page=10&sha=d90d57521d931db7bf7ee464a4c0a1a9293db088&page=2>; rel=\"next\", <https://api.github.com/repositories/442430/commits?path=CHANGES.md&per_page=10&sha=d90d57521d931db7bf7ee464a4c0a1a9293db088&page=26>; rel=\"last\""
+   },
+   "status": 200
+  },
+  "https://api.github.com/repos/jhy/jsoup/commits?per_page=30&sha=d90d57521d931db7bf7ee464a4c0a1a9293db088": {
+   "body": [
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Add `RcDataRecover` tag option\n\nThis enables a RcData tag (like `<title>`) to recover its contents as HTML vs text (as was the effective default before 1.23.2)\n\nFixes #2640"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/d90d57521d931db7bf7ee464a4c0a1a9293db088",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/659b7d27d32a9bbe082bcc19224693bc1e957b4d",
+       "sha": "659b7d27d32a9bbe082bcc19224693bc1e957b4d",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/659b7d27d32a9bbe082bcc19224693bc1e957b4d"
+      }
+     ],
+     "sha": "d90d57521d931db7bf7ee464a4c0a1a9293db088",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/d90d57521d931db7bf7ee464a4c0a1a9293db088"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Exclude cached children from attribute clone\n\nFixes #2638"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/659b7d27d32a9bbe082bcc19224693bc1e957b4d",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/b85c4ab23020632871216a3be9925e99bdead540",
+       "sha": "b85c4ab23020632871216a3be9925e99bdead540",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/b85c4ab23020632871216a3be9925e99bdead540"
+      }
+     ],
+     "sha": "659b7d27d32a9bbe082bcc19224693bc1e957b4d",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/659b7d27d32a9bbe082bcc19224693bc1e957b4d"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "1.24.1 release date"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/b85c4ab23020632871216a3be9925e99bdead540",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/5b0dede7f77be0c4f17ace3aa4c6346bd7080d69",
+       "sha": "5b0dede7f77be0c4f17ace3aa4c6346bd7080d69",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/5b0dede7f77be0c4f17ace3aa4c6346bd7080d69"
+      }
+     ],
+     "sha": "b85c4ab23020632871216a3be9925e99bdead540",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/b85c4ab23020632871216a3be9925e99bdead540"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "[maven-release-plugin] prepare for next development iteration"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/5b0dede7f77be0c4f17ace3aa4c6346bd7080d69",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/5e3c2843106967cba8ac1b12e6f821518fb2f5d2",
+       "sha": "5e3c2843106967cba8ac1b12e6f821518fb2f5d2",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/5e3c2843106967cba8ac1b12e6f821518fb2f5d2"
+      }
+     ],
+     "sha": "5b0dede7f77be0c4f17ace3aa4c6346bd7080d69",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/5b0dede7f77be0c4f17ace3aa4c6346bd7080d69"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "[maven-release-plugin] prepare release jsoup-1.24.1"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/5e3c2843106967cba8ac1b12e6f821518fb2f5d2",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/5d638209c063b4264e848e5d5abd592ef2b31fda",
+       "sha": "5d638209c063b4264e848e5d5abd592ef2b31fda",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/5d638209c063b4264e848e5d5abd592ef2b31fda"
+      }
+     ],
+     "sha": "5e3c2843106967cba8ac1b12e6f821518fb2f5d2",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/5e3c2843106967cba8ac1b12e6f821518fb2f5d2"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Link fix"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/5d638209c063b4264e848e5d5abd592ef2b31fda",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/55aa51ec123660781103f79cb090ae5233230ee3",
+       "sha": "55aa51ec123660781103f79cb090ae5233230ee3",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/55aa51ec123660781103f79cb090ae5233230ee3"
+      }
+     ],
+     "sha": "5d638209c063b4264e848e5d5abd592ef2b31fda",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/5d638209c063b4264e848e5d5abd592ef2b31fda"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump org.sonatype.central:central-publishing-maven-plugin from 0.11.0 to 0.12.0 (#2647)\n\nBumps\n[org.sonatype.central:central-publishing-maven-plugin](https://github.com/sonatype-nexus-community/central-publishing-maven-plugin)\nfrom 0.11.0 to 0.12.0.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/sonatype-nexus-community/central-publishing-maven-plugin/releases\">org.sonatype.central:central-publishing-maven-plugin's\nreleases</a>.</em></p>\n<blockquote>\n<h2>release-0.12.0</h2>\n<h2>What's Changed</h2>\n<ul>\n<li>feat: add <code>skipUpload</code> property to build the bundle\nwithout uploading it by <a\nhref=\"https://github.com/person-2000\"><code>@person-2000</code></a> in <a\nhref=\"https://redirect.github.com/sonatype-nexus-community/central-publishing-maven-plugin/pull/6\">sonatype-nexus-community/central-publishing-maven-plugin#6</a></li>\n<li>fix: remove local repository files from the bundle on Maven 3.10 by\n<a href=\"https://github.com/person-2000\"><code>@person-2000</code></a> in <a\nhref=\"https://redirect.github.com/sonatype-nexus-community/central-publishing-maven-plugin/pull/3\">sonatype-nexus-community/central-publishing-maven-plugin#3</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a\nhref=\"https://github.com/sonatype-nexus-community/central-publishing-maven-plugin/compare/release-0.11.1...release-0.12.0\">https://github.com/sonatype-nexus-community/central-publishing-maven-plugin/compare/release-0.11.1...release-0.12.0</a></p>\n<h2>0.11.1</h2>\n<p>This is the same source as for release <code>0.11.0</code>, but now\nopen-sourced under Apache-2.0 license.</p>\n<p><strong>Full Changelog</strong>: <a\nhref=\"https://github.com/sonatype-nexus-community/central-publishing-maven-plugin/commits/release-0.11.1\">https://github.com/sonatype-nexus-community/central-publishing-maven-plugin/commits/release-0.11.1</a></p>\n</blockquote>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li>See full diff in <a\nhref=\"https://github.com/sonatype-nexus-community/central-publishing-maven-plugin/commits/release-0.12.0\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=org.sonatype.central:central-publishing-maven-plugin&package-manager=maven&previous-version=0.11.0&new-version=0.12.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/55aa51ec123660781103f79cb090ae5233230ee3",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/32034850c1eaaf3d872b6fd46f0535f3c9aceb73",
+       "sha": "32034850c1eaaf3d872b6fd46f0535f3c9aceb73",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/32034850c1eaaf3d872b6fd46f0535f3c9aceb73"
+      }
+     ],
+     "sha": "55aa51ec123660781103f79cb090ae5233230ee3",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/55aa51ec123660781103f79cb090ae5233230ee3"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.26.3 to 0.26.5 (#2648)\n\nBumps\n[com.github.siom79.japicmp:japicmp-maven-plugin](https://github.com/siom79/japicmp)\nfrom 0.26.3 to 0.26.5.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/siom79/japicmp/releases\">com.github.siom79.japicmp:japicmp-maven-plugin's\nreleases</a>.</em></p>\n<blockquote>\n<h2>japicmp-base-0.26.5</h2>\n<p>Reproducible reports <a\nhref=\"https://redirect.github.com/siom79/japicmp/pull/531\">#531</a></p>\n</blockquote>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/df5cec402ad0600b6ab5aec6542d2dbcd2fa083c\"><code>df5cec4</code></a>\n[maven-release-plugin] prepare release japicmp-base-0.26.5</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/89eaf3559f9b8e728c0a4f75068ea4940c562951\"><code>89eaf35</code></a>\nupdate publishing plugin</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/0d9e62a59ea334527f1284b9a432763c05229d0f\"><code>0d9e62a</code></a>\n[maven-release-plugin] prepare for next development iteration</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/5ac0e967b1633eb12661342b4eeb10b7fe81cd5b\"><code>5ac0e96</code></a>\n[maven-release-plugin] prepare release japicmp-base-0.26.4</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/2e4fe78b049c0f80cd9c62b67085ef46f5cf949d\"><code>2e4fe78</code></a>\nupgraded version in *.md files to 0.26.4</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/99cf5d73a80136ec291edf1368ec4e3baa501281\"><code>99cf5d7</code></a>\nUpdate japicmp jar version in README</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/06354fc30f231c6dc25b30732e2831f3855a000a\"><code>06354fc</code></a>\nAdd release notes for version 0.26.4</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/b0338e44458886eba9233fe0aa5ef308ae63f0ce\"><code>b0338e4</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/siom79/japicmp/issues/532\">#532</a>\nfrom siom79/ccr-8233ddde-hng43h</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/b3a4ca4220d76103662e3ef7af7fdb44306eed33\"><code>b3a4ca4</code></a>\nAdd option to generate reproducible reports (<a\nhref=\"https://redirect.github.com/siom79/japicmp/issues/531\">#531</a>)</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/de476fb44bc2536e69d7bba4cf2bc540bc772b68\"><code>de476fb</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/siom79/japicmp/issues/530\">#530</a>\nfrom siom79/release-v0.26.3</li>\n<li>Additional commits viewable in <a\nhref=\"https://github.com/siom79/japicmp/compare/japicmp-base-0.26.3...japicmp-base-0.26.5\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=com.github.siom79.japicmp:japicmp-maven-plugin&package-manager=maven&previous-version=0.26.3&new-version=0.26.5)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/32034850c1eaaf3d872b6fd46f0535f3c9aceb73",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/fdbfd449c783faea673c30bc9d45bcdc8426fef4",
+       "sha": "fdbfd449c783faea673c30bc9d45bcdc8426fef4",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/fdbfd449c783faea673c30bc9d45bcdc8426fef4"
+      }
+     ],
+     "sha": "32034850c1eaaf3d872b6fd46f0535f3c9aceb73",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/32034850c1eaaf3d872b6fd46f0535f3c9aceb73"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump github/codeql-action from 4.38.3 to 4.39.0 (#2649)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action)\nfrom 4.38.3 to 4.39.0.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/github/codeql-action/releases\">github/codeql-action's\nreleases</a>.</em></p>\n<blockquote>\n<h2>v4.39.0</h2>\n<ul>\n<li><em>Breaking change</em>: Bump the minimum required CodeQL bundle\nversion to 2.20.7. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4205\">#4205</a></li>\n<li>The <code>codeql-action/analyze</code> step now validates that a\ncorrect argument for the <code>checkout_path</code> input has been\nprovided. The <code>checkout_path</code> input must be set to the path\nwhere the repository that is being analyzed is checked out at on the\nrunner, if that path is something other than the workspace root. If the\npath does not point to a repository checkout or is different from the\npath that was used by <code>codeql-action/init</code>, then the CodeQL\nAction now produces a warning. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4148\">#4148</a></li>\n<li>Resolved an issue with third-party caching implementations that\nprevented caches from being restored correctly. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4206\">#4206</a></li>\n<li>The <code>codeql-action/start-proxy</code> step that is used in Code\nScanning Default Setup now finds CodeQL releases using the same logic as\n<code>codeql-action/init</code>. This primarily benefits customers who\nare using GitHub instances other than <code>github.com</code> where the\n<code>codeql-action/start-proxy</code> step may previously have been\nunable to locate recent releases and ended up using outdated versions of\nthe private registry authentication proxy as a result. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4198\">#4198</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Changelog</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/github/codeql-action/blob/main/CHANGELOG.md\">github/codeql-action's\nchangelog</a>.</em></p>\n<blockquote>\n<h2>4.39.0 - 15 Oct 2026</h2>\n<ul>\n<li><em>Breaking change</em>: Bump the minimum required CodeQL bundle\nversion to 2.20.7. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4205\">#4205</a></li>\n<li>The <code>codeql-action/analyze</code> step now validates that a\ncorrect argument for the <code>checkout_path</code> input has been\nprovided. The <code>checkout_path</code> input must be set to the path\nwhere the repository that is being analyzed is checked out at on the\nrunner, if that path is something other than the workspace root. If the\npath does not point to a repository checkout or is different from the\npath that was used by <code>codeql-action/init</code>, then the CodeQL\nAction now produces a warning. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4148\">#4148</a></li>\n<li>Resolved an issue with third-party caching implementations that\nprevented caches from being restored correctly. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4206\">#4206</a></li>\n<li>The <code>codeql-action/start-proxy</code> step that is used in Code\nScanning Default Setup now finds CodeQL releases using the same logic as\n<code>codeql-action/init</code>. This primarily benefits customers who\nare using GitHub instances other than <code>github.com</code> where the\n<code>codeql-action/start-proxy</code> step may previously have been\nunable to locate recent releases and ended up using outdated versions of\nthe private registry authentication proxy as a result. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4198\">#4198</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee\"><code>6f2ac81</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4239\">#4239</a>\nfrom github/update-v4.39.0-d63383a73</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/eb1c428e6e3725d2b527aec0ee5db4303c8f669d\"><code>eb1c428</code></a>\nTrigger workflows</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/444333376e064d207fe1dc74e881528bf11649c1\"><code>4443333</code></a>\nUpdate changelog for v4.39.0</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/d63383a7318b5332e86725adf62ac19528a9786a\"><code>d63383a</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4233\">#4233</a>\nfrom github/mbg/start-proxy/report-version</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/8dec0b9f88b61a76f5fc97056ee8e7dc8a1a8022\"><code>8dec0b9</code></a>\nRename <code>path</code> to <code>result</code> in tests</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/4eabea6b5e5123ae16fffacf06e86d9d3864c350\"><code>4eabea6</code></a>\nMerge remote-tracking branch 'origin/main' into\nmbg/start-proxy/report-version</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/57938b85687300731b9b53559017c143d849481d\"><code>57938b8</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4201\">#4201</a>\nfrom github/mario-campos/automate-changenotes-assemble</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/ee07b503f465bcf3338b6e4807a36789e3106f4b\"><code>ee07b50</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4236\">#4236</a>\nfrom github/mbg/add-missing-changenotes</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/a897ed5c2eeeb4862bf224c65f62a8b2478eb581\"><code>a897ed5</code></a>\nAdd change note for <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4206\">#4206</a></li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/c8bd0195fb2ec9584b1bd6faf9ff5e2983c63d82\"><code>c8bd019</code></a>\nAdd change note for <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4198\">#4198</a></li>\n<li>Additional commits viewable in <a\nhref=\"https://github.com/github/codeql-action/compare/v4.38.3...v4.39.0\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=github/codeql-action&package-manager=github_actions&previous-version=4.38.3&new-version=4.39.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/fdbfd449c783faea673c30bc9d45bcdc8426fef4",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/6fedf390b983db727717f5f8d9a55796438abd89",
+       "sha": "6fedf390b983db727717f5f8d9a55796438abd89",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/6fedf390b983db727717f5f8d9a55796438abd89"
+      }
+     ],
+     "sha": "fdbfd449c783faea673c30bc9d45bcdc8426fef4",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/fdbfd449c783faea673c30bc9d45bcdc8426fef4"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump actions/setup-java from 6.0.1 to 6.1.0 (#2650)\n\nBumps [actions/setup-java](https://github.com/actions/setup-java) from\n6.0.1 to 6.1.0.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/actions/setup-java/releases\">actions/setup-java's\nreleases</a>.</em></p>\n<blockquote>\n<h2>v6.1.0</h2>\n<h2>What's Changed</h2>\n<ul>\n<li>Preserve compound Liberica build versions from .sdkmanrc by <a\nhref=\"https://github.com/person-2001\"><code>@person-2001</code></a>\nwith <a href=\"https://github.com/person-2002\"><code>@person-2002</code></a> in\n<a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1268\">actions/setup-java#1268</a></li>\n<li>Support Temurin on Linux RISC-V by <a\nhref=\"https://github.com/person-2003\"><code>@person-2003</code></a> in <a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1269\">actions/setup-java#1269</a></li>\n<li>Stop GPG agent before removing signature-verification home by <a\nhref=\"https://github.com/person-2001\"><code>@person-2001</code></a>\nwith <a href=\"https://github.com/person-2002\"><code>@person-2002</code></a> in\n<a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1273\">actions/setup-java#1273</a></li>\n<li>Prefer Zulu 4-segment hotfix builds when resolving version ranges by\n<a href=\"https://github.com/person-2001\"><code>@person-2001</code></a>\nin <a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1278\">actions/setup-java#1278</a></li>\n<li>Support Temurin JEP 322 patch versions like 26.0.2.1+1 by <a\nhref=\"https://github.com/person-2001\"><code>@person-2001</code></a> in\n<a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1279\">actions/setup-java#1279</a></li>\n<li>chore(deps): bump undici from 6.28.0 to 6.29.0 by <a\nhref=\"https://github.com/person-2004\"><code>@person-2004</code></a>[bot]\nin <a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1274\">actions/setup-java#1274</a></li>\n<li>chore(deps): bump the monthly-npm-updates group with 13 updates by\n<a\nhref=\"https://github.com/person-2004\"><code>@person-2004</code></a>[bot]\nin <a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1276\">actions/setup-java#1276</a></li>\n<li>feat: support Maven server credential origins by <a\nhref=\"https://github.com/person-2005\"><code>@person-2005</code></a> in <a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1282\">actions/setup-java#1282</a></li>\n<li>Support Maven plugin repositories in generated settings.xml by <a\nhref=\"https://github.com/person-2001\"><code>@person-2001</code></a> in\n<a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1286\">actions/setup-java#1286</a></li>\n</ul>\n<h2>New Contributors</h2>\n<ul>\n<li><a href=\"https://github.com/person-2003\"><code>@person-2003</code></a> made\ntheir first contribution in <a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1269\">actions/setup-java#1269</a></li>\n<li><a\nhref=\"https://github.com/person-2005\"><code>@person-2005</code></a> made\ntheir first contribution in <a\nhref=\"https://redirect.github.com/actions/setup-java/pull/1282\">actions/setup-java#1282</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a\nhref=\"https://github.com/actions/setup-java/compare/v6.0.1...v6.1.0\">https://github.com/actions/setup-java/compare/v6.0.1...v6.1.0</a></p>\n</blockquote>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/b843ebf9b913146b38da2eaa7aeddf76074ae1ad\"><code>b843ebf</code></a>\nSupport Maven plugin repositories in generated settings.xml (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1286\">#1286</a>)</li>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/2a69be27b0baa8a7ec1c0ba665dc022b180664c5\"><code>2a69be2</code></a>\nfeat: support Maven server credential origins (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1282\">#1282</a>)</li>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/d0e6e4dbf773b98efde945f446d2099b2c0d8fd2\"><code>d0e6e4d</code></a>\nchore(deps): bump the monthly-npm-updates group with 13 updates (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1276\">#1276</a>)</li>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/b24925bc49b74c38e5a106894c14cfd876ac1ab5\"><code>b24925b</code></a>\nchore(deps): bump undici from 6.28.0 to 6.29.0 (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1274\">#1274</a>)</li>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/47b36480ae3ac5671badb6bde2dec0c1898a1cc9\"><code>47b3648</code></a>\nSupport Temurin JEP 322 patch versions like 26.0.2.1+1 (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1270\">#1270</a>)\n(<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1279\">#1279</a>)</li>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/74920aab4a9e7a33c5bd4fd3c8d5a7ba260ae795\"><code>74920aa</code></a>\nPrefer Zulu 4-segment hotfix builds when resolving version ranges (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1278\">#1278</a>)</li>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/a78ec39f1243adc9be41d35a49593a4c665a604c\"><code>a78ec39</code></a>\nStop GPG agent before removing signature-verification home (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1273\">#1273</a>)</li>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/97c5a5e13aa773f277f72c1287dda3c789f1366c\"><code>97c5a5e</code></a>\nSupport Temurin on Linux RISC-V (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1269\">#1269</a>)</li>\n<li><a\nhref=\"https://github.com/actions/setup-java/commit/1aa87b638dacaa70f1c903fa9ec9cbd91058e2ff\"><code>1aa87b6</code></a>\nPreserve compound Liberica build versions from .sdkmanrc (<a\nhref=\"https://redirect.github.com/actions/setup-java/issues/1268\">#1268</a>)</li>\n<li>See full diff in <a\nhref=\"https://github.com/actions/setup-java/compare/v6.0.1...v6.1.0\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=actions/setup-java&package-manager=github_actions&previous-version=6.0.1&new-version=6.1.0)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/6fedf390b983db727717f5f8d9a55796438abd89",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/0c508f17a52d294aa846f4cbca312b2e65e9f94f",
+       "sha": "0c508f17a52d294aa846f4cbca312b2e65e9f94f",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/0c508f17a52d294aa846f4cbca312b2e65e9f94f"
+      }
+     ],
+     "sha": "6fedf390b983db727717f5f8d9a55796438abd89",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/6fedf390b983db727717f5f8d9a55796438abd89"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Improve Selector javadoc"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/0c508f17a52d294aa846f4cbca312b2e65e9f94f",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/6feca03b300096c07ef60b9d771e4e094d63ba3b",
+       "sha": "6feca03b300096c07ef60b9d771e4e094d63ba3b",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/6feca03b300096c07ef60b9d771e4e094d63ba3b"
+      }
+     ],
+     "sha": "0c508f17a52d294aa846f4cbca312b2e65e9f94f",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/0c508f17a52d294aa846f4cbca312b2e65e9f94f"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Detach nested form controls on .empty()"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/6feca03b300096c07ef60b9d771e4e094d63ba3b",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878",
+       "sha": "e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878"
+      }
+     ],
+     "sha": "6feca03b300096c07ef60b9d771e4e094d63ba3b",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/6feca03b300096c07ef60b9d771e4e094d63ba3b"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Improve query complexity accounting"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/76c125d1a260478ea2b92d31383e11416795be18",
+       "sha": "76c125d1a260478ea2b92d31383e11416795be18",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/76c125d1a260478ea2b92d31383e11416795be18"
+      }
+     ],
+     "sha": "e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/e1d48ba94bdd16fba82bf52a9baa18ca9e6fc878"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Improve exception handling when parsing selectors across buffer boundaries."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/76c125d1a260478ea2b92d31383e11416795be18",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/08d2572a25226b1d39e9e5770161234eacf99cf0",
+       "sha": "08d2572a25226b1d39e9e5770161234eacf99cf0",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/08d2572a25226b1d39e9e5770161234eacf99cf0"
+      }
+     ],
+     "sha": "76c125d1a260478ea2b92d31383e11416795be18",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/76c125d1a260478ea2b92d31383e11416795be18"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Consolidate matchesAttr / matches* query parser"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/08d2572a25226b1d39e9e5770161234eacf99cf0",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/b3c8524ca1a36e7352a49adf27fc67dfa19a3be2",
+       "sha": "b3c8524ca1a36e7352a49adf27fc67dfa19a3be2",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/b3c8524ca1a36e7352a49adf27fc67dfa19a3be2"
+      }
+     ],
+     "sha": "08d2572a25226b1d39e9e5770161234eacf99cf0",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/08d2572a25226b1d39e9e5770161234eacf99cf0"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump com.github.siom79.japicmp:japicmp-maven-plugin from 0.26.2 to 0.26.3 (#2643)\n\nBumps\n[com.github.siom79.japicmp:japicmp-maven-plugin](https://github.com/siom79/japicmp)\nfrom 0.26.2 to 0.26.3.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/siom79/japicmp/releases\">com.github.siom79.japicmp:japicmp-maven-plugin's\nreleases</a>.</em></p>\n<blockquote>\n<h2>japicmp-base-0.26.3</h2>\n<ul>\n<li>Filter classes modified by hidden members <a\nhref=\"https://redirect.github.com/siom79/japicmp/pull/529\">#529</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/799bac61fee63ffe17918e7dbe8b422c46299404\"><code>799bac6</code></a>\n[maven-release-plugin] prepare release japicmp-base-0.26.3</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/6912bfe613c9193ae545de42209d0417b891d70c\"><code>6912bfe</code></a>\nupgraded version in *.md files to 0.26.3</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/41e9bebb3bdc5caafc865910f5a97c1641aa88a6\"><code>41e9beb</code></a>\nAdd release notes for version 0.26.3</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/58fa5bd3d71feb579bef36115866919f5f0826cb\"><code>58fa5bd</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/siom79/japicmp/issues/529\">#529</a>\nfrom siom79/filter-classes-modified-by-hidden-members</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/1226307859e41ae3fbe0e022181c1ec1d42e0537\"><code>1226307</code></a>\nAdd tests for class change status of members below the access\nmodifier</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/2c7477fe6b709c1858888a1a836201ccc4142eaa\"><code>2c7477f</code></a>\nRespect access modifier when evaluating the change status of a\nclass</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/b556f9eb71a3c37cb8345111b6969c2d89130ac7\"><code>b556f9e</code></a>\nFilter classes that are only modified by elements hidden in the\noutput</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/828c55852ed4f651de12fb75ff463c6549825f40\"><code>828c558</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/siom79/japicmp/issues/528\">#528</a>\nfrom siom79/release-v0.26.2</li>\n<li><a\nhref=\"https://github.com/siom79/japicmp/commit/71a86171bc4ae8485bbf2fb32df81a45f2f83e87\"><code>71a8617</code></a>\n[maven-release-plugin] prepare for next development iteration</li>\n<li>See full diff in <a\nhref=\"https://github.com/siom79/japicmp/compare/japicmp-base-0.26.2...japicmp-base-0.26.3\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=com.github.siom79.japicmp:japicmp-maven-plugin&package-manager=maven&previous-version=0.26.2&new-version=0.26.3)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/b3c8524ca1a36e7352a49adf27fc67dfa19a3be2",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/27e3ecba490e1c36643ca7a7fa54a20290e85d01",
+       "sha": "27e3ecba490e1c36643ca7a7fa54a20290e85d01",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/27e3ecba490e1c36643ca7a7fa54a20290e85d01"
+      }
+     ],
+     "sha": "b3c8524ca1a36e7352a49adf27fc67dfa19a3be2",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/b3c8524ca1a36e7352a49adf27fc67dfa19a3be2"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump io.netty:netty-bom from 4.2.18.Final to 4.2.19.Final (#2644)\n\nBumps [io.netty:netty-bom](https://github.com/netty/netty) from\n4.2.18.Final to 4.2.19.Final.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/netty/netty/releases\">io.netty:netty-bom's\nreleases</a>.</em></p>\n<blockquote>\n<h2>netty-4.2.19.Final</h2>\n<h2>Security</h2>\n<p><strong>Note that <a\nhref=\"https://netty.io/news/2026/09/09/4-1-EOL-announcement.html\">Netty\n4.1 will be End-of-Life on July 1st, 2027</a>.</strong></p>\n<p>We strongly recommend upgrading to this version to get the following\nsecurity fixes:</p>\n<ul>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-frq3-7pw6-36cg\">CVE-2026-XXXXX</a>\n: parser desync in <code>io.netty:netty-codec-haproxy</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-6g26-xhvx-g5w3\">CVE-2026-XXXXX</a>\n: improper CRLF neutralization (request/response smuggling) in\n<code>io.netty:netty-codec-http</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-x9f7-rg73-4rp6\">CVE-2026-XXXXX</a>\n: origin validation error in <code>io.netty:netty-codec-http</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-2p3h-phr9-jf38\">CVE-2026-XXXXX</a>\n: unbounded resource consumption in\n<code>io.netty:netty-codec-http2</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-vwgc-hvc9-2j59\">CVE-2026-XXXXX</a>\n: request/response smuggling in\n<code>io.netty:netty-codec-http</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-m3w2-2657-46g8\">CVE-2026-XXXXX</a>\n: time-of-check/time-of-use error in\n<code>io.netty:netty-handler-ssl-ocsp</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-jp47-57pp-4qpp\">CVE-2026-XXXXX</a>\n: SNI routing bypass in <code>io.netty:netty-handler</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-35qr-v9mm-35c5\">CVE-2026-XXXXX</a>\n: unbounded resource consumption in\n<code>io.netty:netty-codec-xml</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-5h6f-wp3f-6hmv\">CVE-2026-XXXXX</a>\n: unbounded resource consumption in\n<code>io.netty:netty-codec-base</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-x436-m93c-g2q9\">CVE-2026-XXXXX</a>\n: unbounded resource consumption in\n<code>io.netty:netty-codec-http</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-c7hc-m259-xhcr\">CVE-2026-XXXXX</a>\n: input misinterpretation in\n<code>io.netty:netty-codec-socks</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-268p-9r42-7qp4\">CVE-2026-XXXXX</a>\n: improper access control in <code>io.netty:netty-handler</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-3h79-3wcf-5whr\">CVE-2026-XXXXX</a>\n: unbounded resource consumption in\n<code>io.netty:netty-codec-dns</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-25w5-4jgp-m94q\">CVE-2026-XXXXX</a>\n: unbounded resource consumption in\n<code>io.netty:netty-codec-http3</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-x2j7-6j3j-5vwj\">CVE-2026-XXXXX</a>\n: use-after-free in\n<code>io.netty:netty-transport-classes-io_uring</code></li>\n<li><a\nhref=\"https://github.com/netty/netty/security/advisories/GHSA-79q2-mhf4-2j6j\">CVE-2026-XXXXX</a>\n: memory leak in\n<code>io.netty:netty-transport-native-io_uring</code></li>\n</ul>\n<p>Note that due to overwhelming strain on the CVE infrastructure, we\nhave not gotten a single CVE number assigned to these reports in time\nfor our release.\nThe advisories will be published without.</p>\n<p>Specific changes worth calling out:</p>\n<p><strong>Validation in\n<code>FileUpload.setContentType</code>.</strong>\nPreviously, the <code>FileUpload.setContentType</code> methods did not\nvalidate their inputs.\nThey now throw an <code>IllegaalArgumentException</code> if the given\nstring is not formatted as a plausible MIME content type.</p>\n<h2>What's Changed</h2>\n<ul>\n<li>perf: Use LinkedHashSet to deduplicate search domains by <a\nhref=\"https://github.com/person-2006\"><code>@person-2006</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17400\">netty/netty#17400</a></li>\n<li>Handle non-positive skip lengths in ByteBufInputStream by <a\nhref=\"https://github.com/person-2007\"><code>@person-2007</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17388\">netty/netty#17388</a></li>\n<li>Avoid double promise allocation in SslHandler.wrap() by <a\nhref=\"https://github.com/person-2008\"><code>@person-2008</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17382\">netty/netty#17382</a></li>\n<li>Socket: Add half-closure tests to SocketHalfClosedTest by <a\nhref=\"https://github.com/person-2009\"><code>@person-2009</code></a>\nin <a\nhref=\"https://redirect.github.com/netty/netty/pull/17394\">netty/netty#17394</a></li>\n<li>HttpUtil.getCharset() must accept whitespace before the next\nContent-Type parameter by <a\nhref=\"https://github.com/person-2010\"><code>@person-2010</code></a> in\n<a\nhref=\"https://redirect.github.com/netty/netty/pull/17386\">netty/netty#17386</a></li>\n<li>codec-dns: Add SMIMEA, CDS, CDNSKEY, OPENPGPKEY, CSYNC, ZONEMD\nrecords by <a\nhref=\"https://github.com/person-2011\"><code>@person-2011</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17373\">netty/netty#17373</a></li>\n<li>transport: Avoid io_uring completion callback allocation by <a\nhref=\"https://github.com/person-2012\"><code>@person-2012</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17457\">netty/netty#17457</a></li>\n<li>QUIC: Ensure writable events reflect stream capacity by <a\nhref=\"https://github.com/person-2003\"><code>@person-2003</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17431\">netty/netty#17431</a></li>\n<li>OcspServerCertificateValidatorTest: Fix possible leak in test by <a\nhref=\"https://github.com/person-2013\"><code>@person-2013</code></a>\nin <a\nhref=\"https://redirect.github.com/netty/netty/pull/17469\">netty/netty#17469</a></li>\n<li>Use github to download cmake and also remove tar file after\nunpacking by <a\nhref=\"https://github.com/person-2013\"><code>@person-2013</code></a>\nin <a\nhref=\"https://redirect.github.com/netty/netty/pull/17482\">netty/netty#17482</a></li>\n<li>build: Upgrade GitHub Actions to fix Node.js 20 deprecation warnings\nby <a\nhref=\"https://github.com/person-2013\"><code>@person-2013</code></a>\nin <a\nhref=\"https://redirect.github.com/netty/netty/pull/17484\">netty/netty#17484</a></li>\n<li>HttpUtil.getMimeType() must not include whitespace before the next\nContent-Type parameter by <a\nhref=\"https://github.com/person-2014\"><code>@person-2014</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17456\">netty/netty#17456</a></li>\n<li>Fix buffer leak when recvmmsg returns single UDP_GRO batch by <a\nhref=\"https://github.com/person-2015\"><code>@person-2015</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17493\">netty/netty#17493</a></li>\n<li>Guard ChunkedWriteHandler.doFlush() against re-entrant invocation\nfrom user code by <a\nhref=\"https://github.com/person-2016\"><code>@person-2016</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17438\">netty/netty#17438</a></li>\n<li>Add regression test for close() cascade reentering flush() by <a\nhref=\"https://github.com/person-2013\"><code>@person-2013</code></a>\nin <a\nhref=\"https://redirect.github.com/netty/netty/pull/17497\">netty/netty#17497</a></li>\n<li>Fix UDP_GRO segment size is lost when reading with recvmmsg by <a\nhref=\"https://github.com/person-2015\"><code>@person-2015</code></a> in <a\nhref=\"https://redirect.github.com/netty/netty/pull/17492\">netty/netty#17492</a></li>\n</ul>\n<!-- raw HTML omitted -->\n</blockquote>\n<p>... (truncated)</p>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li><a\nhref=\"https://github.com/netty/netty/commit/64cc10f38ea5f5bd7eae48507817c66680d0afdc\"><code>64cc10f</code></a>\n[maven-release-plugin] prepare release netty-4.2.19.Final</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/e863e6965c44ec4d7a84e3edfec032b0dbd0fe75\"><code>e863e69</code></a>\nFix io_uring domain socket fd leak on multi-fd SCM_RIGHTS messages</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/d82c6c34d38bbfaf3600ec61a608985e5e15bfb1\"><code>d82c6c3</code></a>\nFix IP allow-list bypass from ruleType-blind dedup in\nIpSubnetFilter</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/bccc62a8c349119dded45df67f6688c3ae5d33b0\"><code>bccc62a</code></a>\nBound domain-name decode buffer to avoid quadratic allocation</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/6b02cd33b27dcf02adc31df32a59b7e4ecdf2697\"><code>6b02cd3</code></a>\nFix wrong nextBid computation in IoUringBufferRing for\nRECVSEND_BUNDLE</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/ef3a3e1d532f97a81bce4d6f34b570153796c6da\"><code>ef3a3e1</code></a>\nFix sign-extension bug in SocksInitRequestDecoder NMETHODS field</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/4cacdf08e48b36bb95af960d8adb94ce4923c1a1\"><code>4cacdf0</code></a>\nFix quadratic CPU usage in XmlFrameDecoder when an element is never\nbalanced</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/20f3aaebd87b45569f59c3af9a7ef2a2f290379b\"><code>20f3aae</code></a>\nFail closed on zero-length handshake records in\nSslClientHelloHandler</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/c3f7088e9b4b24e65a454ff6765c6fb8f3fc5df4\"><code>c3f7088</code></a>\nNetty OcspServerCertificateValidator still delivers buffered data from a\nrevo...</li>\n<li><a\nhref=\"https://github.com/netty/netty/commit/4029f071642e20ad6a290198eaca1832d183fa5e\"><code>4029f07</code></a>\nCorrectly handle multiple Content-Length</li>\n<li>Additional commits viewable in <a\nhref=\"https://github.com/netty/netty/compare/netty-4.2.18.Final...netty-4.2.19.Final\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=io.netty:netty-bom&package-manager=maven&previous-version=4.2.18.Final&new-version=4.2.19.Final)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/27e3ecba490e1c36643ca7a7fa54a20290e85d01",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/220b334f1e8e7ebd5f515fcfdaf8a7d2a8c29254",
+       "sha": "220b334f1e8e7ebd5f515fcfdaf8a7d2a8c29254",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/220b334f1e8e7ebd5f515fcfdaf8a7d2a8c29254"
+      }
+     ],
+     "sha": "27e3ecba490e1c36643ca7a7fa54a20290e85d01",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/27e3ecba490e1c36643ca7a7fa54a20290e85d01"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump github/codeql-action from 4.38.2 to 4.38.3 (#2645)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action)\nfrom 4.38.2 to 4.38.3.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/github/codeql-action/releases\">github/codeql-action's\nreleases</a>.</em></p>\n<blockquote>\n<h2>v4.38.3</h2>\n<ul>\n<li><em>Upcoming breaking change</em>: CodeQL version 2.21.2 and earlier\nwere discontinued on 24 September 2026 alongside GitHub Enterprise\nServer 3.17, and will be unsupported by the next minor release of the\nCodeQL Action. Added a deprecation warning for customers using these\nversions of CodeQL. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4188\">#4188</a></li>\n<li>Update default CodeQL bundle version to <a\nhref=\"https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.2\">2.27.2</a>.\n<a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4203\">#4203</a></li>\n<li>Fixed a bug where the decision of whether to use a per-language\nbundle did not account for custom configurations that reference queries\noutside of compiled CodeQL packs. This issue was caught during internal\ntesting and did not affect any customer repositories. We will resume the\nroll out of per-language bundles in the coming weeks. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4184\">#4184</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Changelog</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/github/codeql-action/blob/main/CHANGELOG.md\">github/codeql-action's\nchangelog</a>.</em></p>\n<blockquote>\n<h2>4.38.3 - 08 Oct 2026</h2>\n<ul>\n<li><em>Upcoming breaking change</em>: CodeQL version 2.21.2 and earlier\nwere discontinued on 24 September 2026 alongside GitHub Enterprise\nServer 3.17, and will be unsupported by the next minor release of the\nCodeQL Action. Added a deprecation warning for customers using these\nversions of CodeQL. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4188\">#4188</a></li>\n<li>Update default CodeQL bundle version to <a\nhref=\"https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.2\">2.27.2</a>.\n<a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4203\">#4203</a></li>\n<li>Fixed a bug where the decision of whether to use a per-language\nbundle did not account for custom configurations that reference queries\noutside of compiled CodeQL packs. This issue was caught during internal\ntesting and did not affect any customer repositories. We will resume the\nroll out of per-language bundles in the coming weeks. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4184\">#4184</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/24c54180a607b1449ed407dd24f251e4e9147c8d\"><code>24c5418</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4214\">#4214</a>\nfrom github/update-v4.38.3-e0b52dbdc</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/69e87c56c1db5253592f61da177da1d20d033bd8\"><code>69e87c5</code></a>\nAdd changelog note for <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4184\">#4184</a></li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/23b682830be5e93afb6466bfc0197142d70268aa\"><code>23b6828</code></a>\nUpdate changelog for v4.38.3</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/e0b52dbdc5c3376dd8cb78e956fd23fa07ca2c5b\"><code>e0b52db</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4210\">#4210</a>\nfrom github/henrymercer/pin-python-for-older-clis-in-ci</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/6b99698c8cda6115e2bc7c52226b508dc558d7dc\"><code>6b99698</code></a>\nPin Python 3.13.15 for older CLI versions in multi-language check</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/63d3d632fc7cbd91c8089c7fea5322f1bc73d7d8\"><code>63d3d63</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4203\">#4203</a>\nfrom github/update-bundle/codeql-bundle-v2.27.2</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/7377a10091aa5d781c1d36dc3834817d8ad0acfe\"><code>7377a10</code></a>\nAdd changelog note</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/c1a30cda114f23a88a09ab61f4ec08c312d2c524\"><code>c1a30cd</code></a>\nUpdate default bundle to codeql-bundle-v2.27.2</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/d208ec71e39ae46397cbf6569bef8439b9aab974\"><code>d208ec7</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4200\">#4200</a>\nfrom github/mbg/esm/migrate-pr-checks</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/a71b0c6684dea6ca627a472a11bf5b80bd47c845\"><code>a71b0c6</code></a>\nReplace <code>__dirname</code> in <code>sync.ts</code></li>\n<li>Additional commits viewable in <a\nhref=\"https://github.com/github/codeql-action/compare/v4.38.2...v4.38.3\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=github/codeql-action&package-manager=github_actions&previous-version=4.38.2&new-version=4.38.3)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/220b334f1e8e7ebd5f515fcfdaf8a7d2a8c29254",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/82aa791756e99272bd9c3052eaff008dbb6f8317",
+       "sha": "82aa791756e99272bd9c3052eaff008dbb6f8317",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/82aa791756e99272bd9c3052eaff008dbb6f8317"
+      }
+     ],
+     "sha": "220b334f1e8e7ebd5f515fcfdaf8a7d2a8c29254",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/220b334f1e8e7ebd5f515fcfdaf8a7d2a8c29254"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "HTML TreeBuilder optimizations (#2646)\n\nEnsures processing steps are bounded"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/82aa791756e99272bd9c3052eaff008dbb6f8317",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/bcf979840fdc986893cce9eb54b88cabe74b18ff",
+       "sha": "bcf979840fdc986893cce9eb54b88cabe74b18ff",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/bcf979840fdc986893cce9eb54b88cabe74b18ff"
+      }
+     ],
+     "sha": "82aa791756e99272bd9c3052eaff008dbb6f8317",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/82aa791756e99272bd9c3052eaff008dbb6f8317"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Apply a max depth of 128 to nested selector queries."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/bcf979840fdc986893cce9eb54b88cabe74b18ff",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/4f7d3838333049bc6867b93927594354bbe40423",
+       "sha": "4f7d3838333049bc6867b93927594354bbe40423",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/4f7d3838333049bc6867b93927594354bbe40423"
+      }
+     ],
+     "sha": "bcf979840fdc986893cce9eb54b88cabe74b18ff",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/bcf979840fdc986893cce9eb54b88cabe74b18ff"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Add a Web query mode and migration (#2642)\n\nThis gives us a path to align jsoup's selectors with CSS and Web DOM standards."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/4f7d3838333049bc6867b93927594354bbe40423",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865",
+       "sha": "4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865"
+      }
+     ],
+     "sha": "4f7d3838333049bc6867b93927594354bbe40423",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/4f7d3838333049bc6867b93927594354bbe40423"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump github/codeql-action from 4.38.1 to 4.38.2 (#2639)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action)\nfrom 4.38.1 to 4.38.2.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/github/codeql-action/releases\">github/codeql-action's\nreleases</a>.</em></p>\n<blockquote>\n<h2>v4.38.2</h2>\n<ul>\n<li>Update default CodeQL bundle version to <a\nhref=\"https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.1\">2.27.1</a>.\n<a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4160\">#4160</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Changelog</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/github/codeql-action/blob/main/CHANGELOG.md\">github/codeql-action's\nchangelog</a>.</em></p>\n<blockquote>\n<h2>4.38.2 - 24 Sept 2026</h2>\n<ul>\n<li>Update default CodeQL bundle version to <a\nhref=\"https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.1\">2.27.1</a>.\n<a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4160\">#4160</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2\"><code>2892aa5</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4168\">#4168</a>\nfrom github/update-v4.38.2-a6ef2c96f</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/8ad03a333eb88de8ad6833eda208d0fc51a9c571\"><code>8ad03a3</code></a>\nTrigger workflows</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/98af865db5041cee73c7185896319367f8c0adf2\"><code>98af865</code></a>\nUpdate changelog for v4.38.2</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/a6ef2c96fc0e37d0b44fb2bd0b32db4bcb89ae24\"><code>a6ef2c9</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4156\">#4156</a>\nfrom github/mario-campos/fix-validate-cmd</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/1ef28a1b7603ca158fd774d1ab328cbd6a40b84b\"><code>1ef28a1</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4166\">#4166</a>\nfrom github/person-2004/github_actions/dot-github/wor...</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/26cb08bab0037de74cc66ad9ec0dca31d6d9e8a7\"><code>26cb08b</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4163\">#4163</a>\nfrom github/mbg/fix-getCommitOid-stubs</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/f035ce3a985a1223a9f59fb719542598640160b2\"><code>f035ce3</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4165\">#4165</a>\nfrom github/person-2004/npm_and_yarn/npm-minor-8eaed9...</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/5e4e2550b48d7f3de205c9d752eb5176bf07f6d9\"><code>5e4e255</code></a>\nRebuild</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/b13f5f47d5398d0fb982942ced6fdfc4e3951804\"><code>b13f5f4</code></a>\nBump ruby/setup-ruby</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/c87fe5756c0c0bcd5e0005d2169945cfee9a232f\"><code>c87fe57</code></a>\nRebuild</li>\n<li>Additional commits viewable in <a\nhref=\"https://github.com/github/codeql-action/compare/v4.38.1...v4.38.2\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=github/codeql-action&package-manager=github_actions&previous-version=4.38.1&new-version=4.38.2)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/088614f4a1454232a1f03c63b7f80742f1f2a854",
+       "sha": "088614f4a1454232a1f03c63b7f80742f1f2a854",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/088614f4a1454232a1f03c63b7f80742f1f2a854"
+      }
+     ],
+     "sha": "4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/4cf664cdb2e9d2cc2d40fdf3bb9c0be0be22f865"
+    },
+    {
+     "author": {
+      "login": "person-2004[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Bump github/codeql-action from 4.38.0 to 4.38.1 (#2637)\n\nBumps [github/codeql-action](https://github.com/github/codeql-action)\nfrom 4.38.0 to 4.38.1.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/github/codeql-action/releases\">github/codeql-action's\nreleases</a>.</em></p>\n<blockquote>\n<h2>v4.38.1</h2>\n<ul>\n<li>The CodeQL Action now has experimental support for CodeQL releases\nfor which per-language bundles are available. Per-language bundles\nsupport analysis for a single language and are therefore smaller than\nthe combined bundles that allow analysis for all supported languages. As\na result, per-language bundles take up less space on disk and are faster\nto download. We expect to roll this change out to everyone in the coming\nweeks. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4146\">#4146</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Changelog</summary>\n<p><em>Sourced from <a\nhref=\"https://github.com/github/codeql-action/blob/main/CHANGELOG.md\">github/codeql-action's\nchangelog</a>.</em></p>\n<blockquote>\n<h2>4.38.1 - 18 Sept 2026</h2>\n<ul>\n<li>The CodeQL Action now has experimental support for CodeQL releases\nfor which per-language bundles are available. Per-language bundles\nsupport analysis for a single language and are therefore smaller than\nthe combined bundles that allow analysis for all supported languages. As\na result, per-language bundles take up less space on disk and are faster\nto download. We expect to roll this change out to everyone in the coming\nweeks. <a\nhref=\"https://redirect.github.com/github/codeql-action/pull/4146\">#4146</a></li>\n</ul>\n</blockquote>\n</details>\n<details>\n<summary>Commits</summary>\n<ul>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/1c5b675653bb5c22dbe9b12b556ec555138e09fd\"><code>1c5b675</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4152\">#4152</a>\nfrom github/update-v4.38.1-a65b83a73</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/a97cdcae05f95787760713131181ee6624037e17\"><code>a97cdca</code></a>\nAdd changelog entry for <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4146\">#4146</a></li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/cc6c6911c3eb4bc527e1382609bf400bb4c44611\"><code>cc6c691</code></a>\nUpdate changelog for v4.38.1</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/a65b83a73db5849f2c05f0112023a8a4e89a7258\"><code>a65b83a</code></a>\nMerge pull request <a\nhref=\"https://redirect.github.com/github/codeql-action/issues/4146\">#4146</a>\nfrom github/henrymercer/per-language-bundles-pr</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/07fa87d33359d182be54e4da4bf41664595e3042\"><code>07fa87d</code></a>\nClarify the latest-nightly eligibility exception</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/f18f3536f13ef44ab98c9ef15f8aa05c7f6ac4ae\"><code>f18f353</code></a>\nDescribe the bundle URL resolver</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/ecec9b5a3756247bd2bfec7da1b6f7bb3eb92d46\"><code>ecec9b5</code></a>\nShare per-language telemetry fields without renaming</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/79fe3a1270f5a101a20367147a05eb6d8ed533af\"><code>79fe3a1</code></a>\nMove download telemetry into the status-report directory</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/ead1f7d93f7fea11d3cf483d696b783b3f686607\"><code>ead1f7d</code></a>\nRename the platform module</li>\n<li><a\nhref=\"https://github.com/github/codeql-action/commit/549d498da392f61aadfc0416f08ed43ae7397a2f\"><code>549d498</code></a>\nSimplify per-language platform eligibility checks</li>\n<li>Additional commits viewable in <a\nhref=\"https://github.com/github/codeql-action/compare/v4.38.0...v4.38.1\">compare\nview</a></li>\n</ul>\n</details>\n<br />\n\n\n[![person-2004 compatibility\nscore](https://dependabot-badges.githubapp.com/badges/compatibility_score?dependency-name=github/codeql-action&package-manager=github_actions&previous-version=4.38.0&new-version=4.38.1)](https://docs.github.com/en/github/managing-security-vulnerabilities/about-dependabot-security-updates#about-compatibility-scores)\n\nperson-2004 will resolve any conflicts with this PR as long as you don't\nalter it yourself. You can also trigger a rebase manually by commenting\n`@person-2004 rebase`.\n\n[//]: # (dependabot-automerge-start)\n[//]: # (dependabot-automerge-end)\n\n---\n\n<details>\n<summary>person-2004 commands and options</summary>\n<br />\n\nYou can trigger person-2004 actions by commenting on this PR:\n- `@person-2004 rebase` will rebase this PR\n- `@person-2004 recreate` will recreate this PR, overwriting any edits\nthat have been made to it\n- `@person-2004 show <dependency name> ignore conditions` will show all\nof the ignore conditions of the specified dependency\n- `@person-2004 ignore this major version` will close this PR and stop\nperson-2004 creating any more for this major version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this minor version` will close this PR and stop\nperson-2004 creating any more for this minor version (unless you reopen\nthe PR or upgrade to it yourself)\n- `@person-2004 ignore this dependency` will close this PR and stop\nperson-2004 creating any more for this dependency (unless you reopen the\nPR or upgrade to it yourself)\n\n\n</details>\n\nSigned-off-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/088614f4a1454232a1f03c63b7f80742f1f2a854",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b",
+       "sha": "0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b"
+      }
+     ],
+     "sha": "088614f4a1454232a1f03c63b7f80742f1f2a854",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/088614f4a1454232a1f03c63b7f80742f1f2a854"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Clean up comment and incomplete tag tokenisation (#2636)\n\nThis fixes a couple tokeniser states to align to the HTML spec:\n\n- `<!---x` keeps the dash in the comment.\n- `<p id=` is discarded at EOF, while `<p id=>` still emits a paragraph\nwith an empty `id`.\n- Parse errors report the correct position, and `<script><` no longer\nproduces an extra tokeniser error.\n\nI kept the XML parser’s existing recovery for a tag ending after `=` at\nEOF as we had specific coverage for it and don't see anything in that\nspec either way."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/1aa1234ef75311db6e0fc73504d2815d9b67b4ff",
+       "sha": "1aa1234ef75311db6e0fc73504d2815d9b67b4ff",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/1aa1234ef75311db6e0fc73504d2815d9b67b4ff"
+      }
+     ],
+     "sha": "0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/0dc96b3b144c2eae59bcb1d5e1b412269ee50f2b"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Cleanup malformed doctype tokenisation (#2635)\n\nThis better aligns to the spec, and removes duplicate tokens and errors\nwhen in bogus states.\n\nThe tokeniser now follows the specs's reconsume and bogus DOCTYPE\ntransitions:\n\n- `<!DOCTYPE >Hello` puts `Hello` in the body, not the doctype\n- `<!DOCTYPE html SYSTEMfoo>Hi` emits one DOCTYPE instead of repeatedly\nemitting tokens.\n \nAlso removes duplicate EOF and valid-quote errors, and reports null\ncharacters in bogus DOCTYPEs."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/1aa1234ef75311db6e0fc73504d2815d9b67b4ff",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3",
+       "sha": "f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3"
+      }
+     ],
+     "sha": "1aa1234ef75311db6e0fc73504d2815d9b67b4ff",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/1aa1234ef75311db6e0fc73504d2815d9b67b4ff"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Correct fragment ignores\n\nFixes #2634"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/118acb619ea8ad6a8dbcd829edda9d4e1c0f3dcf",
+       "sha": "118acb619ea8ad6a8dbcd829edda9d4e1c0f3dcf",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/118acb619ea8ad6a8dbcd829edda9d4e1c0f3dcf"
+      }
+     ],
+     "sha": "f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/f062a8abb0271bf3a98a698f9b74fb2ac8f0c1e3"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Fix attribute equals and hashcode to exclude internal (transient) data attributes\n\nAligns to `size()`\n\nFixes #2633"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/118acb619ea8ad6a8dbcd829edda9d4e1c0f3dcf",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/ea6d5bae43ada574e650814690ffa3622416daa6",
+       "sha": "ea6d5bae43ada574e650814690ffa3622416daa6",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/ea6d5bae43ada574e650814690ffa3622416daa6"
+      }
+     ],
+     "sha": "118acb619ea8ad6a8dbcd829edda9d4e1c0f3dcf",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/118acb619ea8ad6a8dbcd829edda9d4e1c0f3dcf"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Issue URL"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/ea6d5bae43ada574e650814690ffa3622416daa6",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/0719f9cf9242ec0da94eb488059917345c02d0a7",
+       "sha": "0719f9cf9242ec0da94eb488059917345c02d0a7",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/0719f9cf9242ec0da94eb488059917345c02d0a7"
+      }
+     ],
+     "sha": "ea6d5bae43ada574e650814690ffa3622416daa6",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/ea6d5bae43ada574e650814690ffa3622416daa6"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Preserve whitespace at document boundaries\n\nBetter aligns to the spec, and allows source newlines, indentation etc to be preserved when round-tripped."
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/0719f9cf9242ec0da94eb488059917345c02d0a7",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/81718491972c21a911c5964b2cae06fdc201dfb3",
+       "sha": "81718491972c21a911c5964b2cae06fdc201dfb3",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/81718491972c21a911c5964b2cae06fdc201dfb3"
+      }
+     ],
+     "sha": "0719f9cf9242ec0da94eb488059917345c02d0a7",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/0719f9cf9242ec0da94eb488059917345c02d0a7"
+    },
+    {
+     "author": {
+      "login": "jhy",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Consume the `/` from a malformed end tag\n\nFixes #2631"
+     },
+     "html_url": "https://github.com/jhy/jsoup/commit/81718491972c21a911c5964b2cae06fdc201dfb3",
+     "parents": [
+      {
+       "html_url": "https://github.com/jhy/jsoup/commit/37aea49902972cec9a53dc2c65023729f1c3715b",
+       "sha": "37aea49902972cec9a53dc2c65023729f1c3715b",
+       "url": "https://api.github.com/repos/jhy/jsoup/commits/37aea49902972cec9a53dc2c65023729f1c3715b"
+      }
+     ],
+     "sha": "81718491972c21a911c5964b2cae06fdc201dfb3",
+     "url": "https://api.github.com/repos/jhy/jsoup/commits/81718491972c21a911c5964b2cae06fdc201dfb3"
+    }
+   ],
+   "headers": {
+    "link": "<https://api.github.com/repositories/442430/commits?per_page=30&sha=d90d57521d931db7bf7ee464a4c0a1a9293db088&page=2>; rel=\"next\", <https://api.github.com/repositories/442430/commits?per_page=30&sha=d90d57521d931db7bf7ee464a4c0a1a9293db088&page=87>; rel=\"last\""
+   },
+   "status": 200
+  },
+  "https://api.github.com/repos/jhy/jsoup/community/profile": {
+   "body": {
+    "files": {
+     "code_of_conduct_file": null,
+     "contributing": {
+      "html_url": "https://github.com/jhy/jsoup/blob/master/.github/CONTRIBUTING.md",
+      "url": "https://api.github.com/repos/jhy/jsoup/contents/.github/CONTRIBUTING.md"
+     },
+     "pull_request_template": null
+    },
+    "updated_at": "2019-05-12T17:16:58Z"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/jhy/jsoup/git/trees/HEAD?recursive=1": {
+   "body": {
+    "sha": "d90d57521d931db7bf7ee464a4c0a1a9293db088",
+    "tree": [
+     {
+      "path": ".gitattributes",
+      "type": "blob"
+     },
+     {
+      "path": ".github/CONTRIBUTING.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/FUNDING.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/person-2004.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/build.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/cifuzz.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/codeql.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".gitignore",
+      "type": "blob"
+     },
+     {
+      "path": "CHANGES.md",
+      "type": "blob"
+     },
+     {
+      "path": "LICENSE",
+      "type": "blob"
+     },
+     {
+      "path": "README.md",
+      "type": "blob"
+     },
+     {
+      "path": "SECURITY.md",
+      "type": "blob"
+     },
+     {
+      "path": "change-archive.txt",
+      "type": "blob"
+     },
+     {
+      "path": "pom.xml",
+      "type": "blob"
+     }
+    ],
+    "truncated": false,
+    "url": "https://api.github.com/repos/jhy/jsoup/git/trees/d90d57521d931db7bf7ee464a4c0a1a9293db088"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/jhy/.github/HEAD/.github/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/jhy/.github/HEAD/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/jhy/jsoup/d90d57521d931db7bf7ee464a4c0a1a9293db088/.github/CONTRIBUTING.md": {
+   "body": "# jsoup Contribution Guide\n\nThanks for your interest in contributing to jsoup. Please follow these guidelines:\n\n## Issues\n- When reporting an issue, include details of your run time environment (platform, JDK version, etc as appropriate) and which version of jsoup you are using.\n- Make sure you provide a simple runnable test case that demonstrates the bug.\n- Make sure you are testing against the latest version of jsoup.\n\n## Pull Requests\n- Before raising a PR it is best to start a [discussion](https://github.com/jhy/jsoup/discussions) first, so we can align on the shape of the API / feature / design concept etc.\n- Keep commits focussed just on the specific change; don't reformat / change imports etc.\n- PRs that are just general refactors won't be accepted unless it's been explicitly discussed previously.\n- By submitting a PR you positively confirm that you are the sole author of the work and that you are offering it to the project under the terms of the [license](https://github.com/jhy/jsoup/blob/master/LICENSE).\n\n## Use of AI\n- In the jsoup project, we do not accept code that has been generated in whole or part by AI/LLMs. There are many other projects in the world that do; if this is your interest please see elsewhere.\n- Similarly, please don't submit in Issues, PRs, or Discussions copy that was written by AI, or is otherwise not your own writing. (If you are submitting a machine translation to English, please include your original pre-translated text as well.)\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/jhy/jsoup/d90d57521d931db7bf7ee464a4c0a1a9293db088/README.md": {
+   "body": "# jsoup: Java HTML Parser\n\n**jsoup** is a Java library that makes it easy to work with real-world HTML and XML. It offers an easy-to-use API for URL fetching, data parsing, extraction, and manipulation using DOM API methods, CSS, and xpath selectors.\n\n**jsoup** implements the [WHATWG HTML5](https://html.spec.whatwg.org/multipage/syntax.html) specification, and parses HTML to the same DOM as modern browsers.\n\n- [Scrape and parse HTML](https://jsoup.org/cookbook/input/parse-document-from-string) from a URL, file, or string.\n- [Find and extract data](https://jsoup.org/cookbook/extracting-data/selector-syntax) using DOM traversal or CSS selectors.\n- [Manipulate HTML elements](https://jsoup.org/cookbook/modifying-data/set-html), attributes, and text.\n- [Clean user-submitted content](https://jsoup.org/cookbook/cleaning-html/safelist-sanitizer) against a safelist to prevent XSS attacks.\n- [Output tidy HTML](https://jsoup.org/apidocs/org/jsoup/nodes/Element.html#html()).\n\njsoup is designed to deal with all varieties of HTML found in the wild; from pristine and validating, to invalid tag-soup; jsoup will create a sensible parse tree.\n\nSee [**jsoup.org**](https://jsoup.org/) for downloads and the full [API documentation](https://jsoup.org/apidocs/).\n\n[![Build Status](https://github.com/jhy/jsoup/workflows/Build/badge.svg)](https://github.com/jhy/jsoup/actions?query=workflow%3ABuild)\n\n## Example\nFetch the [Wikipedia homepage](https://en.wikipedia.org/wiki/Main_Page), parse it to a [DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction), and select the headlines from the *In the news* section into a list of [Elements](https://jsoup.org/apidocs/org/jsoup/select/Elements.html) ([online sample](https://try.jsoup.org/~LGB7rk_atM2roavV0d-czMt3J_g), [full source](https://github.com/jhy/jsoup/blob/master/src/main/java/org/jsoup/examples/Wikipedia.java)):\n\n```java\nDocument doc = Jsoup.connect(\"https://en.wikipedia.org/\").get();\nlog(doc.title());\nElements newsHeadlines = doc.select(\"#mp-itn b a\");\nfor (Element headline : newsHeadlines) {\n    log(\"%s\\n\\t%s\",\n        headline.attr(\"title\"), headline.absUrl(\"href\"));\n}\n```\n\n## Open Source\njsoup is an open source project distributed under the liberal [MIT license](https://jsoup.org/license). The source code is available on [GitHub](https://github.com/jhy/jsoup).\n\n## Getting Started\n1. [**Download**](https://jsoup.org/download) the [latest](https://github.com/jhy/jsoup/releases/tag/jsoup-1.23.1) jsoup jar (or add it to your Maven/Gradle build)\n2. Read the [cookbook introduction](https://jsoup.org/cookbook/introduction/parsing-a-document).\n3. Enjoy!\n\nMaven:\n\n```xml\n<dependency>\n  <!-- jsoup HTML parser library @ https://jsoup.org/ -->\n  <groupId>org.jsoup</groupId>\n  <artifactId>jsoup</artifactId>\n  <version>1.23.2</version>\n</dependency>\n```\n\nGradle:\n\n```groovy\n// jsoup HTML parser library @ https://jsoup.org/\nimplementation 'org.jsoup:jsoup:1.23.1'\n```\n\n### Android Support\nWhen used in Android projects, [core library desugaring](https://developer.android.com/studio/write/java8-support#library-desugaring) with the [NIO specification](https://developer.android.com/studio/write/java11-nio-support-table) should be enabled to support Java 8+ features.\n\n## Development and Support\nIf you have any questions on how to use jsoup or have ideas for future development, please get in touch via [jsoup Discussions](https://github.com/jhy/jsoup/discussions).\n\nIf you find any issues, please file a [bug](https://jsoup.org/bugs) after checking for duplicates.\n\nThe [colophon](https://jsoup.org/colophon) talks about the history of and tools used to build jsoup.\n\n## Status\njsoup is in general, stable release.\n\n## Author\njsoup was created and is maintained by [the author](//example.com), its primary author.\n\njsoup is an open-source project, and many contributors have helped improve it over the years. You can see their contributions and join the development on [GitHub](https://github.com/jhy/jsoup/graphs/contributors).\n\n## Citing jsoup\nIf you use jsoup in research or technical documentation, you can cite it as:\n\n> **the author & jsoup contributors. jsoup: Java HTML Parser (2009-present).** Available at: https://jsoup.org\n\n```plaintext\n@person-2{jsoup,\n  author = {the author and jsoup contributors},\n  title = {jsoup: Java HTML Parser},\n  year = {2026},\n  url = {https://jsoup.org}\n}\n```\n",
+   "headers": {},
+   "status": 200
+  }
+ },
+ "argv": [
+  "jhy/jsoup"
+ ],
+ "recorded": "2026-12-22T14:22:46Z"
+}

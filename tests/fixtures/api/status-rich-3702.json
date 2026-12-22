@@ -1,0 +1,218 @@
+{
+ "answers": {
+  "https://api.github.com/repos/Textualize/rich/commits/01bc82ac7a3c82efa9c34ba7923ab493e882bcfb/check-runs?per_page=100": {
+   "body": {
+    "check_runs": [],
+    "total_count": 0
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/Textualize/rich/commits/01bc82ac7a3c82efa9c34ba7923ab493e882bcfb/status": {
+   "body": {
+    "commit_url": "https://api.github.com/repos/Textualize/rich/commits/01bc82ac7a3c82efa9c34ba7923ab493e882bcfb",
+    "repository": {
+     "full_name": "Textualize/rich"
+    },
+    "sha": "01bc82ac7a3c82efa9c34ba7923ab493e882bcfb",
+    "state": "pending",
+    "statuses": [],
+    "total_count": 0,
+    "url": "https://api.github.com/repos/Textualize/rich/commits/01bc82ac7a3c82efa9c34ba7923ab493e882bcfb/status"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/Textualize/rich/issues/3702/comments?per_page=100": {
+   "body": [
+    {
+     "author_association": "NONE",
+     "body": "Bump @person-2, could we at least run tests.\r\n\r\n(Curious why you don't allow tests to run for all PRs?)",
+     "created_at": "2025-04-17T07:58:28Z",
+     "html_url": "https://github.com/Textualize/rich/pull/3702#issuecomment-2812103721",
+     "id": 2812103721,
+     "updated_at": "2025-04-17T07:58:28Z",
+     "url": "https://api.github.com/repos/Textualize/rich/issues/comments/2812103721",
+     "user": {
+      "login": "person-1",
+      "type": "User"
+     }
+    },
+    {
+     "author_association": "MEMBER",
+     "body": "> (Curious why you don't allow tests to run for all PRs?)\r\n\r\nThat used to be the case. Github changed it, and I haven't changed it back.",
+     "created_at": "2025-04-20T10:52:57Z",
+     "html_url": "https://github.com/Textualize/rich/pull/3702#issuecomment-2817113063",
+     "id": 2817113063,
+     "updated_at": "2025-04-20T10:52:57Z",
+     "url": "https://api.github.com/repos/Textualize/rich/issues/comments/2817113063",
+     "user": {
+      "login": "person-2",
+      "type": "User"
+     }
+    },
+    {
+     "author_association": "NONE",
+     "body": ":warning: Please install the !['codecov app svg image'](https://github.com/codecov/engineering-team/assets/152432831/e90313f4-9d3a-4b63-8b54-cfe14e7ec20d) to ensure uploads and comments are reliably processed by Codecov.\n\n## [Codecov](https://app.codecov.io/gh/Textualize/rich/pull/3702?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=None) Report\n:white_check_mark: All modified and coverable lines are covered by tests.\n:warning: Please [upload](https://docs.codecov.com/docs/codecov-uploader) report for BASE (`main@0c6c756`). [Learn more](https://docs.codecov.io/docs/error-reference?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=None#section-missing-base-commit) about missing BASE report.\n:exclamation: Your organization needs to install the [Codecov GitHub app](https://github.com/apps/codecov/installations/select_target) to enable full functionality.\n\n<details><summary>Additional details and impacted files</summary>\n\n\n\n```diff\n@@           Coverage Diff           @@\n##             main    #3702   +/-   ##\n=======================================\n  Coverage        ?   97.98%           \n=======================================\n  Files           ?       74           \n  Lines           ?     8147           \n  Branches        ?        0           \n=======================================\n  Hits            ?     7983           \n  Misses          ?      164           \n ",
+     "created_at": "2025-04-20T10:53:27Z",
+     "html_url": "https://github.com/Textualize/rich/pull/3702#issuecomment-2817113233",
+     "id": 2817113233,
+     "updated_at": "2026-12-21T17:41:09Z",
+     "url": "https://api.github.com/repos/Textualize/rich/issues/comments/2817113233",
+     "user": {
+      "login": "person-3",
+      "type": "User"
+     }
+    },
+    {
+     "author_association": "NONE",
+     "body": "> Perhaps a `get_vertical_overflow_message` method, so it could be customized in a subclass.\r\n\r\nOn `Live` or `LiveRender` or both?",
+     "created_at": "2025-05-06T07:26:43Z",
+     "html_url": "https://github.com/Textualize/rich/pull/3702#issuecomment-2853536266",
+     "id": 2853536266,
+     "updated_at": "2025-05-06T07:26:43Z",
+     "url": "https://api.github.com/repos/Textualize/rich/issues/comments/2853536266",
+     "user": {
+      "login": "person-1",
+      "type": "User"
+     }
+    },
+    {
+     "author_association": "MEMBER",
+     "body": "\r\n> On `Live` or `LiveRender` or both?\r\n\r\nI think just `Live`. `LiveRender` isn't user-facing.\r\n",
+     "created_at": "2025-06-24T12:57:08Z",
+     "html_url": "https://github.com/Textualize/rich/pull/3702#issuecomment-3000383287",
+     "id": 3000383287,
+     "updated_at": "2025-06-24T12:57:08Z",
+     "url": "https://api.github.com/repos/Textualize/rich/issues/comments/3000383287",
+     "user": {
+      "login": "person-2",
+      "type": "User"
+     }
+    }
+   ],
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/Textualize/rich/pulls/3702": {
+   "body": {
+    "assignees": [],
+    "author_association": "NONE",
+    "base": {
+     "ref": "main",
+     "sha": "0c6c75644f80530de219dae3e94f0aeb999f9b4c"
+    },
+    "body": "## Type of changes\r\n\r\n- [ ] Bug fix\r\n- [x] New feature\r\n- [ ] Documentation / docstrings\r\n- [ ] Tests\r\n- [ ] Other\r\n\r\n## Checklist\r\n\r\n- [x] I've run the latest [black](https://github.com/psf/black) with default args on new code.\r\n- [x] I've updated CHANGELOG.md and CONTRIBUTORS.md where appropriate.\r\n- [x] I've added tests for new code.\r\n- [x] I accept that @person-2 may be pedantic in the code review.\r\n\r\n## Description\r\n\r\nAllow a custom message with a `Live` overflows, instead of an ellipsis.\r\n",
+    "closed_at": null,
+    "comments": 5,
+    "created_at": "2025-04-16T13:03:51Z",
+    "draft": false,
+    "head": {
+     "ref": "ellipsis-message",
+     "sha": "01bc82ac7a3c82efa9c34ba7923ab493e882bcfb"
+    },
+    "html_url": "https://github.com/Textualize/rich/pull/3702",
+    "id": 2463529765,
+    "labels": [],
+    "locked": false,
+    "mergeable": false,
+    "mergeable_state": "dirty",
+    "merged_at": null,
+    "number": 3702,
+    "state": "open",
+    "title": "Custom message on `Live` overflow",
+    "updated_at": "2026-12-21T17:41:09Z",
+    "url": "https://api.github.com/repos/Textualize/rich/pulls/3702",
+    "user": {
+     "login": "person-1",
+     "type": "User"
+    }
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/Textualize/rich/pulls/3702/comments?per_page=100": {
+   "body": [
+    {
+     "author_association": "MEMBER",
+     "body": "I'm not keen on overloading a parameter like this. If it becomes a general purpose extension mechanism, it could quickly become unwieldy. I'd prefer to keep the message a separate value.",
+     "commit_id": "01bc82ac7a3c82efa9c34ba7923ab493e882bcfb",
+     "created_at": "2025-04-20T13:33:11Z",
+     "html_url": "https://github.com/Textualize/rich/pull/3702#discussion_r2051725952",
+     "id": 2051725952,
+     "path": "rich/live.py",
+     "position": 35,
+     "updated_at": "2025-04-20T13:40:29Z",
+     "url": "https://api.github.com/repos/Textualize/rich/pulls/comments/2051725952",
+     "user": {
+      "login": "person-2",
+      "type": "User"
+     }
+    }
+   ],
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/Textualize/rich/pulls/3702/reviews?per_page=100": {
+   "body": [
+    {
+     "author_association": "MEMBER",
+     "body": "I am reluctant to add new parameters, as constructor signatures can get excessively large.\r\n\r\nSince this parameter doesn't seem essential, how about an alternative way of configuring it? Perhaps a `get_vertical_overflow_message` method, so it could be customized in a subclass. ",
+     "commit_id": "01bc82ac7a3c82efa9c34ba7923ab493e882bcfb",
+     "html_url": "https://github.com/Textualize/rich/pull/3702#pullrequestreview-2780246812",
+     "id": 2780246812,
+     "state": "CHANGES_REQUESTED",
+     "submitted_at": "2025-04-20T13:40:29Z",
+     "user": {
+      "login": "person-2",
+      "type": "User"
+     }
+    }
+   ],
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/search/issues?per_page=5&q=repo%3ATextualize%2Frich+is%3Apr+is%3Aopen+author%3Aperson-1": {
+   "body": {
+    "items": [
+     {
+      "assignees": [],
+      "author_association": "NONE",
+      "body": "## Type of changes\r\n\r\n- [ ] Bug fix\r\n- [x] New feature\r\n- [ ] Documentation / docstrings\r\n- [ ] Tests\r\n- [ ] Other\r\n\r\n## Checklist\r\n\r\n- [x] I've run the latest [black](https://github.com/psf/black) with default args on new code.\r\n- [x] I've updated CHANGELOG.md and CONTRIBUTORS.md where appropriate.\r\n- [x] I've added tests for new code.\r\n- [x] I accept that @person-2 may be pedantic in the code review.\r\n\r\n## Description\r\n\r\nAllow a custom message with a `Live` overflows, instead of an ellipsis.\r\n",
+      "closed_at": null,
+      "comments": 5,
+      "created_at": "2025-04-16T13:03:51Z",
+      "draft": false,
+      "html_url": "https://github.com/Textualize/rich/pull/3702",
+      "id": 2999597206,
+      "labels": [],
+      "locked": false,
+      "number": 3702,
+      "pull_request": {
+       "html_url": "https://github.com/Textualize/rich/pull/3702",
+       "merged_at": null,
+       "url": "https://api.github.com/repos/Textualize/rich/pulls/3702"
+      },
+      "state": "open",
+      "state_reason": null,
+      "title": "Custom message on `Live` overflow",
+      "type": null,
+      "updated_at": "2026-12-21T17:41:09Z",
+      "url": "https://api.github.com/repos/Textualize/rich/issues/3702",
+      "user": {
+       "login": "person-1",
+       "type": "User"
+      }
+     }
+    ],
+    "total_count": 1
+   },
+   "headers": {},
+   "status": 200
+  }
+ },
+ "argv": [
+  "Textualize/rich#3702"
+ ],
+ "recorded": "2026-12-22T14:22:56Z"
+}

@@ -1,0 +1,15 @@
+name: Idea
+description: Something that would make pull requests better for contributors or maintainers
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What goes wrong today?
+      description: A real example helps most, for example a kind of pull request you often have to close.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should a skill or script do about it?

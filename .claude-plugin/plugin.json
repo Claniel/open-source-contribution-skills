@@ -1,0 +1,13 @@
+{
+  "name": "open-source-contribution",
+  "version": "1.0.0",
+  "description": "Agent Skills for contributing to open source: find a good first issue, check the AI policy, CLA and DCO, look for duplicate pull requests, reproduce and fix the bug, prove the fix, write the pull request and handle the review.",
+  "author": {
+    "name": "Claniel",
+    "url": "https://github.com/Claniel"
+  },
+  "homepage": "https://claniel.github.io/open-source-contribution-skills/",
+  "repository": "https://github.com/Claniel/open-source-contribution-skills",
+  "license": "MIT",
+  "keywords": ["open-source", "contributing", "pull-request", "good-first-issue", "github", "code-review", "ai-policy", "cla", "dco", "regression-test", "agent-skills"]
+}

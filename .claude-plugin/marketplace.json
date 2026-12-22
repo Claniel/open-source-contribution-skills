@@ -1,0 +1,23 @@
+{
+  "name": "open-source-contribution-skills",
+  "owner": {
+    "name": "Claniel",
+    "url": "https://github.com/Claniel"
+  },
+  "metadata": {
+    "description": "Open source contribution skills: from a good first issue to a bug fix pull request that maintainers are happy to merge.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "open-source-contribution",
+      "source": "./",
+      "description": "Seven tested Agent Skills that help you send fewer and better pull requests to open source projects.",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": ["open-source", "pull-request", "good-first-issue", "github", "contributing"],
+      "homepage": "https://claniel.github.io/open-source-contribution-skills/",
+      "license": "MIT"
+    }
+  ]
+}

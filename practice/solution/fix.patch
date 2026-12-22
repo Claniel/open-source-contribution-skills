@@ -1,0 +1,25 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 8e2f1d7..cf174ad 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -3,6 +3,7 @@
+ ## Unreleased
+ 
+ - `parts` can be 1.
++- Exact units are shown as one unit: 3600 seconds is `1h`, not `60m`.
+ 
+ ## 0.4.0
+ 
+diff --git a/friendly_time/__init__.py b/friendly_time/__init__.py
+index 3f5ed69..4dd3d5c 100644
+--- a/friendly_time/__init__.py
++++ b/friendly_time/__init__.py
+@@ -12,7 +12,7 @@ def format_duration(seconds, parts=2):
+         raise ValueError("a duration cannot be negative")
+     words = []
+     for name, size in UNITS:
+-        if seconds > size:
++        if seconds >= size:
+             count, seconds = divmod(seconds, size)
+             words.append(f"{count}{name}")
+     return " ".join(words[:parts]) or "0s"

@@ -1,0 +1,1068 @@
+{
+ "answers": {
+  "https://api.github.com/repos/elastic/elasticsearch-py": {
+   "body": {
+    "archived": false,
+    "created_at": "2013-05-01T22:47:39Z",
+    "default_branch": "main",
+    "fork": false,
+    "full_name": "elastic/elasticsearch-py",
+    "has_pull_requests": true,
+    "html_url": "https://github.com/elastic/elasticsearch-py",
+    "id": 9801644,
+    "mirror_url": null,
+    "name": "elasticsearch-py",
+    "pull_request_creation_policy": "all",
+    "updated_at": "2026-12-20T23:30:47Z",
+    "url": "https://api.github.com/repos/elastic/elasticsearch-py"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/elastic/elasticsearch-py/commits?path=CHANGELOG.md&per_page=10&sha=731e43f9a2e4dd8f82db419cdb740611ea56126d": {
+   "body": [
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Fix release notes URL (#2911)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/fe1b3dc21c93f119aec9da51ac4176b792f7e09a",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/fdfe284f06271ffeb3ae627e1a2d20b3fe0b778d",
+       "sha": "fdfe284f06271ffeb3ae627e1a2d20b3fe0b778d",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/fdfe284f06271ffeb3ae627e1a2d20b3fe0b778d"
+      }
+     ],
+     "sha": "fe1b3dc21c93f119aec9da51ac4176b792f7e09a",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/fe1b3dc21c93f119aec9da51ac4176b792f7e09a"
+    },
+    {
+     "author": {
+      "login": "person-5",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Add files that are common across all projects"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/ade3e05506288ecbf76852bf536e8dfcd281c48c",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/0bce6ae1f0fb3dc5b5601cc79738826afbe2696b",
+       "sha": "0bce6ae1f0fb3dc5b5601cc79738826afbe2696b",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/0bce6ae1f0fb3dc5b5601cc79738826afbe2696b"
+      }
+     ],
+     "sha": "ade3e05506288ecbf76852bf536e8dfcd281c48c",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/ade3e05506288ecbf76852bf536e8dfcd281c48c"
+    }
+   ],
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/elastic/elasticsearch-py/commits?per_page=30&sha=731e43f9a2e4dd8f82db419cdb740611ea56126d": {
+   "body": [
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "fix: replace orjson with meteorjson (#3669)\n\n* fix: remove orjson serializer\n\n* feat: add meteorjson serializer\n\n* test: cover meteorjson serializer\n\n* docs: note meteorjson serializer\n\n* fix: catch meteorjson import error\n\n* test: broken meteorjson import stays optional\n\n* fix: quotes example installs this checkout\n\n* chore: require elastic transport 9.6.1\n\n* test: drop orjson check reject old transport\n\n* docs: add 9.6.2 release notes\n\n* ci: rerun checks\n\n* fix: reject nan and infinity in meteorjson\n\n* docs: explain nan and infinity rejection\n\n* fix: reject nonfinite values from default\n\n* docs: name orjson cves in notes\n\n* test: match meteorjson default wrapper"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/731e43f9a2e4dd8f82db419cdb740611ea56126d",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/b5194bb7afda7d2acc18b880420f78ea761e9fc0",
+       "sha": "b5194bb7afda7d2acc18b880420f78ea761e9fc0",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/b5194bb7afda7d2acc18b880420f78ea761e9fc0"
+      }
+     ],
+     "sha": "731e43f9a2e4dd8f82db419cdb740611ea56126d",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/731e43f9a2e4dd8f82db419cdb740611ea56126d"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Truncate data in Arrow deserialization error (#3663)\n\nThe error message embedded the whole response body, which can be many\nmegabytes for an Arrow stream. Only show the first 100 bytes and the\ntotal size.\n\nCo-authored-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/b5194bb7afda7d2acc18b880420f78ea761e9fc0",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/84d4663fa547b642ba3f9d43733fd44069d9fa97",
+       "sha": "84d4663fa547b642ba3f9d43733fd44069d9fa97",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/84d4663fa547b642ba3f9d43733fd44069d9fa97"
+      }
+     ],
+     "sha": "b5194bb7afda7d2acc18b880420f78ea761e9fc0",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/b5194bb7afda7d2acc18b880420f78ea761e9fc0"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3671)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/84d4663fa547b642ba3f9d43733fd44069d9fa97",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/22e3b629e53539c09ecde7c1a5031e764883c631",
+       "sha": "22e3b629e53539c09ecde7c1a5031e764883c631",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/22e3b629e53539c09ecde7c1a5031e764883c631"
+      }
+     ],
+     "sha": "84d4663fa547b642ba3f9d43733fd44069d9fa97",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/84d4663fa547b642ba3f9d43733fd44069d9fa97"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "chore: drop libra approve on clean (#3668)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/22e3b629e53539c09ecde7c1a5031e764883c631",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/77cf979058864adf442cdce430f8f43b97c685dd",
+       "sha": "77cf979058864adf442cdce430f8f43b97c685dd",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/77cf979058864adf442cdce430f8f43b97c685dd"
+      }
+     ],
+     "sha": "22e3b629e53539c09ecde7c1a5031e764883c631",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/22e3b629e53539c09ecde7c1a5031e764883c631"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "docs: move request timeout breaking change to 9.6.1 (#3666)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/77cf979058864adf442cdce430f8f43b97c685dd",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/bad28aba9db26778d5afe62fbc8ea0b645882cc4",
+       "sha": "bad28aba9db26778d5afe62fbc8ea0b645882cc4",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/bad28aba9db26778d5afe62fbc8ea0b645882cc4"
+      }
+     ],
+     "sha": "77cf979058864adf442cdce430f8f43b97c685dd",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/77cf979058864adf442cdce430f8f43b97c685dd"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "docs: add 9.6.1 release notes (#3665)\n\n* docs: add 9.6.1 release notes\n\n* docs: link breaking changes in 9.6.1 notes"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/bad28aba9db26778d5afe62fbc8ea0b645882cc4",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/562c81e9a5e577a7a13cdfc652468d4f6b52578d",
+       "sha": "562c81e9a5e577a7a13cdfc652468d4f6b52578d",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/562c81e9a5e577a7a13cdfc652468d4f6b52578d"
+      }
+     ],
+     "sha": "bad28aba9db26778d5afe62fbc8ea0b645882cc4",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/bad28aba9db26778d5afe62fbc8ea0b645882cc4"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Require elastic-transport 9.6.0 (#3632)\n\n* Add http_compress_level client option\n\nPasses the gzip compression level for request bodies through to\nNodeConfig, which supports it since\nelastic/elastic-transport-python#320.\n\nCo-Authored-By: Somebody <somebody@example.com>\n\n* Test against elastic-transport main until it is released\n\nCo-Authored-By: Somebody <somebody@example.com>\n\n* Require elastic-transport 9.6.0\n\nelastic-transport 9.6.0 includes NodeConfig.http_compress_level, so depend on it as the minimum version instead of the git main branch, and drop allow-direct-references.\n\nCo-Authored-By: Somebody <somebody@example.com>\n\n* Document the new request timeout default\n\nelastic-transport 9.6.0 defaults request_timeout to None instead of\n10 seconds. Add a breaking-changes entry and update the request\ntimeout and retry docs to match.\n\nCo-Authored-By: Somebody <somebody@example.com>\n\n---------\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/562c81e9a5e577a7a13cdfc652468d4f6b52578d",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/fe5c8ecc97a9a0c2f854906c955bfdb903f46e88",
+       "sha": "fe5c8ecc97a9a0c2f854906c955bfdb903f46e88",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/fe5c8ecc97a9a0c2f854906c955bfdb903f46e88"
+      }
+     ],
+     "sha": "562c81e9a5e577a7a13cdfc652468d4f6b52578d",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/562c81e9a5e577a7a13cdfc652468d4f6b52578d"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "chore: prepare 9.6.0 release notes and version (#3660)\n\n* docs: add 9.6.0 release notes\n\n* chore: bump version to 9.6.0"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/fe5c8ecc97a9a0c2f854906c955bfdb903f46e88",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/df4ff553cb5514e74d65cb78460fa07e24560535",
+       "sha": "df4ff553cb5514e74d65cb78460fa07e24560535",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/df4ff553cb5514e74d65cb78460fa07e24560535"
+      }
+     ],
+     "sha": "fe5c8ecc97a9a0c2f854906c955bfdb903f46e88",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/fe5c8ecc97a9a0c2f854906c955bfdb903f46e88"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "chore: enable libra reviews (#3650)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/df4ff553cb5514e74d65cb78460fa07e24560535",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/615aa785b7b5f8786cb40c8443d4d715e307cfc7",
+       "sha": "615aa785b7b5f8786cb40c8443d4d715e307cfc7",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/615aa785b7b5f8786cb40c8443d4d715e307cfc7"
+      }
+     ],
+     "sha": "df4ff553cb5514e74d65cb78460fa07e24560535",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/df4ff553cb5514e74d65cb78460fa07e24560535"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3656)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/615aa785b7b5f8786cb40c8443d4d715e307cfc7",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/962ae085c76b7b9b350a3e9be3752c957a447674",
+       "sha": "962ae085c76b7b9b350a3e9be3752c957a447674",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/962ae085c76b7b9b350a3e9be3752c957a447674"
+      }
+     ],
+     "sha": "615aa785b7b5f8786cb40c8443d4d715e307cfc7",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/615aa785b7b5f8786cb40c8443d4d715e307cfc7"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "docs: drop esql builder preview warning (#3648)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/962ae085c76b7b9b350a3e9be3752c957a447674",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/fe2ef1e32f09c58fca8c64287c13633ec27b9239",
+       "sha": "fe2ef1e32f09c58fca8c64287c13633ec27b9239",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/fe2ef1e32f09c58fca8c64287c13633ec27b9239"
+      }
+     ],
+     "sha": "962ae085c76b7b9b350a3e9be3752c957a447674",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/962ae085c76b7b9b350a3e9be3752c957a447674"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated code for main (#3642)\n\n* Auto-generated API code\n\n* fix: import text response in prometheus\n\n---------\n\nCo-authored-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/fe2ef1e32f09c58fca8c64287c13633ec27b9239",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/2ac7e5da2909aba24d8a58d67ad8a11002ebdb38",
+       "sha": "2ac7e5da2909aba24d8a58d67ad8a11002ebdb38",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/2ac7e5da2909aba24d8a58d67ad8a11002ebdb38"
+      }
+     ],
+     "sha": "fe2ef1e32f09c58fca8c64287c13633ec27b9239",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/fe2ef1e32f09c58fca8c64287c13633ec27b9239"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "fix: pass pypi inputs through env (#3647)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/2ac7e5da2909aba24d8a58d67ad8a11002ebdb38",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/120e3b8073acdf141622a28d69665b2b78088cd9",
+       "sha": "120e3b8073acdf141622a28d69665b2b78088cd9",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/120e3b8073acdf141622a28d69665b2b78088cd9"
+      }
+     ],
+     "sha": "2ac7e5da2909aba24d8a58d67ad8a11002ebdb38",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/2ac7e5da2909aba24d8a58d67ad8a11002ebdb38"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3633)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/120e3b8073acdf141622a28d69665b2b78088cd9",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/c02ea40e82ba23eb307c9609489b9b9e84752043",
+       "sha": "c02ea40e82ba23eb307c9609489b9b9e84752043",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/c02ea40e82ba23eb307c9609489b9b9e84752043"
+      }
+     ],
+     "sha": "120e3b8073acdf141622a28d69665b2b78088cd9",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/120e3b8073acdf141622a28d69665b2b78088cd9"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "docs: correct fingerprint pinning (#3625)\n\n* docs: correct fingerprint pinning\n\n* chore: require transport 9.4.3\n\n* docs: clarify fingerprint hostname checks\n\n* docs: put fingerprint break under 9.6.0"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/c02ea40e82ba23eb307c9609489b9b9e84752043",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/4eceb69a3f7f03603f6463120ac68ffb7e66dbcb",
+       "sha": "4eceb69a3f7f03603f6463120ac68ffb7e66dbcb",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/4eceb69a3f7f03603f6463120ac68ffb7e66dbcb"
+      }
+     ],
+     "sha": "c02ea40e82ba23eb307c9609489b9b9e84752043",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/c02ea40e82ba23eb307c9609489b9b9e84752043"
+    },
+    {
+     "author": {
+      "login": "person-4",
+      "type": "User"
+     },
+     "commit": {
+      "message": "fix(issue-3554): Fix optional DSL fields under from __future__ import annotations (#3575)\n\n* fix(issue-3554): unresolved annotations (#1)\n\n* fix(issue-3554): unresolved annotations\n\n* fix: comments\n\n---------\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/4eceb69a3f7f03603f6463120ac68ffb7e66dbcb",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/e78b4a4842f15b970c6c98fbbfc70415e59f8b7c",
+       "sha": "e78b4a4842f15b970c6c98fbbfc70415e59f8b7c",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/e78b4a4842f15b970c6c98fbbfc70415e59f8b7c"
+      }
+     ],
+     "sha": "4eceb69a3f7f03603f6463120ac68ffb7e66dbcb",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/4eceb69a3f7f03603f6463120ac68ffb7e66dbcb"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3617)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/e78b4a4842f15b970c6c98fbbfc70415e59f8b7c",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/b3bf05bd918098eacbe9cfbe3cd98f5d0aaa783e",
+       "sha": "b3bf05bd918098eacbe9cfbe3cd98f5d0aaa783e",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/b3bf05bd918098eacbe9cfbe3cd98f5d0aaa783e"
+      }
+     ],
+     "sha": "e78b4a4842f15b970c6c98fbbfc70415e59f8b7c",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/e78b4a4842f15b970c6c98fbbfc70415e59f8b7c"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3605)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/b3bf05bd918098eacbe9cfbe3cd98f5d0aaa783e",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/3cf07475a8b7626f0cd72cdbe0c80fd2903055bf",
+       "sha": "3cf07475a8b7626f0cd72cdbe0c80fd2903055bf",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/3cf07475a8b7626f0cd72cdbe0c80fd2903055bf"
+      }
+     ],
+     "sha": "b3bf05bd918098eacbe9cfbe3cd98f5d0aaa783e",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/b3bf05bd918098eacbe9cfbe3cd98f5d0aaa783e"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated code for main (#3587)\n\n* Auto-generated API code\n\n* fix: drop data recovery module\n\n---------\n\nCo-authored-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/3cf07475a8b7626f0cd72cdbe0c80fd2903055bf",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/ba53123a99f31797a5e438e4563dbfc5c3568713",
+       "sha": "ba53123a99f31797a5e438e4563dbfc5c3568713",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/ba53123a99f31797a5e438e4563dbfc5c3568713"
+      }
+     ],
+     "sha": "3cf07475a8b7626f0cd72cdbe0c80fd2903055bf",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/3cf07475a8b7626f0cd72cdbe0c80fd2903055bf"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "fix: run black after license headers (#3583)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/ba53123a99f31797a5e438e4563dbfc5c3568713",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/4b7dfe953fa059a1cf353dcd775ed6f2766e86b3",
+       "sha": "4b7dfe953fa059a1cf353dcd775ed6f2766e86b3",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/4b7dfe953fa059a1cf353dcd775ed6f2766e86b3"
+      }
+     ],
+     "sha": "ba53123a99f31797a5e438e4563dbfc5c3568713",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/ba53123a99f31797a5e438e4563dbfc5c3568713"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3579)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/4b7dfe953fa059a1cf353dcd775ed6f2766e86b3",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/1c9b51fc270c6b0bebca45fb1a51f6c24489f0ba",
+       "sha": "1c9b51fc270c6b0bebca45fb1a51f6c24489f0ba",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/1c9b51fc270c6b0bebca45fb1a51f6c24489f0ba"
+      }
+     ],
+     "sha": "4b7dfe953fa059a1cf353dcd775ed6f2766e86b3",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/4b7dfe953fa059a1cf353dcd775ed6f2766e86b3"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3573)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/1c9b51fc270c6b0bebca45fb1a51f6c24489f0ba",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/37a488659023e8e3f96e8d55cacac05d5ae09759",
+       "sha": "37a488659023e8e3f96e8d55cacac05d5ae09759",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/37a488659023e8e3f96e8d55cacac05d5ae09759"
+      }
+     ],
+     "sha": "1c9b51fc270c6b0bebca45fb1a51f6c24489f0ba",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/1c9b51fc270c6b0bebca45fb1a51f6c24489f0ba"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3563)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/37a488659023e8e3f96e8d55cacac05d5ae09759",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/2c04b1c7d650ac1062596b19a4fdc6c15a86b898",
+       "sha": "2c04b1c7d650ac1062596b19a4fdc6c15a86b898",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/2c04b1c7d650ac1062596b19a4fdc6c15a86b898"
+      }
+     ],
+     "sha": "37a488659023e8e3f96e8d55cacac05d5ae09759",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/37a488659023e8e3f96e8d55cacac05d5ae09759"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3556)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/2c04b1c7d650ac1062596b19a4fdc6c15a86b898",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/799b2cfc6c914d5d5bbb9141d3c35033e89b0332",
+       "sha": "799b2cfc6c914d5d5bbb9141d3c35033e89b0332",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/799b2cfc6c914d5d5bbb9141d3c35033e89b0332"
+      }
+     ],
+     "sha": "2c04b1c7d650ac1062596b19a4fdc6c15a86b898",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/2c04b1c7d650ac1062596b19a4fdc6c15a86b898"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "ci: publish pypi from release tag (#3552)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/799b2cfc6c914d5d5bbb9141d3c35033e89b0332",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/e083f13a49d277695562b5d46e57a86751a29819",
+       "sha": "e083f13a49d277695562b5d46e57a86751a29819",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/e083f13a49d277695562b5d46e57a86751a29819"
+      }
+     ],
+     "sha": "799b2cfc6c914d5d5bbb9141d3c35033e89b0332",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/799b2cfc6c914d5d5bbb9141d3c35033e89b0332"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "docs: add 9.5.1 release notes (#3549)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/e083f13a49d277695562b5d46e57a86751a29819",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/674ae3ecf79692e449f0c7c7158ce8816b893a4e",
+       "sha": "674ae3ecf79692e449f0c7c7158ce8816b893a4e",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/674ae3ecf79692e449f0c7c7158ce8816b893a4e"
+      }
+     ],
+     "sha": "e083f13a49d277695562b5d46e57a86751a29819",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/e083f13a49d277695562b5d46e57a86751a29819"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3538)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/674ae3ecf79692e449f0c7c7158ce8816b893a4e",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/83535ca69821985ea48788d05b0fc33f4751a289",
+       "sha": "83535ca69821985ea48788d05b0fc33f4751a289",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/83535ca69821985ea48788d05b0fc33f4751a289"
+      }
+     ],
+     "sha": "674ae3ecf79692e449f0c7c7158ce8816b893a4e",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/674ae3ecf79692e449f0c7c7158ce8816b893a4e"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "docs: add claude test skill (#3536)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/83535ca69821985ea48788d05b0fc33f4751a289",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/a34221c2b8cddf9b4526a03b5b4b11e3cbd5be81",
+       "sha": "a34221c2b8cddf9b4526a03b5b4b11e3cbd5be81",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/a34221c2b8cddf9b4526a03b5b4b11e3cbd5be81"
+      }
+     ],
+     "sha": "83535ca69821985ea48788d05b0fc33f4751a289",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/83535ca69821985ea48788d05b0fc33f4751a289"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "docs: add claude build skills (#3535)"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/a34221c2b8cddf9b4526a03b5b4b11e3cbd5be81",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/32b3351f888803c3a041057335d896889d100793",
+       "sha": "32b3351f888803c3a041057335d896889d100793",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/32b3351f888803c3a041057335d896889d100793"
+      }
+     ],
+     "sha": "a34221c2b8cddf9b4526a03b5b4b11e3cbd5be81",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/a34221c2b8cddf9b4526a03b5b4b11e3cbd5be81"
+    },
+    {
+     "author": {
+      "login": "elastic-vault-github-plugin-prod[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "Auto-generated API code (#3533)\n\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/elastic/elasticsearch-py/commit/32b3351f888803c3a041057335d896889d100793",
+     "parents": [
+      {
+       "html_url": "https://github.com/elastic/elasticsearch-py/commit/dd583210d228b4004a96aa7a1e596518118669f8",
+       "sha": "dd583210d228b4004a96aa7a1e596518118669f8",
+       "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/dd583210d228b4004a96aa7a1e596518118669f8"
+      }
+     ],
+     "sha": "32b3351f888803c3a041057335d896889d100793",
+     "url": "https://api.github.com/repos/elastic/elasticsearch-py/commits/32b3351f888803c3a041057335d896889d100793"
+    }
+   ],
+   "headers": {
+    "link": "<https://api.github.com/repositories/9801644/commits?per_page=30&sha=731e43f9a2e4dd8f82db419cdb740611ea56126d&page=2>; rel=\"next\", <https://api.github.com/repositories/9801644/commits?per_page=30&sha=731e43f9a2e4dd8f82db419cdb740611ea56126d&page=66>; rel=\"last\""
+   },
+   "status": 200
+  },
+  "https://api.github.com/repos/elastic/elasticsearch-py/community/profile": {
+   "body": {
+    "files": {
+     "code_of_conduct_file": {
+      "html_url": "https://github.com/elastic/elasticsearch-py/blob/main/CODE_OF_CONDUCT.md",
+      "url": "https://api.github.com/repos/elastic/elasticsearch-py/contents/CODE_OF_CONDUCT.md"
+     },
+     "contributing": {
+      "html_url": "https://github.com/elastic/elasticsearch-py/blob/main/CONTRIBUTING.md",
+      "url": "https://api.github.com/repos/elastic/elasticsearch-py/contents/CONTRIBUTING.md"
+     },
+     "pull_request_template": null
+    },
+    "updated_at": "2026-11-04T22:49:02Z"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/elastic/elasticsearch-py/git/trees/HEAD?recursive=1": {
+   "body": {
+    "sha": "731e43f9a2e4dd8f82db419cdb740611ea56126d",
+    "tree": [
+     {
+      "path": ".buildkite/Dockerfile",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/certs/README.md",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/certs/ca.crt",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/certs/testnode.crt",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/certs/testnode.key",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/functions/cleanup.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/functions/imports.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/functions/wait-for-container.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/pipeline.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/pull-requests.json",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/run-elasticsearch.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/run-nox.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/run-repository.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".buildkite/run-tests",
+      "type": "blob"
+     },
+     {
+      "path": ".claude/skills/build-failure.md",
+      "type": "blob"
+     },
+     {
+      "path": ".claude/skills/build.md",
+      "type": "blob"
+     },
+     {
+      "path": ".claude/skills/test.md",
+      "type": "blob"
+     },
+     {
+      "path": ".coveragerc",
+      "type": "blob"
+     },
+     {
+      "path": ".dockerignore",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/make.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/ai-issue-spam-triage.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/ai-pr-review-external.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/ai-pr-review.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/backport.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/ci.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/close-stale.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/close-unsigned-cla.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/docs-build.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/docs-deploy.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/docs-preview-cleanup.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/pypi-publish.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".gitignore",
+      "type": "blob"
+     },
+     {
+      "path": ".libra/settings.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".readthedocs.yml",
+      "type": "blob"
+     },
+     {
+      "path": "AGENTS.md",
+      "type": "blob"
+     },
+     {
+      "path": "CHANGELOG.md",
+      "type": "blob"
+     },
+     {
+      "path": "CODE_OF_CONDUCT.md",
+      "type": "blob"
+     },
+     {
+      "path": "CONTRIBUTING.md",
+      "type": "blob"
+     },
+     {
+      "path": "LICENSE",
+      "type": "blob"
+     },
+     {
+      "path": "NOTICE",
+      "type": "blob"
+     },
+     {
+      "path": "README.md",
+      "type": "blob"
+     },
+     {
+      "path": "catalog-info.yaml",
+      "type": "blob"
+     },
+     {
+      "path": "docs/docset.yml",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/async.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/client-helpers.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/configuration.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/connecting.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/dsl_configuration.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/dsl_examples.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/dsl_how_to_guides.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/dsl_migrating.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/dsl_tutorials.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/elasticsearch-dsl.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/esql-pandas.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/esql-query-builder.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/examples.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/getting-started.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/index.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/installation.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/integrations.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/opentelemetry.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/querying.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/reference/toc.yml",
+      "type": "blob"
+     },
+     {
+      "path": "docs/release-notes/breaking-changes.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/release-notes/deprecations.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/release-notes/index.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/release-notes/known-issues.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/release-notes/toc.yml",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/api_helpers.rst",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/async_api_helpers.rst",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/async_dsl.rst",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/async_es_api.rst",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/dsl.rst",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/es_api.rst",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/esql.rst",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/exceptions.rst",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sphinx/index.rst",
+      "type": "blob"
+     },
+     {
+      "path": "examples/bulk-ingest/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "examples/bulk-ingest/requirements.txt",
+      "type": "blob"
+     },
+     {
+      "path": "examples/dsl/README.rst",
+      "type": "blob"
+     },
+     {
+      "path": "examples/fastapi-apm/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "examples/fastapi-apm/docker-compose.yml",
+      "type": "blob"
+     },
+     {
+      "path": "examples/fastapi-apm/requirements.txt",
+      "type": "blob"
+     },
+     {
+      "path": "examples/quotes/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "noxfile.py",
+      "type": "blob"
+     },
+     {
+      "path": "pyproject.toml",
+      "type": "blob"
+     },
+     {
+      "path": "setup.cfg",
+      "type": "blob"
+     },
+     {
+      "path": "test_elasticsearch/test_types/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "utils/generate-docs-examples/README.md",
+      "type": "blob"
+     }
+    ],
+    "truncated": false,
+    "url": "https://api.github.com/repos/elastic/elasticsearch-py/git/trees/731e43f9a2e4dd8f82db419cdb740611ea56126d"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/elastic/.github/HEAD/.github/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/elastic/.github/HEAD/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/elastic/elasticsearch-py/731e43f9a2e4dd8f82db419cdb740611ea56126d/AGENTS.md": {
+   "body": "# AGENTS.md\n\n## Before you start\n\n**Do not open a PR unless the human operating you has read the issue, understands the problem, and can explain the proposed fix without your help.**\n\nPicking an issue at random to generate a contribution is not contributing. PRs opened this way will be closed without review.\n\nIf a human asks you to \"find something to work on\" or points you at the issue tracker without a specific problem they already understand, stop and tell them to read an issue first.\n\n## Setup commands\n\n- Install task runner: `python -m pip install nox`\n- Run the test suite: `nox -rs test`\n- Format and lint: `nox -rs format`\n\n## Testing\n\n**The entire test suite (`nox -rs test`) must pass and exit cleanly before you commit code.**\n\nIntegration tests require a running Elasticsearch instance. If one is not available they are skipped automatically - unit tests still run.\n\n## Project Structure\n\n- **elasticsearch/_sync/** - Synchronous client code\n- **elasticsearch/_async/** - Async client code (generated from sync)\n- **elasticsearch/dsl/** - High-level DSL and document mapping\n- **elasticsearch/esql/** - ES|QL query builder\n- **test_elasticsearch/** - Unit and integration tests\n\n## API Code Generation\n\nAll API methods on the client are auto-generated from the Elasticsearch specification. Do not edit files in `elasticsearch/_sync/client/` or `elasticsearch/_async/client/` directly - changes there will be overwritten on the next codegen run. Submit upstream changes to `elastic/elasticsearch-specification` instead.\n\n## Development Workflow\n\n1. Make changes to source files (avoid generated files - see above)\n2. Run `nox -rs format` to lint and auto-format\n3. Run `nox -rs test` to verify all tests pass\n\n## Adding new agent instructions\n\nIf something you learned will be useful to any contributor, update `AGENTS.md`. Keep instructions concise.\n\nTask-specific agent skills belong in `.claude/skills/`.\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/elastic/elasticsearch-py/731e43f9a2e4dd8f82db419cdb740611ea56126d/CODE_OF_CONDUCT.md": {
+   "body": "See: https://www.elastic.co/community/codeofconduct",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/elastic/elasticsearch-py/731e43f9a2e4dd8f82db419cdb740611ea56126d/CONTRIBUTING.md": {
+   "body": "# Contributing to the Python Elasticsearch Client\n\nIf you have a bugfix or new feature that you would like to contribute to\nelasticsearch-py, please find or open an issue about it first. Talk about what\nyou would like to do. It may be that somebody is already working on it, or that\nthere are particular issues that you should know about before implementing the\nchange.\n\nWe enjoy working with contributors to get their code accepted. There are many\napproaches to fixing a problem and it is important to find the best approach\nbefore writing too much code.\n\n## The one rule\n\nAdapted from [pi's contributing philosophy](https://github.com/earendil-works/pi/blob/main/CONTRIBUTING.md#the-one-rule).\n\n**You must understand your code.** If you cannot explain what your changes do and how they interact with the rest of the codebase, the PR will be closed.\n\nUsing AI to write code is fine. Submitting AI-generated code without understanding it is not.\n\nIf you use an agent, run it from the repo root so it picks up `AGENTS.md` automatically. Your agent must follow the rules in that file.\n\n## Running Elasticsearch locally\n\nWe've provided a script to start an Elasticsearch cluster of a certain version\nfound at `.buildkite/run-elasticsearch.sh`.\n\nThere are several environment variables that control integration tests:\n\n- `PYTHON_VERSION`: Version of Python to use, defaults to `3.14`\n- `PYTHON_CONNECTION_CLASS`: Connection class to use, defaults to `Urllib3HttpConnection`\n- `STACK_VERSION`: Version of Elasticsearch to use. These should be\n  the same as tags of `docker.elastic.co/elasticsearch/elasticsearch`\n  such as `8.0.0-SNAPSHOT`, `7.x-SNAPSHOT`, etc. Defaults to the\n  same `*-SNAPSHOT` version as the branch.\n\n**NOTE: You don't need to run the live integration tests for all changes. If\nyou don't have Elasticsearch running locally the integration tests will be skipped.**\n\n## API Code Generation\n\nAll API methods for the `Elasticsearch` and `AsyncElasticsearch` client instances\n(like `search()`) are automatically generated from the\n[Elasticsearch specification](https://github.com/elastic/elasticsearch-specification)\nand [rest-api-spec](https://github.com/elastic/elasticsearch/tree/master/rest-api-spec/src/main/resources/rest-api-spec/api).\nAny changes to these methods should instead be submitted to the Elasticsearch specification project and will be imported the next time\nthe clients API is generated. The generator itself is currently a private project.\n\n## Contributing Code Changes\n\nThe process for contributing to any of the Elasticsearch repositories is similar.\n\n1. Please make sure you have signed the [Contributor License\n   Agreement](http://www.elastic.co/contributor-agreement/). We are not\n   asking you to assign copyright to us, but to give us the right to distribute\n   your code without restriction. We ask this of all contributors in order to\n   assure our users of the origin and continuing existence of the code. You only\n   need to sign the CLA once.\n\n2. Run the linter and test suite to ensure your changes do not break existing code:\n\n   ```\n   # Install Nox for task management\n   $ python -m pip install nox\n   \n   # Auto-format and lint your changes\n   $ nox -rs format\n   \n   # Run the test suite\n   $ nox -rs test\n   ```\n\n3. Rebase your changes.\n   Update your local repository with the most recent code from the main\n   elasticsearch-py repository, and rebase your branch on top of the latest `main`\n   branch. We prefer your changes to be squashed into a single commit for easier\n   backporting.\n\n4. Submit a pull request. Push your local changes to your forked copy of the\n   repository and submit a pull request. In the pull request, describe what your\n   changes do and mention the number of the issue where discussion has taken\n   place, eg “Closes #123″.  Please consider adding or modifying tests related to\n   your changes.\n\nThen sit back and wait. There will probably be a discussion about the pull\nrequest and, if any changes are needed, we would love to work with you to get\nyour pull request merged into elasticsearch-py.\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/elastic/elasticsearch-py/731e43f9a2e4dd8f82db419cdb740611ea56126d/README.md": {
+   "body": "<p align=\"center\">\n    <img src=\"https://github.com/elastic/elasticsearch-py/raw/main/docs/images/logo-elastic-glyph-color.svg\" width=\"20%\" alt=\"Elastic logo\" />\n</p>\n\n# Elasticsearch Python Client\n\n<p align=\"center\">\n  <a href=\"https://pypi.org/project/elasticsearch\"><img alt=\"PyPI Version\" src=\"https://img.shields.io/pypi/v/elasticsearch\" /></a>\n  <a href=\"https://pypi.org/project/elasticsearch\"><img alt=\"Python Versions\" src=\"https://img.shields.io/pypi/pyversions/elasticsearch\" /></a>\n  <a href=\"https://anaconda.org/conda-forge/elasticsearch\"><img alt=\"Conda Version\" src=\"https://img.shields.io/conda/vn/conda-forge/elasticsearch\" /></a>\n  <a href=\"https://pepy.tech/project/elasticsearch?versions=*\"><img alt=\"Downloads\" src=\"https://static.pepy.tech/badge/elasticsearch\" /></a>\n<br/>\n  <a href=\"https://github.com/elastic/elasticsearch-py/actions/workflows/ci.yml?query=workflow%3ACI\"><img alt=\"Build Status on GitHub\" src=\"https://github.com/elastic/elasticsearch-py/workflows/CI/badge.svg\" /></a>\n  <a href=\"https://buildkite.com/elastic/elasticsearch-py-integration-tests\"><img alt=\"Buildkite Status on Buildkite\" src=\"https://badge.buildkite.com/68e22afcb2ea8f6dcc20834e3a5b5ab4431beee33d3bd751f3.svg?branch=main\" /></a>\n  <a href=\"https://www.elastic.co/docs/reference/elasticsearch/clients/python\"><img alt=\"Documentation Status\" src=\"https://readthedocs.org/projects/elasticsearch-py/badge/?version=latest\" /></a><br>\n</p>\n\n*The official Python client for Elasticsearch.*\n\n\n## Features\n\n* Translating basic Python data types to and from JSON\n* Configurable automatic discovery of cluster nodes\n* Persistent connections\n* Load balancing (with pluggable selection strategy) across available nodes\n* Failed connection penalization (time based - failed connections won't be\n  retried until a timeout is reached)\n* Support for TLS and HTTP authentication\n* Thread safety across requests\n* Pluggable architecture\n* Helper functions for idiomatically using APIs together\n\n\n## Installation\n\n[Download the latest version of Elasticsearch](https://www.elastic.co/downloads/elasticsearch)\nor\n[sign-up](https://cloud.elastic.co/registration?elektra=en-ess-sign-up-page)\nfor a free trial of Elastic Cloud.\n\nRefer to the [Installation section](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_installation) \nof the getting started documentation.\n\n\n## Connecting\n\nRefer to the [Connecting section](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_connecting)\nof the getting started documentation.\n\n\n## Usage\n-----\n\n* [Creating an index](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_creating_an_index)\n* [Indexing a document](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_indexing_documents)\n* [Getting documents](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_getting_documents)\n* [Searching documents](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_searching_documents)\n* [Updating documents](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_updating_documents)\n* [Deleting documents](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_deleting_documents)\n* [Deleting an index](https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/getting-started-python.html#_deleting_an_index)\n\n\n## Compatibility\n\nLanguage clients are _forward compatible:_ each client version works with equivalent and later minor versions of Elasticsearch without breaking.\n\nCompatibility does not imply full feature parity. New Elasticsearch features are supported only in equivalent client versions. For example, an 8.12 client fully supports Elasticsearch 8.12 features and works with 8.13 without breaking; however, it does not support new Elasticsearch 8.13 features. An 8.13 client fully supports Elasticsearch 8.13 features.\n\n| Elasticsearch version | elasticsearch-py branch |\n| --- | --- |\n| main | main |\n| 9.x | 9.x |\n| 9.x | 8.x |\n| 8.x | 8.x |\n\nElasticsearch language clients are also _backward compatible_ across minor versions &mdash; with default distributions and without guarantees.\n\n> [!TIP]\n> To upgrade to a new major version, first upgrade Elasticsearch, then upgrade the Python Elasticsearch client.\n\nIf you need to work with multiple client versions, note that older versions are also released as `elasticsearch7` and `elasticsearch8`.\n\n\n## Documentation\n\nDocumentation for the client is [available on elastic.co] and [Read the Docs].\n\n[available on elastic.co]: https://www.elastic.co/guide/en/elasticsearch/client/python-api/current/index.html\n[Read the Docs]: https://elasticsearch-py.readthedocs.io\n\n\n## Try Elasticsearch and Kibana locally\n\nIf you want to try Elasticsearch and Kibana locally, you can run the following command:\n\n```bash\ncurl -fsSL https://elastic.co/start-local | sh\n```\n\nThis will run Elasticsearch at [http://localhost:9200](http://localhost:9200) and Kibana at [http://localhost:5601](http://localhost:5601).\n\nMore information is available [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/run-elasticsearch-locally.html).\n\n\n## Contributing\n\nSee [CONTRIBUTING.md](./CONTRIBUTING.md)\n\n\n## License\n\nThis software is licensed under the [Apache License 2.0](./LICENSE). See [NOTICE](./NOTICE).\n",
+   "headers": {},
+   "status": 200
+  }
+ },
+ "argv": [
+  "elastic/elasticsearch-py"
+ ],
+ "recorded": "2026-12-22T14:25:40Z"
+}

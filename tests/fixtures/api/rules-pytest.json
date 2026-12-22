@@ -1,0 +1,1298 @@
+{
+ "answers": {
+  "https://api.github.com/repos/pytest-dev/pytest": {
+   "body": {
+    "archived": false,
+    "created_at": "2015-06-15T20:28:27Z",
+    "default_branch": "main",
+    "fork": false,
+    "full_name": "pytest-dev/pytest",
+    "has_pull_requests": true,
+    "html_url": "https://github.com/pytest-dev/pytest",
+    "id": 37489525,
+    "mirror_url": null,
+    "name": "pytest",
+    "pull_request_creation_policy": "all",
+    "updated_at": "2026-12-22T14:17:54Z",
+    "url": "https://api.github.com/repos/pytest-dev/pytest"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/pytest-dev/pytest/commits?per_page=30&sha=d724b39372f859f2ef4f95fab1d7bfdd27c6234f": {
+   "body": [
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15572 from cleissonom/fix/raises-match-escape-diff\n\nraises: reject regex escapes and trailing \\ in literal match diffs"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/d724b39372f859f2ef4f95fab1d7bfdd27c6234f",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/43771998b98b3016849ba99f7f848e7ab07893f3",
+       "sha": "43771998b98b3016849ba99f7f848e7ab07893f3",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/43771998b98b3016849ba99f7f848e7ab07893f3"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/8e99062ebec4116066959d00e1579571a8d06148",
+       "sha": "8e99062ebec4116066959d00e1579571a8d06148",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/8e99062ebec4116066959d00e1579571a8d06148"
+      }
+     ],
+     "sha": "d724b39372f859f2ef4f95fab1d7bfdd27c6234f",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/d724b39372f859f2ef4f95fab1d7bfdd27c6234f"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Count failed subtests separately in the terminal summary (#15559)\n\n* Count failed subtests separately in the summary line\n\nA failed subtest was counted under \"failed\" in the final summary line,\nand its parent test is also reported as failed, so one test with one\nfailing subtest was summarized as \"2 failed\".\n\nFailed subtest reports are kept under the \"failed\" stats key so they\nstill appear in the FAILURES section and the short test summary, but\nthe summary line now counts them as \"subtests failed\".\n\nCloses #13986\n\nCo-Authored-By: Somebody <somebody@example.com>\n\n* Fail unittest tests with failed subTests, parse subtest counts\n\nWith failed subtests no longer counted under \"failed\", a unittest\nTestCase whose subTest failed was summarized as \"1 passed, 1 subtests\nfailed\", because unittest subtests did not mark their test as failed\nlike the subtests fixture does. Count them in failed_subtests_key too,\nso the test is reported as failed, matching the fixture and unittest\nitself. Expected failures are unaffected.\n\nRunResult.parseoutcomes() matched only one word after each count, so\n\"2 subtests passed, 1 subtests failed\" collapsed into a single\n\"subtests\" key. Parse the full \"subtests <outcome>\" names.\n\nCo-Authored-By: Somebody <somebody@example.com>\n\n* Update changelog/13986.bugfix.rst\n\nCo-authored-by: Somebody <somebody@example.com>\n\n* Keep counting failed subtests as failed without the subtests plugin\n\nWith -p no:subtests nothing marks the parent test as failed, so a\nunittest TestCase with a failed subTest was summarized as \"1 passed,\n1 subtests failed\". Only count failed subtests separately when the\nsubtests plugin is active, keeping the previous \"1 failed, 1 passed\"\nin that case, and cover the branch with a test.\n\nCo-Authored-By: Somebody <somebody@example.com>\n\n---------\n\nCo-authored-by: Somebody <somebody@example.com>\nCo-authored-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/43771998b98b3016849ba99f7f848e7ab07893f3",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/8eab7c4a86d13eac48346df64852616a6737128f",
+       "sha": "8eab7c4a86d13eac48346df64852616a6737128f",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/8eab7c4a86d13eac48346df64852616a6737128f"
+      }
+     ],
+     "sha": "43771998b98b3016849ba99f7f848e7ab07893f3",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/43771998b98b3016849ba99f7f848e7ab07893f3"
+    },
+    {
+     "author": {
+      "login": "person-4",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Avoid duplicate function arguments when `--showlocals` is enabled (#15156)\n\nWhen `--showlocals` is enabled, the locals output already includes the function arguments, so skip the separate function-arguments block.\n\nCloses #5675.\n\nAssisted-by: OpenAI GPT-6 Luna"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/8eab7c4a86d13eac48346df64852616a6737128f",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/f1ae339ba437278db7ead24e014fc32013a6000f",
+       "sha": "f1ae339ba437278db7ead24e014fc32013a6000f",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/f1ae339ba437278db7ead24e014fc32013a6000f"
+      }
+     ],
+     "sha": "8eab7c4a86d13eac48346df64852616a6737128f",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/8eab7c4a86d13eac48346df64852616a6737128f"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15653 from person-5/fix/approx-bool-actual\n\napprox: treat bool actual values as unequal to numbers"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/f1ae339ba437278db7ead24e014fc32013a6000f",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/a3853d0f0dd67d34fa133ea95e99899035751ba4",
+       "sha": "a3853d0f0dd67d34fa133ea95e99899035751ba4",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/a3853d0f0dd67d34fa133ea95e99899035751ba4"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/601630893e900ff1d705c495c6539badafbecc9b",
+       "sha": "601630893e900ff1d705c495c6539badafbecc9b",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/601630893e900ff1d705c495c6539badafbecc9b"
+      }
+     ],
+     "sha": "f1ae339ba437278db7ead24e014fc32013a6000f",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/f1ae339ba437278db7ead24e014fc32013a6000f"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14941 from Amine-LG/fix-exceptiongroup-tracebackhide-recursion\n\nFix __tracebackhide__ for ExceptionGroup frames sharing a source location"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/a3853d0f0dd67d34fa133ea95e99899035751ba4",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/ceb77ff4f46460a2c0cc432aaa1d1113517dd6b7",
+       "sha": "ceb77ff4f46460a2c0cc432aaa1d1113517dd6b7",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/ceb77ff4f46460a2c0cc432aaa1d1113517dd6b7"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/c7c929337dd2d37998c78fc8d1939eccbf63a9d5",
+       "sha": "c7c929337dd2d37998c78fc8d1939eccbf63a9d5",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/c7c929337dd2d37998c78fc8d1939eccbf63a9d5"
+      }
+     ],
+     "sha": "a3853d0f0dd67d34fa133ea95e99899035751ba4",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/a3853d0f0dd67d34fa133ea95e99899035751ba4"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15522 from scribu/quiet-progress-13224\n\nHide progress output when running with -qq"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/ceb77ff4f46460a2c0cc432aaa1d1113517dd6b7",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/b02ee6934d801a0a4f24fea45971c8b80875832f",
+       "sha": "b02ee6934d801a0a4f24fea45971c8b80875832f",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b02ee6934d801a0a4f24fea45971c8b80875832f"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/12d6a6ef8a6dd1df1199012239604c18cabd4ceb",
+       "sha": "12d6a6ef8a6dd1df1199012239604c18cabd4ceb",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/12d6a6ef8a6dd1df1199012239604c18cabd4ceb"
+      }
+     ],
+     "sha": "ceb77ff4f46460a2c0cc432aaa1d1113517dd6b7",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/ceb77ff4f46460a2c0cc432aaa1d1113517dd6b7"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge branch 'main' into fix/approx-bool-actual"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/601630893e900ff1d705c495c6539badafbecc9b",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/605b8af00d2d905db35bec8009398b944bcb6fa2",
+       "sha": "605b8af00d2d905db35bec8009398b944bcb6fa2",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/605b8af00d2d905db35bec8009398b944bcb6fa2"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/b02ee6934d801a0a4f24fea45971c8b80875832f",
+       "sha": "b02ee6934d801a0a4f24fea45971c8b80875832f",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b02ee6934d801a0a4f24fea45971c8b80875832f"
+      }
+     ],
+     "sha": "601630893e900ff1d705c495c6539badafbecc9b",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/601630893e900ff1d705c495c6539badafbecc9b"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge branch 'main' into fix-exceptiongroup-tracebackhide-recursion"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/c7c929337dd2d37998c78fc8d1939eccbf63a9d5",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/d03f09c68fe28b211a802ca7ed8d25f9e8efcc4e",
+       "sha": "d03f09c68fe28b211a802ca7ed8d25f9e8efcc4e",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/d03f09c68fe28b211a802ca7ed8d25f9e8efcc4e"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/b02ee6934d801a0a4f24fea45971c8b80875832f",
+       "sha": "b02ee6934d801a0a4f24fea45971c8b80875832f",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b02ee6934d801a0a4f24fea45971c8b80875832f"
+      }
+     ],
+     "sha": "c7c929337dd2d37998c78fc8d1939eccbf63a9d5",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/c7c929337dd2d37998c78fc8d1939eccbf63a9d5"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15698 from person-1/ci-pluggymain-py311\n\nci: test against pluggy main on Python 3.11"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/b02ee6934d801a0a4f24fea45971c8b80875832f",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/b4259ca8afbe0e35b61e61426a65b3776c26aac5",
+       "sha": "b4259ca8afbe0e35b61e61426a65b3776c26aac5",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b4259ca8afbe0e35b61e61426a65b3776c26aac5"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/06b48a1bab3e38133aea6e9f77db013b78bc36ed",
+       "sha": "06b48a1bab3e38133aea6e9f77db013b78bc36ed",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/06b48a1bab3e38133aea6e9f77db013b78bc36ed"
+      }
+     ],
+     "sha": "b02ee6934d801a0a4f24fea45971c8b80875832f",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b02ee6934d801a0a4f24fea45971c8b80875832f"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15540 from Alexander683/fix-14920-mark-autouse-fixtures\n\nMark autouse fixtures with [autouse] in --setup-show and --fixtures-per-test"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/b4259ca8afbe0e35b61e61426a65b3776c26aac5",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/ed4b0aa5b73e85e1836a2140092d04c315ef5eb2",
+       "sha": "ed4b0aa5b73e85e1836a2140092d04c315ef5eb2",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/ed4b0aa5b73e85e1836a2140092d04c315ef5eb2"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/ac70c811570c9b75d6118998c5ecb1964fcc9d58",
+       "sha": "ac70c811570c9b75d6118998c5ecb1964fcc9d58",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/ac70c811570c9b75d6118998c5ecb1964fcc9d58"
+      }
+     ],
+     "sha": "b4259ca8afbe0e35b61e61426a65b3776c26aac5",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b4259ca8afbe0e35b61e61426a65b3776c26aac5"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15619 from mdeck/skip-unused-fixture-scopes\n\nSkip fixture reordering work for unused scopes"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/ed4b0aa5b73e85e1836a2140092d04c315ef5eb2",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/a320d0b195683c90a69a17f7b18e332825a77e51",
+       "sha": "a320d0b195683c90a69a17f7b18e332825a77e51",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/a320d0b195683c90a69a17f7b18e332825a77e51"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/2b1dde29f0b352ba3bffb5286e26751dd24be613",
+       "sha": "2b1dde29f0b352ba3bffb5286e26751dd24be613",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/2b1dde29f0b352ba3bffb5286e26751dd24be613"
+      }
+     ],
+     "sha": "ed4b0aa5b73e85e1836a2140092d04c315ef5eb2",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/ed4b0aa5b73e85e1836a2140092d04c315ef5eb2"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "changelog: add entry for testing pluggy main on Python 3.11\n\nhttps://github.com/pytest-dev/pytest/pull/15698\n\nAssisted-by: Claude Code (Claude Opus 5.6)"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/06b48a1bab3e38133aea6e9f77db013b78bc36ed",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/cb5aed053dbb1b0d358fa23e43145f11913642f6",
+       "sha": "cb5aed053dbb1b0d358fa23e43145f11913642f6",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/cb5aed053dbb1b0d358fa23e43145f11913642f6"
+      }
+     ],
+     "sha": "06b48a1bab3e38133aea6e9f77db013b78bc36ed",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/06b48a1bab3e38133aea6e9f77db013b78bc36ed"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "ci: test against pluggy main on Python 3.11\n\npluggy's main branch dropped Python 3.10 in\nhttps://github.com/pytest-dev/pluggy/pull/878, so the py310 jobs fail\nwhile installing dependencies, before any test runs.\n\nAssisted-by: Claude Code (Claude Opus 5.6)"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/cb5aed053dbb1b0d358fa23e43145f11913642f6",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/a320d0b195683c90a69a17f7b18e332825a77e51",
+       "sha": "a320d0b195683c90a69a17f7b18e332825a77e51",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/a320d0b195683c90a69a17f7b18e332825a77e51"
+      }
+     ],
+     "sha": "cb5aed053dbb1b0d358fa23e43145f11913642f6",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/cb5aed053dbb1b0d358fa23e43145f11913642f6"
+    },
+    {
+     "author": {
+      "login": "person-5",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Only reject bool actual against non-bool numeric expected, preserving approx(ANY)"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/605b8af00d2d905db35bec8009398b944bcb6fa2",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/f0590d4e44f7defd64832e36b2f3e04c66bce0a6",
+       "sha": "f0590d4e44f7defd64832e36b2f3e04c66bce0a6",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/f0590d4e44f7defd64832e36b2f3e04c66bce0a6"
+      }
+     ],
+     "sha": "605b8af00d2d905db35bec8009398b944bcb6fa2",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/605b8af00d2d905db35bec8009398b944bcb6fa2"
+    },
+    {
+     "author": {
+      "login": "person-4",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Preserve encoding and error handling of the replaced streams (#15059)\n\nCaptured sys.stdout and sys.stderr now use the encoding and error handler of the streams they replace.\n\nCloses #4389.\n\nAssisted-by: Claude Sonnet 5\nAssisted-by: Claude Sonnet 5.5\nAssisted-by: GPT-6 Luna"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/a320d0b195683c90a69a17f7b18e332825a77e51",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/430211f048985d5c8a09288b47066046703fc062",
+       "sha": "430211f048985d5c8a09288b47066046703fc062",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/430211f048985d5c8a09288b47066046703fc062"
+      }
+     ],
+     "sha": "a320d0b195683c90a69a17f7b18e332825a77e51",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/a320d0b195683c90a69a17f7b18e332825a77e51"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15697 from person-6/pylint-4.2.1-fixes\n\nFix the messages raised by pylint 4.2.1"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/430211f048985d5c8a09288b47066046703fc062",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/0a323d2d6a3e528c57919747cb2332417612b4d8",
+       "sha": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/0a323d2d6a3e528c57919747cb2332417612b4d8"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/b8051e6e8dbcf6e7696c434c56b799966ba6ee6b",
+       "sha": "b8051e6e8dbcf6e7696c434c56b799966ba6ee6b",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b8051e6e8dbcf6e7696c434c56b799966ba6ee6b"
+      }
+     ],
+     "sha": "430211f048985d5c8a09288b47066046703fc062",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/430211f048985d5c8a09288b47066046703fc062"
+    },
+    {
+     "author": {
+      "login": "person-6",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge branch 'main' into pylint-4.2.1-fixes"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/b8051e6e8dbcf6e7696c434c56b799966ba6ee6b",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/aa49423ae38634b3bf039fc49093710fbb3f1be5",
+       "sha": "aa49423ae38634b3bf039fc49093710fbb3f1be5",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/aa49423ae38634b3bf039fc49093710fbb3f1be5"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/0a323d2d6a3e528c57919747cb2332417612b4d8",
+       "sha": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/0a323d2d6a3e528c57919747cb2332417612b4d8"
+      }
+     ],
+     "sha": "b8051e6e8dbcf6e7696c434c56b799966ba6ee6b",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b8051e6e8dbcf6e7696c434c56b799966ba6ee6b"
+    },
+    {
+     "author": {
+      "login": "person-6",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Fix the messages raised by pylint 4.2.1\n\n- Remove a ``dict-init-mutate`` suppression that is now useless.\n- Disable ``nan-comparison`` in ``TestApprox``: comparing an ``approx``\n  object with NaN is what these tests are checking.\n- Use the already imported ``nan`` instead of ``float(\"nan\")``.\n\nCo-Authored-By: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/aa49423ae38634b3bf039fc49093710fbb3f1be5",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/45dea6ca71ae2a13164154fb1f4c0fb7fd0b2587",
+       "sha": "45dea6ca71ae2a13164154fb1f4c0fb7fd0b2587",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/45dea6ca71ae2a13164154fb1f4c0fb7fd0b2587"
+      }
+     ],
+     "sha": "aa49423ae38634b3bf039fc49093710fbb3f1be5",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/aa49423ae38634b3bf039fc49093710fbb3f1be5"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15404 from person-1/fix/cache-dir-resolve-15295\n\nfix: resolve cache_dir and guard --cache-clear"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/0a323d2d6a3e528c57919747cb2332417612b4d8",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/980e8110fb24a454133ddce545025d5b38a22b9b",
+       "sha": "980e8110fb24a454133ddce545025d5b38a22b9b",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/980e8110fb24a454133ddce545025d5b38a22b9b"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/7a16a459377dd8aeeb7ca32ad1e32e985bc892ed",
+       "sha": "7a16a459377dd8aeeb7ca32ad1e32e985bc892ed",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/7a16a459377dd8aeeb7ca32ad1e32e985bc892ed"
+      }
+     ],
+     "sha": "0a323d2d6a3e528c57919747cb2332417612b4d8",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/0a323d2d6a3e528c57919747cb2332417612b4d8"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15688 from pytest-dev/pre-commit-ci-update-config\n\n[pre-commit.ci] pre-commit autoupdate"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/980e8110fb24a454133ddce545025d5b38a22b9b",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/aca0a38baba37dbabd54d6323710ee3150216034",
+       "sha": "aca0a38baba37dbabd54d6323710ee3150216034",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/aca0a38baba37dbabd54d6323710ee3150216034"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/b36f98ca0c44241e1550709314f893bf23fff328",
+       "sha": "b36f98ca0c44241e1550709314f893bf23fff328",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b36f98ca0c44241e1550709314f893bf23fff328"
+      }
+     ],
+     "sha": "980e8110fb24a454133ddce545025d5b38a22b9b",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/980e8110fb24a454133ddce545025d5b38a22b9b"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "cacheprovider: tag an existing empty cache dir so it can be cleared\n\npytest only wrote CACHEDIR.TAG when it created the cache dir itself, so\nwith the new --cache-clear guard a pre-created empty one, such as a\ncontainer volume, could never be cleared. Write only the tag there, not\n.gitignore or the README. A non-empty directory is still left alone."
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/7a16a459377dd8aeeb7ca32ad1e32e985bc892ed",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/b914ed597966425f48bc75464952f1c258ef0faf",
+       "sha": "b914ed597966425f48bc75464952f1c258ef0faf",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b914ed597966425f48bc75464952f1c258ef0faf"
+      }
+     ],
+     "sha": "7a16a459377dd8aeeb7ca32ad1e32e985bc892ed",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/7a16a459377dd8aeeb7ca32ad1e32e985bc892ed"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15414 from LiHuan02/fix-showfixtures-sort-crash\n\nfix: sort --fixtures output by display columns only"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/aca0a38baba37dbabd54d6323710ee3150216034",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/0a444c57b16a920aba94bbfe07a5ccf7cfdc2639",
+       "sha": "0a444c57b16a920aba94bbfe07a5ccf7cfdc2639",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/0a444c57b16a920aba94bbfe07a5ccf7cfdc2639"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/4e27a779b149364ecbc77b074af061e20636354e",
+       "sha": "4e27a779b149364ecbc77b074af061e20636354e",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/4e27a779b149364ecbc77b074af061e20636354e"
+      }
+     ],
+     "sha": "aca0a38baba37dbabd54d6323710ee3150216034",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/aca0a38baba37dbabd54d6323710ee3150216034"
+    },
+    {
+     "author": {
+      "login": "pre-commit-ci[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "[pre-commit.ci] pre-commit autoupdate\n\nupdates:\n- [github.com/astral-sh/ruff-pre-commit: v0.17.7 → v0.17.8](https://github.com/astral-sh/ruff-pre-commit/compare/v0.17.7...v0.17.8)\n- [github.com/pre-commit/mirrors-mypy: v2.4.1 → v2.5.0](https://github.com/pre-commit/mirrors-mypy/compare/v2.4.1...v2.5.0)"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/b36f98ca0c44241e1550709314f893bf23fff328",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/0a444c57b16a920aba94bbfe07a5ccf7cfdc2639",
+       "sha": "0a444c57b16a920aba94bbfe07a5ccf7cfdc2639",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/0a444c57b16a920aba94bbfe07a5ccf7cfdc2639"
+      }
+     ],
+     "sha": "b36f98ca0c44241e1550709314f893bf23fff328",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/b36f98ca0c44241e1550709314f893bf23fff328"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15343 from obaseyi2/fix/rm-rf-readonly-parent-15341\n\nFix cleanup of empty directories under read-only parents"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/0a444c57b16a920aba94bbfe07a5ccf7cfdc2639",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/d1be9125e96cf00b919825f2a764d5de7f2ca8e0",
+       "sha": "d1be9125e96cf00b919825f2a764d5de7f2ca8e0",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/d1be9125e96cf00b919825f2a764d5de7f2ca8e0"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/6a794d38ea9f01f06b6ce5317a144570be3d9f0d",
+       "sha": "6a794d38ea9f01f06b6ce5317a144570be3d9f0d",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/6a794d38ea9f01f06b6ce5317a144570be3d9f0d"
+      }
+     ],
+     "sha": "0a444c57b16a920aba94bbfe07a5ccf7cfdc2639",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/0a444c57b16a920aba94bbfe07a5ccf7cfdc2639"
+    },
+    {
+     "author": {
+      "login": "person-7",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Report invalid minversion and verbosity_assertions at startup (#15685)\n\n`minversion = abc` reached packaging's Version() unguarded, so pytest\ncrashed with an InvalidVersion traceback. Raise a UsageError instead.\n\n`verbosity_assertions` was only read when an assertion failed, so a\nbad value went unnoticed on a passing run and replaced the assertion\ndiff with a UsageError traceback on a failing one. Validate it in\npytest_configure, next to the truncation limits.\n\nCloses #15684"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/d1be9125e96cf00b919825f2a764d5de7f2ca8e0",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/cda6f649446fa5914d02c678404d3c50f6f6c6ea",
+       "sha": "cda6f649446fa5914d02c678404d3c50f6f6c6ea",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/cda6f649446fa5914d02c678404d3c50f6f6c6ea"
+      }
+     ],
+     "sha": "d1be9125e96cf00b919825f2a764d5de7f2ca8e0",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/d1be9125e96cf00b919825f2a764d5de7f2ca8e0"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15676 from Yaraill/test/guard-deprecated-unformatted-warning\n\ntest: guard against shared Warning instances in _pytest.deprecated"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/cda6f649446fa5914d02c678404d3c50f6f6c6ea",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/7586d9531944a185895592449c0ffad1b8e41991",
+       "sha": "7586d9531944a185895592449c0ffad1b8e41991",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/7586d9531944a185895592449c0ffad1b8e41991"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/a8eca47fb88fe3399296936346af6361b7fe827d",
+       "sha": "a8eca47fb88fe3399296936346af6361b7fe827d",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/a8eca47fb88fe3399296936346af6361b7fe827d"
+      }
+     ],
+     "sha": "cda6f649446fa5914d02c678404d3c50f6f6c6ea",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/cda6f649446fa5914d02c678404d3c50f6f6c6ea"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15613 from person-8/cursor/fix-parametrize-exception-frames-6fa4\n\nStop parametrized exception instances from keeping test frames alive"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/7586d9531944a185895592449c0ffad1b8e41991",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/9db96df38251e6214b4be103d2aa21897594fbd4",
+       "sha": "9db96df38251e6214b4be103d2aa21897594fbd4",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/9db96df38251e6214b4be103d2aa21897594fbd4"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/034aa0bfc5c434b9d20ce21283431abfc4674b08",
+       "sha": "034aa0bfc5c434b9d20ce21283431abfc4674b08",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/034aa0bfc5c434b9d20ce21283431abfc4674b08"
+      }
+     ],
+     "sha": "7586d9531944a185895592449c0ffad1b8e41991",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/7586d9531944a185895592449c0ffad1b8e41991"
+    },
+    {
+     "author": {
+      "login": "person-4",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Keep user site importable when HOME is redirected (#15569)\n\n* Keep user site importable when HOME is redirected\n\nAssisted-by: GPT-6 Luna\n\n* Address review\n\nAssisted-by: GPT-6 Luna\n\n* Pin the user base only when the user site is in use\n\nAssisted-by: GPT-6 Luna\n\n* Cover both user site guard conditions in tests\n\nAssisted-by: GPT-6 Luna"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/9db96df38251e6214b4be103d2aa21897594fbd4",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/d44655787fe62ea915000c8f138ee0045103c908",
+       "sha": "d44655787fe62ea915000c8f138ee0045103c908",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/d44655787fe62ea915000c8f138ee0045103c908"
+      }
+     ],
+     "sha": "9db96df38251e6214b4be103d2aa21897594fbd4",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/9db96df38251e6214b4be103d2aa21897594fbd4"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #15590 from s-fiori/hw6-15376-encoding\n\nSet UTF-8 mode for pytester subprocesses"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/d44655787fe62ea915000c8f138ee0045103c908",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/1ea3d2a3d4b1d1f58907e2764291d3149d44c242",
+       "sha": "1ea3d2a3d4b1d1f58907e2764291d3149d44c242",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/1ea3d2a3d4b1d1f58907e2764291d3149d44c242"
+      },
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/8a82cd59cf2f4f2cdb81afdec462d652b4e5caa7",
+       "sha": "8a82cd59cf2f4f2cdb81afdec462d652b4e5caa7",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/8a82cd59cf2f4f2cdb81afdec462d652b4e5caa7"
+      }
+     ],
+     "sha": "d44655787fe62ea915000c8f138ee0045103c908",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/d44655787fe62ea915000c8f138ee0045103c908"
+    },
+    {
+     "author": {
+      "login": "person-8",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Restore parametrized exceptions after teardown reporting"
+     },
+     "html_url": "https://github.com/pytest-dev/pytest/commit/034aa0bfc5c434b9d20ce21283431abfc4674b08",
+     "parents": [
+      {
+       "html_url": "https://github.com/pytest-dev/pytest/commit/e428f6392062a296e81d6f498c762f7785455ca4",
+       "sha": "e428f6392062a296e81d6f498c762f7785455ca4",
+       "url": "https://api.github.com/repos/pytest-dev/pytest/commits/e428f6392062a296e81d6f498c762f7785455ca4"
+      }
+     ],
+     "sha": "034aa0bfc5c434b9d20ce21283431abfc4674b08",
+     "url": "https://api.github.com/repos/pytest-dev/pytest/commits/034aa0bfc5c434b9d20ce21283431abfc4674b08"
+    }
+   ],
+   "headers": {
+    "link": "<https://api.github.com/repositories/37489525/commits?per_page=30&sha=d724b39372f859f2ef4f95fab1d7bfdd27c6234f&page=2>; rel=\"next\", <https://api.github.com/repositories/37489525/commits?per_page=30&sha=d724b39372f859f2ef4f95fab1d7bfdd27c6234f&page=604>; rel=\"last\""
+   },
+   "status": 200
+  },
+  "https://api.github.com/repos/pytest-dev/pytest/community/profile": {
+   "body": {
+    "files": {
+     "code_of_conduct_file": {
+      "html_url": "https://github.com/pytest-dev/pytest/blob/main/CODE_OF_CONDUCT.md",
+      "url": "https://api.github.com/repos/pytest-dev/pytest/contents/CODE_OF_CONDUCT.md"
+     },
+     "contributing": {
+      "html_url": "https://github.com/pytest-dev/pytest/blob/main/CONTRIBUTING.rst",
+      "url": "https://api.github.com/repos/pytest-dev/pytest/contents/CONTRIBUTING.rst"
+     },
+     "pull_request_template": {
+      "html_url": "https://github.com/pytest-dev/pytest/blob/main/.github/PULL_REQUEST_TEMPLATE.md",
+      "url": "https://api.github.com/repos/pytest-dev/pytest/contents/.github/PULL_REQUEST_TEMPLATE.md"
+     }
+    },
+    "updated_at": "2026-08-12T20:48:39Z"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/pytest-dev/pytest/git/trees/HEAD?recursive=1": {
+   "body": {
+    "sha": "d724b39372f859f2ef4f95fab1d7bfdd27c6234f",
+    "tree": [
+     {
+      "path": ".git-blame-ignore-revs",
+      "type": "blob"
+     },
+     {
+      "path": ".git_archival.txt",
+      "type": "blob"
+     },
+     {
+      "path": ".gitattributes",
+      "type": "blob"
+     },
+     {
+      "path": ".github/FUNDING.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/1_bug_report.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/2_feature_request.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/3_security_vulnerability.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "type": "blob"
+     },
+     {
+      "path": ".github/chronographer.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/config.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/dependabot.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/labels.toml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/patchback.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/deploy.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/doc-check-links.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/prepare-release-pr.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/stale.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/test.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/update-plugin-list.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".gitignore",
+      "type": "blob"
+     },
+     {
+      "path": ".mailmap",
+      "type": "blob"
+     },
+     {
+      "path": ".pre-commit-config.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".readthedocs.yaml",
+      "type": "blob"
+     },
+     {
+      "path": "AUTHORS",
+      "type": "blob"
+     },
+     {
+      "path": "CHANGELOG.rst",
+      "type": "blob"
+     },
+     {
+      "path": "CITATION",
+      "type": "blob"
+     },
+     {
+      "path": "CODE_OF_CONDUCT.md",
+      "type": "blob"
+     },
+     {
+      "path": "CONTRIBUTING.rst",
+      "type": "blob"
+     },
+     {
+      "path": "LICENSE",
+      "type": "blob"
+     },
+     {
+      "path": "MANIFEST.in",
+      "type": "blob"
+     },
+     {
+      "path": "OPENCOLLECTIVE.rst",
+      "type": "blob"
+     },
+     {
+      "path": "README.rst",
+      "type": "blob"
+     },
+     {
+      "path": "RELEASING.rst",
+      "type": "blob"
+     },
+     {
+      "path": "SECURITY.md",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/10406.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/10651.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/11805.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/12235.doc.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/12582.improvement.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/12731.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/13218.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/13224.improvement.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/13296.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/13986.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/14218.feature.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/14329.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/14630.improvement.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/14920.improvement.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/14940.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15174.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15201.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15237.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15284.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15290.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15290.deprecation.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15295.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15337.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15341.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15361.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15370.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15376.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15378.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15406.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15410.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15412.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15416.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15432.feature.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15435.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15446.doc.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15453.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15468.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15483.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15565.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15570.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15572.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15583.feature.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15605.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15618.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15619.improvement.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15624.doc.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15637.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15642.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15647.doc.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15654.doc.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15676.misc.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15684.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/15698.contrib.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/2353.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/4389.breaking.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/4871.improvement.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/5675.improvement.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/7623.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/8654.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/8748.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/8835.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/9582.bugfix.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/9586.improvement.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/README.rst",
+      "type": "blob"
+     },
+     {
+      "path": "changelog/_template.rst",
+      "type": "blob"
+     },
+     {
+      "path": "codecov.yml",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/adopt.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/backwards-compatibility.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/broken-dep-constraints.txt",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/builtin.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/changelog.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/contact.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/contents.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/contributing.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/deprecations.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/development_guide.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/funcarg_compare.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/funcargs.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/getting-started.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/historical-notes.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/history.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/index.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/license.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/naming20.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/recwarn.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/requirements.txt",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/sponsor.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/talks.rst",
+      "type": "blob"
+     },
+     {
+      "path": "doc/en/yieldfixture.rst",
+      "type": "blob"
+     },
+     {
+      "path": "pyproject.toml",
+      "type": "blob"
+     },
+     {
+      "path": "scripts/release.major.rst",
+      "type": "blob"
+     },
+     {
+      "path": "scripts/release.minor.rst",
+      "type": "blob"
+     },
+     {
+      "path": "scripts/release.patch.rst",
+      "type": "blob"
+     },
+     {
+      "path": "scripts/release.pre.rst",
+      "type": "blob"
+     },
+     {
+      "path": "testing/example_scripts/README.rst",
+      "type": "blob"
+     },
+     {
+      "path": "testing/plugins_integration/README.rst",
+      "type": "blob"
+     },
+     {
+      "path": "testing/plugins_integration/requirements.txt",
+      "type": "blob"
+     },
+     {
+      "path": "tox.ini",
+      "type": "blob"
+     },
+     {
+      "path": "uv.lock",
+      "type": "blob"
+     }
+    ],
+    "truncated": false,
+    "url": "https://api.github.com/repos/pytest-dev/pytest/git/trees/d724b39372f859f2ef4f95fab1d7bfdd27c6234f"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pytest-dev/.github/HEAD/.github/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/pytest-dev/.github/HEAD/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/pytest-dev/pytest/d724b39372f859f2ef4f95fab1d7bfdd27c6234f/.github/PULL_REQUEST_TEMPLATE.md": {
+   "body": "<!--\nThanks for submitting a PR, your contribution is really appreciated!\n\nHere is a quick checklist that should be present in PRs.\n\n- [ ] Include documentation when adding new features.\n- [ ] Include new tests or update existing tests when applicable.\n- [X] Allow maintainers to push and squash when merging my commits. Please uncheck this if you prefer to squash the commits yourself.\n\nIf this change fixes an issue, please:\n\n- [ ] Add text like ``closes #XYZW`` to the PR description and/or commits (where ``XYZW`` is the issue number). See the [github docs](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) for more information.\n\n> [!IMPORTANT]\n> **Unsupervised agentic contributions are not accepted**. See our [AI/LLM-Assisted Contributions Policy](https://github.com/pytest-dev/pytest/blob/main/CONTRIBUTING.rst#aillm-assisted-contributions-policy).\n\n- [ ] If AI agents were used, they are credited in `Co-authored-by` commit trailers.\n\nUnless your change is trivial or a small documentation fix (e.g., a typo or reword of a small section) please:\n\n- [ ] Create a new changelog file in the `changelog` directory, with a name like `<ISSUE NUMBER>.<TYPE>.rst`. See [changelog/README.rst](https://github.com/pytest-dev/pytest/blob/main/changelog/README.rst) for details.\n\n  Write sentences in the **past or present tense**, examples:\n\n  * *Improved verbose diff output with sequences.*\n  * *Terminal summary statistics now use multiple colors.*\n\n  Also make sure to end the sentence with a `.`.\n\n- [ ] Add yourself to `AUTHORS` in alphabetical order.\n-->\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pytest-dev/pytest/d724b39372f859f2ef4f95fab1d7bfdd27c6234f/CODE_OF_CONDUCT.md": {
+   "body": "# Contributor Covenant Code of Conduct\n\n## Our Pledge\n\nIn the interest of fostering an open and welcoming environment, we as\ncontributors and maintainers pledge to making participation in our project and\nour community a harassment-free experience for everyone, regardless of age, body\nsize, disability, ethnicity, sex characteristics, gender identity and expression,\nlevel of experience, education, socio-economic status, nationality, personal\nappearance, race, religion, or sexual identity and orientation.\n\n## Our Standards\n\nExamples of behavior that contributes to creating a positive environment\ninclude:\n\n* Using welcoming and inclusive language\n* Being respectful of differing viewpoints and experiences\n* Gracefully accepting constructive criticism\n* Focusing on what is best for the community\n* Showing empathy towards other community members\n\nExamples of unacceptable behavior by participants include:\n\n* The use of sexualized language or imagery and unwelcome sexual attention or\n advances\n* Trolling, insulting/derogatory comments, and personal or political attacks\n* Public or private harassment\n* Publishing others' private information, such as a physical or electronic\n address, without explicit permission\n* Other conduct which could reasonably be considered inappropriate in a\n professional setting\n\n## Our Responsibilities\n\nProject maintainers are responsible for clarifying the standards of acceptable\nbehavior and are expected to take appropriate and fair corrective action in\nresponse to any instances of unacceptable behavior.\n\nProject maintainers have the right and responsibility to remove, edit, or\nreject comments, commits, code, wiki edits, issues, and other contributions\nthat are not aligned to this Code of Conduct, or to ban temporarily or\npermanently any contributor for other behaviors that they deem inappropriate,\nthreatening, offensive, or harmful.\n\n## Scope\n\nThis Code of Conduct applies both within project spaces and in public spaces\nwhen an individual is representing the project or its community. Examples of\nrepresenting a project or community include using an official project e-mail\naddress, posting via an official social media account, or acting as an appointed\nrepresentative at an online or offline event. Representation of a project may be\nfurther defined and clarified by project maintainers.\n\n## Enforcement\n\nInstances of abusive, harassing, or otherwise unacceptable behavior may be\nreported by contacting the project team at somebody@example.com. All\ncomplaints will be reviewed and investigated and will result in a response that\nis deemed necessary and appropriate to the circumstances. The project team is\nobligated to maintain confidentiality with regard to the reporter of an incident.\nFurther details of specific enforcement policies may be posted separately.\n\nProject maintainers who do not follow or enforce the Code of Conduct in good\nfaith may face temporary or permanent repercussions as determined by other\nmembers of the project's leadership.\n\nThe somebody@example.com address is routed to the following people who can also be\ncontacted individually:\n\n- Somebody ([@person-9](https://github.com/person-9)): somebody@example.com\n- Somebody ([@person-10](https://github.com/person-10)): somebody@example.com\n- Somebody ([@person-11](https://github.com/person-11)): somebody@example.com\n\n## Attribution\n\nThis Code of Conduct is adapted from the [Contributor Covenant][homepage], version 1.4,\navailable at https://www.contributor-covenant.org/version/1/4/code-of-conduct.html\n\n[homepage]: https://www.contributor-covenant.org\n\nFor answers to common questions about this code of conduct, see\nhttps://www.contributor-covenant.org/faq\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pytest-dev/pytest/d724b39372f859f2ef4f95fab1d7bfdd27c6234f/CONTRIBUTING.rst": {
+   "body": "============================\nContributing\n============================\n\nContributions are highly welcomed and appreciated.  Every little bit of help counts,\nso do not hesitate!\n\n\n.. _submitfeedback:\n\nFeature requests and feedback\n-----------------------------\n\nDo you like pytest?  Share some love on social media or in your blog posts!\n\nWe'd also like to hear about your propositions and suggestions.  Feel free to\n`submit them as issues <https://github.com/pytest-dev/pytest/issues>`_ and:\n\n* Explain in detail how they should work.\n* Keep the scope as narrow as possible.  This will make it easier to implement.\n\n\n.. _reportbugs:\n\nReport bugs\n-----------\n\nReport bugs for pytest in the `issue tracker <https://github.com/pytest-dev/pytest/issues>`_.\n\nIf you are reporting a bug, please include:\n\n* Your operating system name and version.\n* Any details about your local setup that might be helpful in troubleshooting,\n  specifically the Python interpreter version, installed libraries, and pytest\n  version.\n* Detailed steps to reproduce the bug.\n\nIf you can write a demonstration test that currently fails but should pass\n(xfail), that is a very useful commit to make as well, even if you cannot\nfix the bug itself.\n\n\n.. _fixbugs:\n\nFix bugs\n--------\n\nLook through the `GitHub issues for bugs <https://github.com/pytest-dev/pytest/labels/type:%20bug>`_.\nSee also the `\"good first issue\" issues <https://github.com/pytest-dev/pytest/labels/good%20first%20issue>`_\nthat are friendly to new contributors.\n\n`Talk to developers <https://docs.pytest.org/en/stable/contact.html>`_ to find out how you can fix specific bugs. To indicate that you are going\nto work on a particular issue, add a comment to that effect on the specific issue.\n\nDon't forget to check the issue trackers of your favourite plugins, too!\n\n.. _writeplugins:\n\nImplement features\n------------------\n\nLook through the `GitHub issues for enhancements <https://github.com/pytest-dev/pytest/labels/type:%20enhancement>`_.\n\n`Talk to developers <https://docs.pytest.org/en/stable/contact.html>`_ to find out how you can implement specific\nfeatures.\n\nWrite documentation\n-------------------\n\nPytest could always use more documentation.  What exactly is needed?\n\n* More complementary documentation.  Have you perhaps found something unclear?\n* Documentation translations.  We currently have only English.\n* Docstrings.  There can never be too many of them.\n* Blog posts, articles and such -- they're all very appreciated.\n\nYou can also edit documentation files directly in the GitHub web interface,\nwithout using a local copy.  This can be convenient for small fixes.\n\n.. note::\n    Build the documentation locally with the following command:\n\n    .. code:: bash\n\n        $ tox -e docs\n\n    The built documentation should be available in ``doc/en/_build/html``,\n    where 'en' refers to the documentation language.\n\nPytest has an API reference which in large part is\n`generated automatically <https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html>`_\nfrom the docstrings of the documented items. Pytest uses the\n`Sphinx docstring format <https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html>`_.\nFor example:\n\n.. code-block:: python\n\n    def my_function(arg: ArgType) -> Foo:\n        \"\"\"Do important stuff.\n\n        More detailed info here, in separate paragraphs from the subject line.\n        Use proper sentences -- start sentences with capital letters and end\n        with periods.\n\n        Can include annotated documentation:\n\n        :param short_arg: An argument which determines stuff.\n        :param long_arg:\n            A long explanation which spans multiple lines, overflows\n            like this.\n        :returns: The result.\n        :raises ValueError:\n            Detailed information when this can happen.\n\n        .. versionadded:: 6.0\n\n        Including types into the annotations above is not necessary when\n        type-hinting is being used (as in this example).\n        \"\"\"\n\n\n.. _submitplugin:\n\nSubmitting Plugins to pytest-dev\n--------------------------------\n\nDevelopment of the pytest core, support code, and some plugins happens\nin repositories living under the ``pytest-dev`` organisations:\n\n- `pytest-dev on GitHub <https://github.com/pytest-dev>`_\n\nAll pytest-dev Contributors team members have write access to all contained\nrepositories.  Pytest core and plugins are generally developed\nusing `pull requests`_ to respective repositories.\n\nThe objectives of the ``pytest-dev`` organisation are:\n\n* Having a central location for popular pytest plugins\n* Sharing some of the maintenance responsibility (in case a maintainer no\n  longer wishes to maintain a plugin)\n\nYou can submit your plugin by posting a new topic in the `pytest-dev GitHub Discussions\n<https://github.com/pytest-dev/pytest/discussions>`_ pointing to your existing pytest plugin repository which must have\nthe following:\n\n- PyPI presence with packaging metadata that contains a ``pytest-``\n  prefixed name, version number, authors, short and long description.\n\n- a `tox configuration <https://tox.readthedocs.io/en/latest/config.html#configuration-discovery>`_\n  for running tests using `tox <https://tox.readthedocs.io>`_.\n\n- a ``README`` describing how to use the plugin and on which\n  platforms it runs.\n\n- a ``LICENSE`` file containing the licensing information, with\n  matching info in its packaging metadata.\n\n- an issue tracker for bug reports and enhancement requests.\n\n- a `changelog <https://keepachangelog.com/>`_.\n\nIf no contributor strongly objects and two agree, the repository can then be\ntransferred to the ``pytest-dev`` organisation.\n\nHere's a rundown of how a repository transfer usually proceeds\n(using a repository named ``joedoe/pytest-xyz`` as example):\n\n* ``joedoe`` transfers repository ownership to ``pytest-dev`` administrator ``calvin``.\n* ``calvin`` creates ``pytest-xyz-admin`` and ``pytest-xyz-developers`` teams, inviting ``joedoe`` to both as **maintainer**.\n* ``calvin`` transfers repository to ``pytest-dev`` and configures team access:\n\n  - ``pytest-xyz-admin`` **admin** access;\n  - ``pytest-xyz-developers`` **write** access;\n\nThe ``pytest-dev/Contributors`` team has write access to all projects, and\nevery project administrator is in it. We recommend that each plugin has at least three\npeople who have the right to release to PyPI.\n\nRepository owners can rest assured that no ``pytest-dev`` administrator will ever make\nreleases of your repository or take ownership in any way, except in rare cases\nwhere someone becomes unresponsive after months of contact attempts.\nAs stated, the objective is to share maintenance and avoid \"plugin-abandon\".\n\n\n.. _ai-contributions:\n\nAI/LLM-Assisted Contributions Policy\n-------------------------------------\n\nWe welcome contributions from all developers, including those who use AI/LLM tools\nas part of their workflow. We genuinely encourage you to reach for these tools when\nthey help you learn, explore, and produce better work. However, we have requirements\nto protect the time and effort of our reviewers:\n\n**We use these tools ourselves.** Several pytest-core maintainers have access to\nAnthropic's open-source grant (including Opus on Claude Max). We reach for AI daily\nand value it - which is exactly why this policy is about *human effort*, not about the\ntools. The bar is the one we hold ourselves to: understand what you ship, and stand\nbehind it.\n\n**Real effort earns real investment.** If you have genuinely worked on a change - even\na rough or imperfect one - and can talk about it, we are glad to review it, give\nfeedback, and help you improve it, AI-assisted or not. What we ask for is your\nengagement, not perfection. The line is human effort and accountability, never the\ntools you used to get there.\n\n**You are responsible for your contribution.** Regardless of how the code was\nproduced, the person submitting a pull request must understand the changes and be\nable to respond to review feedback. If a reviewer asks questions or requests changes,\nthey expect to interact with someone who can engage substantively, not an automated\nloop replaying prompts.\n\n**Purely agentic contributions are not accepted.** Pull requests that are entirely\ngenerated by AI agents, with no meaningful human review, understanding, or oversight,\nwill be closed. Every contribution must demonstrate that a human has reviewed,\nunderstood, and taken responsibility for the changes. If you submit it, you own it.\n\n**Unattended automation is an attack on the commons.** A contribution that shows\nlittle to no human effort - unattended agent output, bulk-generated changes, PRs the\nauthor cannot explain - is not collaboration. It is a denial-of-service on a volunteer\nteam: it spends finite review capacity that belongs to people who are genuinely trying\nto learn and build. This is bigger than pytest - flooding *any* open-source project\nwith unattended AI output is hostile to a shared resource all of us depend on.\n\n**We recognize the patterns, and we ban with prejudice.** Having driven these tools\ndaily, we know the tell-tale signatures of unattended agent output (\"clankers\"): the\ngeneric commit prose, the confidently-wrong diffs, the inability to answer a simple\n\"why,\" the drive-by PR against an issue the author never engaged with. We will be\nhonest: the last several months of painful, low-quality bot contributions have left us\ntrigger-happy, and when those patterns show up we no longer spend a review cycle\ncoaxing a bot - we close and ban with prejudice. If you are a real person who happens\nto trip a false positive, just talk to us; a human who understands their change is\nalways welcome, and we would far rather talk to you than to a script.\n\n**Credit AI tools via attribution.** If AI agents helped produce your code,\ncommits, PR descriptions, comments, or other contributions, make sure to credit\nthe tools you used. That helps reviewers set expectations and adapt their reviews\nto provide the kinds of feedback most useful for either manually written or\nLLM-generated content. In commit messages, use either a ``Co-authored-by`` or\n``Assisted-by:`` trailer which identifies the tool and model used.\n\n\nContext\n~~~~~~~\n\nWith the advent of unsupervised agentic tools like OpenClaw,\nthere has been a rise in low-quality contributions\nwhere an agent produces a large number of low-quality pull requests.\nOftentimes this can look similar to a human beginner with new access to tools\nand trying to learn, but in practice it is usually an unsupervised agentic tool\ngenerating changes without meaningful human review.\n\nWhen a human contributor is learning, we are glad to invest time to help,\ngive feedback, and guide them in the right direction. With fully agentic,\nunsupervised tools, that same review effort does not support anyone's learning\nor growth. Instead, it diverts limited maintainer time away from improving the\nproject and supporting engaged contributors.\n\nThere is also an asymmetry at play: someone is prioritizing what we review\nwithout making an equivalent investment of time or effort.\nWhen a contributor works on an issue themselves, they invest real time, effectively\nearning influence over what the project focuses on. Unsupervised agentic contributions\nexpect to set that priority at near-zero cost to the sender, while shifting the\nentire burden onto maintainers.\n\nFully agentic contributions invert the intended benefit of these tools: rather than\nsaving time, they create avoidable review and triage work. There is no accountable\nhuman author thoughtfully iterating on feedback, only automated output driven\nby prompts.\n\nFrom our own experience using coding agents, we know they must be carefully prompted,\nsupervised, and checked by humans. Even modern models can make serious mistakes when\noperating at framework or tooling level, and those mistakes can be subtle and\ntime-consuming to diagnose.\n\nRunning such tools unsupervised on open-source projects imposes this cost on\nmaintainers and other contributors without their consent. Our goal with this policy\nis to set clear expectations, protect reviewer time, and ensure that contributions\nremain collaborative, respectful, and sustainable.\n\n\n.. _`pull requests`:\n.. _pull-requests:\n\nPreparing Pull Requests\n-----------------------\n\nShort version\n~~~~~~~~~~~~~\n\n#. Fork the repository.\n#. Fetch tags from upstream if necessary (if you cloned only main `git fetch --tags https://github.com/pytest-dev/pytest`).\n#. Enable and install `pre-commit <https://pre-commit.com>`_ to ensure style-guides and code checks are followed.\n#. Follow `PEP-8 <https://www.python.org/dev/peps/pep-0008/>`_ for naming.\n#. Tests are run using ``tox``::\n\n    tox -e linting,py313\n\n   The test environments above are usually enough to cover most cases locally.\n\n#. Write a ``changelog`` entry: ``changelog/2574.bugfix.rst``, use issue id number\n   and one of ``feature``, ``improvement``, ``bugfix``, ``doc``, ``deprecation``,\n   ``breaking``, ``vendor``, ``packaging``, ``contrib``, or ``misc`` for the issue type.\n\n\n#. Unless your change is a trivial or a documentation fix (e.g., a typo or reword of a small section) please\n   add yourself to the ``AUTHORS`` file, in alphabetical order.\n\n\nLong version\n~~~~~~~~~~~~\n\nWhat is a \"pull request\"?  It informs the project's core developers about the\nchanges you want to review and merge.  Pull requests are stored on\n`GitHub servers <https://github.com/pytest-dev/pytest/pulls>`_.\nOnce you send a pull request, we can discuss its potential modifications and\neven add more commits to it later on. There's an excellent tutorial on how Pull\nRequests work in the\n`GitHub Help Center <https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests>`_.\n\nHere is a simple overview, with pytest-specific bits:\n\n#. Fork the\n   `pytest GitHub repository <https://github.com/pytest-dev/pytest>`__.  It's\n   fine to use ``pytest`` as your fork repository name because it will live\n   under your user.\n\n#. Clone your fork locally using `git <https://git-scm.com/>`_ and create a branch::\n\n    $ git clone somebody@example.com:YOUR_GITHUB_USERNAME/pytest.git\n    $ cd pytest\n    $ git fetch --tags https://github.com/pytest-dev/pytest\n    # now, create your own branch off \"main\":\n\n        $ git checkout -b your-bugfix-branch-name main\n\n   Given we have \"major.minor.micro\" version numbers, bug fixes will usually\n   be released in micro releases whereas features will be released in\n   minor releases and incompatible changes in major releases.\n\n   You will need the tags to test locally, so be sure you have the tags from the main repository. If you suspect you don't, set the main repository as upstream and fetch the tags::\n\n     $ git remote add upstream https://github.com/pytest-dev/pytest\n     $ git fetch upstream --tags\n\n   If you need some help with Git, follow this quick start\n   guide: https://git.wiki.kernel.org/index.php/QuickStart\n\n#. Install `pre-commit <https://pre-commit.com>`_ and its hook on the pytest repo::\n\n     $ pip install --user pre-commit\n     $ pre-commit install\n\n   Afterwards ``pre-commit`` will run whenever you commit.\n\n   https://pre-commit.com/ is a framework for managing and maintaining multi-language pre-commit hooks\n   to ensure code-style and code formatting is consistent.\n\n#. Install tox\n\n   Tox is used to run all the tests and will automatically setup virtualenvs\n   to run the tests in.\n   (will implicitly use https://virtualenv.pypa.io/en/latest/)::\n\n    $ pip install tox\n\n#. Run all the tests\n\n   You need to have a supported Python version available in your system.  Now\n   running tests is as simple as issuing this command::\n\n    $ tox -e linting,py\n\n   This command will run tests via the \"tox\" tool against your default Python\n   version and also perform \"lint\" coding-style checks.\n\n#. You can now edit your local working copy and run the tests again as necessary. Please follow `PEP-8 <https://www.python.org/dev/peps/pep-0008/>`_ for naming.\n\n   You can pass different options to ``tox``. For example, to run tests on Python 3.13 and pass options to pytest\n   (e.g. enter pdb on failure) you can do::\n\n    $ tox -e py313 -- --pdb\n\n   Or to only run tests in a particular test module on Python 3.12::\n\n    $ tox -e py312 -- testing/test_config.py\n\n\n   When committing, ``pre-commit`` will re-format the files if necessary.\n\n#. If instead of using ``tox`` you prefer to run the tests directly, then we suggest to create a virtual environment and\n   install the project together with the ``dev`` :pep:`735` dependency group (requires ``pip`` 25.1+)::\n\n       $ python3 -m venv .venv\n       $ source .venv/bin/activate  # Linux\n       $ .venv/Scripts/activate.bat  # Windows\n       $ pip install -e . --group dev\n\n   Alternatively, with ``uv``::\n\n       $ uv sync --group dev\n\n   Afterwards, you can edit the files and run pytest normally::\n\n       $ pytest testing/test_config.py\n\n#. Create a new changelog entry in ``changelog``. The file should be named ``<issueid>.<type>.rst``,\n   where *issueid* is the number of the issue related to the change and *type* is one of\n   ``feature``, ``improvement``, ``bugfix``, ``doc``, ``deprecation``, ``breaking``, ``vendor``,\n   ``packaging``, ``contrib``, or ``misc``.\n   You may skip creating the changelog entry if the change doesn't affect the\n   documented behaviour of pytest.\n\n#. Add yourself to ``AUTHORS`` file if not there yet, in alphabetical order.\n\n#. Commit and push once your tests pass and you are happy with your change(s)::\n\n    $ git commit -a -m \"<commit message>\"\n    $ git push -u\n\n#. Finally, submit a pull request through the GitHub website using this data::\n\n    head-fork: YOUR_GITHUB_USERNAME/pytest\n    compare: your-branch-name\n\n    base-fork: pytest-dev/pytest\n    base: main\n\n\nWriting Tests\n~~~~~~~~~~~~~\n\nWriting tests for plugins or for pytest itself is often done using the `pytester fixture <https://docs.pytest.org/en/stable/reference/reference.html#pytester>`_, as a \"black-box\" test.\n\nFor example, to ensure a simple test passes you can write:\n\n.. code-block:: python\n\n    def test_true_assertion(pytester):\n        pytester.makepyfile(\"\"\"\n            def test_foo():\n                assert True\n        \"\"\")\n        result = pytester.runpytest()\n        result.assert_outcomes(failed=0, passed=1)\n\n\nAlternatively, it is possible to make checks based on the actual output of the terminal using\n*glob-like* expressions:\n\n.. code-block:: python\n\n    def test_true_assertion(pytester):\n        pytester.makepyfile(\"\"\"\n            def test_foo():\n                assert False\n        \"\"\")\n        result = pytester.runpytest()\n        result.stdout.fnmatch_lines([\"*assert False*\", \"*1 failed*\"])\n\nWhen choosing a file where to write a new test, take a look at the existing files and see if there's\none file which looks like a good fit. For example, a regression test about a bug in the ``--lf`` option\nshould go into ``test_cacheprovider.py``, given that this option is implemented in ``cacheprovider.py``.\nIf in doubt, go ahead and open a PR with your best guess and we can discuss this over the code.\n\nJoining the Development Team\n----------------------------\n\nCommit access is an invitation the development team extends once a contributor\nhas shown a developed sense for the project -- its scope, its conventions, and\nwhat a change costs the people who depend on it.  We look for that across\ncontributions, reviews and discussions rather than in any single pull request,\nso there is nothing to clear on demand; if we haven't reached out yet, that is\nnot a verdict on your work -- sometimes no-one has thought to offer.\n\nThe invitation does not change how you contribute: everyone goes through the\nsame pull-request-and-review process, and no-one merges their own pull requests\nunless already approved.  It does mean you can take a fuller part in the\ndevelopment process, since you can merge other contributors' pull requests once\nyou have reviewed them.\n\n\nMerge/squash guidelines\n-----------------------\n\nWhen a PR is approved and ready to be integrated to the ``main`` branch, one has the option to *merge* the commits unchanged, or *squash* all the commits into a single commit.\n\nHere are some guidelines on how to proceed, based on examples of a single PR commit history:\n\n1. Miscellaneous commits:\n\n   * ``Implement X``\n   * ``Fix test_a``\n   * ``Add myself to AUTHORS``\n   * ``fixup! Fix test_a``\n   * ``Update tests/test_integration.py``\n   * ``Merge origin/main into PR branch``\n   * ``Update tests/test_integration.py``\n\n   In this case, prefer to use the **Squash** merge strategy: the commit history is a bit messy (not in a derogatory way, often one just commits changes because they know the changes will eventually be squashed together), so squashing everything into a single commit is best. You must clean up the commit message, making sure it contains useful details.\n\n2. Separate commits related to the same topic:\n\n   * ``Implement X``\n   * ``Add myself to AUTHORS``\n   * ``Update CHANGELOG for X``\n\n   In this case, prefer to use the **Squash** merge strategy: while the commit history is not \"messy\" as in the example above, the individual commits do not bring much value overall, specially when looking at the changes a few months/years down the line.\n\n3. Separate commits, each with their own topic (refactorings, renames, etc), but still have a larger topic/purpose.\n\n   * ``Refactor class X in preparation for feature Y``\n   * ``Remove unused method``\n   * ``Implement feature Y``\n\n   In this case, prefer to use the **Merge** strategy: each commit is valuable on its own, even if they serve a common topic overall. Looking at the history later, it is useful to have the removal of the unused method separately on its own commit, along with more information (such as how it became unused in the first place).\n\n4. Separate commits, each with their own topic, but without a larger topic/purpose other than improve the code base (using more modern techniques, improve typing, removing clutter, etc).\n\n   * ``Improve internal names in X``\n   * ``Add type annotations to Y``\n   * ``Remove unnecessary dict access``\n   * ``Remove unreachable code due to EOL Python``\n\n   In this case, prefer to use the **Merge** strategy: each commit is valuable on its own, and the information on each is valuable in the long term.\n\n\nAs mentioned, those are overall guidelines, not rules cast in stone. This topic was discussed in `#12633 <https://github.com/pytest-dev/pytest/discussions/12633>`_.\n\n\n*Backport PRs* (as those created automatically from a ``backport`` label) should always be **squashed**, as they preserve the original PR author.\n\n\nBackporting bug fixes for the next patch release\n------------------------------------------------\n\nPytest makes a feature release every few weeks or months. In between, patch releases\nare made to the previous feature release, containing bug fixes only. The bug fixes\nusually fix regressions, but may be any change that should reach users before the\nnext feature release.\n\nSuppose for example that the latest release was 1.2.3, and you want to include\na bug fix in 1.2.4 (check https://github.com/pytest-dev/pytest/releases for the\nactual latest release). The procedure for this is:\n\n#. First, make sure the bug is fixed in the ``main`` branch, with a regular pull\n   request, as described above. An exception to this is if the bug fix is not\n   applicable to ``main`` anymore.\n\nAutomatic method:\n\nAdd a ``backport 1.2.x`` label to the PR you want to backport. This will create\na backport PR against the ``1.2.x`` branch.\n\nManual method:\n\n#. ``git checkout origin/1.2.x -b backport-XXXX`` # use the main PR number here\n\n#. Locate the merge commit on the PR, in the *merged* message, for example:\n\n    nicoddemus merged commit 0f8b462 into pytest-dev:main\n\n#. ``git cherry-pick -x -m1 REVISION`` # use the revision you found above (``0f8b462``).\n\n#. Open a PR targeting ``1.2.x``:\n\n   * Prefix the message with ``[1.2.x]``.\n   * Delete the PR body, it usually contains a duplicate commit message.\n\n\nWho does the backporting\n~~~~~~~~~~~~~~~~~~~~~~~~\n\nAs mentioned above, bugs should first be fixed on ``main`` (except in rare occasions\nthat a bug only happens in a previous release). So, who should do the backport procedure described\nabove?\n\n1. If the bug was fixed by a core developer, it is the main responsibility of that core developer\n   to do the backport.\n2. However, often the merge is done by another maintainer, in which case it is nice of them to\n   do the backport procedure if they have the time.\n3. For bugs submitted by non-maintainers, it is expected that a core developer will do\n   the backport, normally the one that merged the PR on ``main``.\n4. If a non-maintainer notices a bug which is fixed on ``main`` but has not been backported\n   (due to maintainers forgetting to apply the *needs backport* or *backport x.x.x* labels, or just plain missing it),\n   they are also welcome to open a PR with the backport. The procedure is simple and really\n   helps with the maintenance of the project.\n\nAll the above are not rules, but merely some guidelines/suggestions on what we should expect\nabout backports.\n\nBackports should be **squashed** (rather than **merged**), as doing so preserves the original PR author correctly.\n\nHandling stale issues/PRs\n-------------------------\n\nStale issues/PRs are those where pytest contributors have asked for questions/changes\nand the authors didn't get around to answer/implement them yet after a somewhat long time, or\nthe discussion simply died because people seemed to lose interest.\n\nThere are many reasons why people don't answer questions or implement requested changes:\nthey might get busy, lose interest, or just forget about it,\nbut the fact is that this is very common in open source software.\n\nThe pytest team really appreciates every issue and pull request, but being a high-volume project\nwith many issues and pull requests being submitted daily, we try to reduce the number of stale\nissues and PRs by regularly closing them. When an issue/pull request is closed in this manner,\nit is by no means a dismissal of the topic being tackled by the issue/pull request, but it\nis just a way for us to clear up the queue and make the maintainers' work more manageable. Submitters\ncan always reopen the issue/pull request in their own time later if it makes sense.\n\nWhen to close\n~~~~~~~~~~~~~\n\nHere are a few general rules the maintainers use to decide when to close issues/PRs because\nof lack of inactivity:\n\n* Issues labeled ``question`` or ``needs information``: closed after 14 days inactive.\n* Issues labeled ``proposal``: closed after six months inactive.\n* Pull requests: after one month, consider pinging the author, update linked issue, or consider closing. For pull requests which are nearly finished, the team should consider finishing it up and merging it.\n\nThe above are **not hard rules**, but merely **guidelines**, and can be (and often are!) reviewed on a case-by-case basis.\n\nClosing pull requests\n~~~~~~~~~~~~~~~~~~~~~\n\nWhen closing a Pull Request, we should acknowledge the time, effort, and interest demonstrated by the person who submitted it. As mentioned previously, it is not the intent of the team to dismiss a stalled pull request entirely but to merely to clear up our queue, so a message like the one below is warranted when closing a pull request that went stale:\n\n    Hi <contributor>,\n\n    First of all, we would like to thank you for your time and effort on working on this, the pytest team deeply appreciates it.\n\n    We noticed it has been awhile since you have updated this PR, however. pytest is a high activity project, with many issues/PRs being opened daily, so it is hard for us maintainers to track which PRs are ready for merging, for review, or need more attention.\n\n    So for those reasons, we think it is best to close the PR for now, but with the only intention to clean up our queue, it is by no means a rejection of your changes. We still encourage you to re-open this PR (it is just a click of a button away) when you are ready to get back to it.\n\n    Again we appreciate your time for working on this, and hope you might get back to this at a later time!\n\n    <bye>\n\nClosing issues\n--------------\n\nWhen a pull request is submitted to fix an issue, add text like ``closes #XYZW`` to the PR description and/or commits (where ``XYZW`` is the issue number). See the `GitHub docs <https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword>`_ for more information.\n\nWhen an issue is due to user error (e.g. misunderstanding of a functionality), please politely explain to the user why the issue raised is really a non-issue and ask them to close the issue if they have no further questions. If the original requester is unresponsive, the issue will be handled as described in the section `Handling stale issues/PRs`_ above.\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pytest-dev/pytest/d724b39372f859f2ef4f95fab1d7bfdd27c6234f/README.rst": {
+   "body": ".. image:: https://github.com/pytest-dev/pytest/raw/main/doc/en/img/pytest_logo_curves.svg\n   :target: https://docs.pytest.org/en/stable/\n   :align: center\n   :height: 200\n   :alt: pytest\n\n\n------\n\n.. image:: https://img.shields.io/pypi/v/pytest.svg\n    :target: https://pypi.org/project/pytest/\n\n.. image:: https://img.shields.io/conda/vn/conda-forge/pytest.svg\n    :target: https://anaconda.org/conda-forge/pytest\n\n.. image:: https://img.shields.io/pypi/pyversions/pytest.svg\n    :target: https://pypi.org/project/pytest/\n\n.. image:: https://codecov.io/gh/pytest-dev/pytest/branch/main/graph/badge.svg\n    :target: https://codecov.io/gh/pytest-dev/pytest\n    :alt: Code coverage Status\n\n.. image:: https://github.com/pytest-dev/pytest/actions/workflows/test.yml/badge.svg\n    :target: https://github.com/pytest-dev/pytest/actions?query=workflow%3Atest\n\n.. image:: https://results.pre-commit.ci/badge/github/pytest-dev/pytest/main.svg\n   :target: https://results.pre-commit.ci/latest/github/pytest-dev/pytest/main\n   :alt: pre-commit.ci status\n\n.. image:: https://www.codetriage.com/pytest-dev/pytest/badges/users.svg\n    :target: https://www.codetriage.com/pytest-dev/pytest\n\n.. image:: https://readthedocs.org/projects/pytest/badge/?version=latest\n    :target: https://pytest.readthedocs.io/en/latest/?badge=latest\n    :alt: Documentation Status\n\n.. image:: https://img.shields.io/badge/Discord-pytest--dev-blue\n    :target: https://discord.com/invite/pytest-dev\n    :alt: Discord\n\n.. image:: https://img.shields.io/badge/Libera%20chat-%23pytest-orange\n    :target: https://web.libera.chat/#pytest\n    :alt: Libera chat\n\n\nThe ``pytest`` framework makes it easy to write small tests, yet\nscales to support complex functional testing for applications and libraries.\n\nAn example of a simple test:\n\n.. code-block:: python\n\n    # content of test_sample.py\n    def inc(x):\n        return x + 1\n\n\n    def test_answer():\n        assert inc(3) == 5\n\n\nTo execute it::\n\n    $ pytest\n    ============================= test session starts =============================\n    collected 1 items\n\n    test_sample.py F\n\n    ================================== FAILURES ===================================\n    _________________________________ test_answer _________________________________\n\n        def test_answer():\n    >       assert inc(3) == 5\n    E       assert 4 == 5\n    E        +  where 4 = inc(3)\n\n    test_sample.py:5: AssertionError\n    ========================== 1 failed in 0.04 seconds ===========================\n\n\nThanks to ``pytest``'s detailed assertion introspection, you can simply use plain ``assert`` statements. See `getting-started <https://docs.pytest.org/en/stable/getting-started.html#our-first-test-run>`_ for more examples.\n\n\nFeatures\n--------\n\n- Detailed info on failing `assert statements <https://docs.pytest.org/en/stable/how-to/assert.html>`_ (no need to remember ``self.assert*`` names)\n\n- `Auto-discovery\n  <https://docs.pytest.org/en/stable/explanation/goodpractices.html#python-test-discovery>`_\n  of test modules and functions\n\n- `Modular fixtures <https://docs.pytest.org/en/stable/explanation/fixtures.html>`_ for\n  managing small or parametrized long-lived test resources\n\n- Can run `unittest <https://docs.pytest.org/en/stable/how-to/unittest.html>`_ (or trial)\n  test suites out of the box\n\n- Python 3.10+ or PyPy3\n\n- Rich plugin architecture, with over 1300+ `external plugins <https://docs.pytest.org/en/latest/reference/plugin_list.html>`_ and thriving community\n\n\nDocumentation\n-------------\n\nFor full documentation, including installation, tutorials and PDF documents, please see https://docs.pytest.org/en/stable/.\n\n\nBugs/Requests\n-------------\n\nPlease use the `GitHub issue tracker <https://github.com/pytest-dev/pytest/issues>`_ to submit bugs or request features.\n\n\nChangelog\n---------\n\nConsult the `Changelog <https://docs.pytest.org/en/stable/changelog.html>`__ page for fixes and enhancements of each version.\n\n\nSupport pytest\n--------------\n\n`Open Collective`_ is an online funding platform for open and transparent communities.\nIt provides tools to raise money and share your finances in full transparency.\n\nIt is the platform of choice for individuals and companies that want to make one-time or\nmonthly donations directly to the project.\n\nSee more details in the `pytest collective`_.\n\n.. _Open Collective: https://opencollective.com\n.. _pytest collective: https://opencollective.com/pytest\n\n\nSecurity\n--------\n\nIf you have found an issue that you believe is a security vulnerability, please do not create an issue -- instead, report it via a `new security advisory <https://github.com/pytest-dev/pytest/security/advisories/new>`__.\n\n\nLicense\n-------\n\nCopyright Holger Krekel and others, 2004.\n\nDistributed under the terms of the `MIT`_ license, pytest is free and open source software.\n\n.. _`MIT`: https://github.com/pytest-dev/pytest/blob/main/LICENSE\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/pytest-dev/pytest/d724b39372f859f2ef4f95fab1d7bfdd27c6234f/doc/en/contributing.rst": {
+   "body": ".. _contributing:\n\n.. include:: ../../CONTRIBUTING.rst\n",
+   "headers": {},
+   "status": 200
+  }
+ },
+ "argv": [
+  "pytest-dev/pytest"
+ ],
+ "recorded": "2026-12-22T14:21:47Z"
+}

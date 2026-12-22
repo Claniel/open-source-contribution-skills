@@ -1,0 +1,36 @@
+name: Bug report
+description: A script failed or read something wrong, or a skill gave bad advice
+labels: [bug]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - find-good-first-issue
+        - check-contribution-rules
+        - check-duplicate-work
+        - reproduce-and-fix-bug
+        - prove-bug-fix
+        - write-pull-request
+        - handle-pr-review
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened and what you expected
+      description: For a wrong reading, link the project or the issue and quote the line.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Command and output
+      description: Remove tokens and paths of your computer first.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Python version, system, and the agent you use

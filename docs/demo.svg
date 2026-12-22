@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="461" viewBox="0 0 1040 461" role="img" aria-label="Terminal output of three skills for open source contributions">
+<title>Contribution rules, duplicate pull requests and a proven bug fix</title>
+<rect width="1040" height="461" rx="14" fill="#1a1338"/>
+<rect x="0" y="0" width="1040" height="6" rx="3" fill="#ff7a59"/>
+<text x="26" y="34" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9b8fc7">before you write code, and before you open the pull request</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13.5">
+<text x="26" y="62" fill="#b9a7ff" font-weight="700" xml:space="preserve">$ check_rules.py jhy/jsoup</text>
+<text x="26" y="83" fill="#ff7a59" xml:space="preserve"><tspan font-weight="700">STOP</tspan><tspan fill="#efeaff">  AI policy: the project says no to AI help</tspan></text>
+<text x="26" y="104" fill="#d9d1f7" xml:space="preserve">      &gt; In the jsoup project, we do not accept code that has been generated in whole or part by AI/LLMs.</text>
+<text x="26" y="125" fill="#9b8fc7" xml:space="preserve">        https://github.com/jhy/jsoup/blob/d90d57521d93/.github/CONTRIBUTING.md?plain=1#L17</text>
+<text x="26" y="146" fill="#ffffff" font-weight="700" xml:space="preserve">Result: STOP. Do not prepare a pull request here. Read the STOP lines above.</text>
+<text x="26" y="183" fill="#b9a7ff" font-weight="700" xml:space="preserve">$ check_duplicates.py Textualize/rich#4245 --files rich/text.py</text>
+<text x="26" y="204" fill="#efeaff" xml:space="preserve">Textualize/rich#4245: [BUG] Out-of-range negative style start hangs Text slicing</text>
+<text x="26" y="225" fill="#ff7a59" xml:space="preserve"><tspan font-weight="700">STOP</tspan><tspan fill="#efeaff">  open pull request #4287: Clamp negative stylize start to the beginning of the text (says it fixes this issue; tit...</tspan></text>
+<text x="26" y="246" fill="#9b8fc7" xml:space="preserve">      https://github.com/Textualize/rich/pull/4287</text>
+<text x="26" y="267" fill="#ffffff" font-weight="700" xml:space="preserve">Result: STOP. Somebody has this covered, or it is fixed. Read the STOP lines. Offer a review or pick another issue.</text>
+<text x="26" y="304" fill="#b9a7ff" font-weight="700" xml:space="preserve">$ prove_fix.py --base main --suite &quot;python3 -m unittest&quot; --run &quot;python3 -m friendly_time 3600&quot; \</text>
+<text x="26" y="325" fill="#b9a7ff" font-weight="700" xml:space="preserve">      --test &quot;python3 -m unittest tests.test_format.FormatDuration.test_exact_units&quot;</text>
+<text x="26" y="346" fill="#efeaff" xml:space="preserve">Check       Before (7325db10a6)        After</text>
+<text x="26" y="367" fill="#efeaff" xml:space="preserve">New test    fails: 1 failed            passes: 1 passed</text>
+<text x="26" y="388" fill="#efeaff" xml:space="preserve">Full suite  fails: 1 failed, 5 passed  fails: 1 failed, 6 passed (the same 1 as before)</text>
+<text x="26" y="409" fill="#efeaff" xml:space="preserve">Real run    3600 -&gt; 60m                3600 -&gt; 1h</text>
+<text x="26" y="430" fill="#ffffff" font-weight="700" xml:space="preserve">Result: PROVEN. The test fails without the fix, passes with it, and nothing else broke.</text>
+</g></svg>

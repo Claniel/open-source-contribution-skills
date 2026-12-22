@@ -1,0 +1,1170 @@
+{
+ "answers": {
+  "https://api.github.com/repos/containerd/containerd": {
+   "body": {
+    "archived": false,
+    "created_at": "2015-11-13T00:27:43Z",
+    "default_branch": "main",
+    "fork": false,
+    "full_name": "containerd/containerd",
+    "has_pull_requests": true,
+    "html_url": "https://github.com/containerd/containerd",
+    "id": 46089560,
+    "mirror_url": null,
+    "name": "containerd",
+    "pull_request_creation_policy": "all",
+    "updated_at": "2026-12-22T14:22:46Z",
+    "url": "https://api.github.com/repos/containerd/containerd"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/containerd/containerd/commits?per_page=30&sha=8f7d548cb917374025d081a24fb5043faea5965f": {
+   "body": [
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14826 from containerd/dependabot/go_modules/go.etcd.io/bbolt-1.5.1\n\nbuild(deps): bump go.etcd.io/bbolt from 1.5.0 to 1.5.1"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/8f7d548cb917374025d081a24fb5043faea5965f",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/b3fba2ac9d0176ebaffc79a98ddb435a4280102c",
+       "sha": "b3fba2ac9d0176ebaffc79a98ddb435a4280102c",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/b3fba2ac9d0176ebaffc79a98ddb435a4280102c"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/3bd47a14263e2736e4ad93a384118f6eca648be1",
+       "sha": "3bd47a14263e2736e4ad93a384118f6eca648be1",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/3bd47a14263e2736e4ad93a384118f6eca648be1"
+      }
+     ],
+     "sha": "8f7d548cb917374025d081a24fb5043faea5965f",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/8f7d548cb917374025d081a24fb5043faea5965f"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump go.etcd.io/bbolt from 1.5.0 to 1.5.1\n\nBumps [go.etcd.io/bbolt](https://github.com/etcd-io/bbolt) from 1.5.0 to 1.5.1.\n- [Release notes](https://github.com/etcd-io/bbolt/releases)\n- [Commits](https://github.com/etcd-io/bbolt/compare/v1.5.0...v1.5.1)\n\n---\nupdated-dependencies:\n- dependency-name: go.etcd.io/bbolt\n  dependency-version: 1.5.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/3bd47a14263e2736e4ad93a384118f6eca648be1",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/a6422a0282085948aef44d830b440acb87fe10f1",
+       "sha": "a6422a0282085948aef44d830b440acb87fe10f1",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/a6422a0282085948aef44d830b440acb87fe10f1"
+      }
+     ],
+     "sha": "3bd47a14263e2736e4ad93a384118f6eca648be1",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/3bd47a14263e2736e4ad93a384118f6eca648be1"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14821 from containerd/dependabot/github_actions/codeql-actions-dbaa36458d\n\nbuild(deps): bump the codeql-actions group with 3 updates"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/b3fba2ac9d0176ebaffc79a98ddb435a4280102c",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/a6422a0282085948aef44d830b440acb87fe10f1",
+       "sha": "a6422a0282085948aef44d830b440acb87fe10f1",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/a6422a0282085948aef44d830b440acb87fe10f1"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/d7cafb034c324fc021fb4e1fd536377043ac8da1",
+       "sha": "d7cafb034c324fc021fb4e1fd536377043ac8da1",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/d7cafb034c324fc021fb4e1fd536377043ac8da1"
+      }
+     ],
+     "sha": "b3fba2ac9d0176ebaffc79a98ddb435a4280102c",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/b3fba2ac9d0176ebaffc79a98ddb435a4280102c"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14820 from containerd/dependabot/go_modules/golang-x-6c6cb93aeb\n\nbuild(deps): bump golang.org/x/mod from 0.43.0 to 0.44.0 in the golang-x group"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/a6422a0282085948aef44d830b440acb87fe10f1",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/14675903f0af585246efe27b243ea360f3c1a464",
+       "sha": "14675903f0af585246efe27b243ea360f3c1a464",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/14675903f0af585246efe27b243ea360f3c1a464"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/fcce5e4d13260ce32c1eb671ff9b654139fc4184",
+       "sha": "fcce5e4d13260ce32c1eb671ff9b654139fc4184",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/fcce5e4d13260ce32c1eb671ff9b654139fc4184"
+      }
+     ],
+     "sha": "a6422a0282085948aef44d830b440acb87fe10f1",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/a6422a0282085948aef44d830b440acb87fe10f1"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14822 from containerd/dependabot/go_modules/moby-sys-9d68dcda4a\n\nbuild(deps): bump the moby-sys group with 2 updates"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/14675903f0af585246efe27b243ea360f3c1a464",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/579d5d5b7c1ffb7b61de49479a66fa69c8816c90",
+       "sha": "579d5d5b7c1ffb7b61de49479a66fa69c8816c90",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/579d5d5b7c1ffb7b61de49479a66fa69c8816c90"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/03bd7bafae5333de564714d10f94a61253184ba8",
+       "sha": "03bd7bafae5333de564714d10f94a61253184ba8",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/03bd7bafae5333de564714d10f94a61253184ba8"
+      }
+     ],
+     "sha": "14675903f0af585246efe27b243ea360f3c1a464",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/14675903f0af585246efe27b243ea360f3c1a464"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14828 from containerd/dependabot/go_modules/github.com/urfave/cli/v3-3.15.0\n\nbuild(deps): bump github.com/urfave/cli/v3 from 3.14.0 to 3.15.0"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/579d5d5b7c1ffb7b61de49479a66fa69c8816c90",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/dd4b541ecc1a5c00189fa5f80a84b8634629a833",
+       "sha": "dd4b541ecc1a5c00189fa5f80a84b8634629a833",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/dd4b541ecc1a5c00189fa5f80a84b8634629a833"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/8ad2ad39debb199fbfc0575b7d8dc8d89f563ff9",
+       "sha": "8ad2ad39debb199fbfc0575b7d8dc8d89f563ff9",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/8ad2ad39debb199fbfc0575b7d8dc8d89f563ff9"
+      }
+     ],
+     "sha": "579d5d5b7c1ffb7b61de49479a66fa69c8816c90",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/579d5d5b7c1ffb7b61de49479a66fa69c8816c90"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14823 from containerd/dependabot/github_actions/peter-evans/create-pull-request-8.1.3\n\nbuild(deps): bump peter-evans/create-pull-request from 8.1.1 to 8.1.3"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/dd4b541ecc1a5c00189fa5f80a84b8634629a833",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/b13a8d8cc86ce4b63ae08be1fd5e902aa04c33e8",
+       "sha": "b13a8d8cc86ce4b63ae08be1fd5e902aa04c33e8",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/b13a8d8cc86ce4b63ae08be1fd5e902aa04c33e8"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/a7fe2c8a6a6f36ac01da8773b96135d4b6c17c9e",
+       "sha": "a7fe2c8a6a6f36ac01da8773b96135d4b6c17c9e",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/a7fe2c8a6a6f36ac01da8773b96135d4b6c17c9e"
+      }
+     ],
+     "sha": "dd4b541ecc1a5c00189fa5f80a84b8634629a833",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/dd4b541ecc1a5c00189fa5f80a84b8634629a833"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14824 from containerd/dependabot/github_actions/crazy-max/ghaction-github-runtime-4.1.0\n\nbuild(deps): bump crazy-max/ghaction-github-runtime from 4.0.0 to 4.1.0"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/b13a8d8cc86ce4b63ae08be1fd5e902aa04c33e8",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/7f040dea219647e2f6a1492075a3af1e7bf32b9e",
+       "sha": "7f040dea219647e2f6a1492075a3af1e7bf32b9e",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/7f040dea219647e2f6a1492075a3af1e7bf32b9e"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/9aef4b7920ffd6c4560148f4a73a7f6ad42f0c9f",
+       "sha": "9aef4b7920ffd6c4560148f4a73a7f6ad42f0c9f",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/9aef4b7920ffd6c4560148f4a73a7f6ad42f0c9f"
+      }
+     ],
+     "sha": "b13a8d8cc86ce4b63ae08be1fd5e902aa04c33e8",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/b13a8d8cc86ce4b63ae08be1fd5e902aa04c33e8"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14825 from containerd/dependabot/go_modules/otel-c331dc36b1\n\nbuild(deps): bump go.opentelemetry.io/contrib/propagators/envcar from 0.72.0 to 0.73.0 in the otel group"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/7f040dea219647e2f6a1492075a3af1e7bf32b9e",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/8db0ab313b782e6254d9c50155b43869338f3e04",
+       "sha": "8db0ab313b782e6254d9c50155b43869338f3e04",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/8db0ab313b782e6254d9c50155b43869338f3e04"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/04b0a68367f5116716e548ec1da07e4a3698b824",
+       "sha": "04b0a68367f5116716e548ec1da07e4a3698b824",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/04b0a68367f5116716e548ec1da07e4a3698b824"
+      }
+     ],
+     "sha": "7f040dea219647e2f6a1492075a3af1e7bf32b9e",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/7f040dea219647e2f6a1492075a3af1e7bf32b9e"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump github.com/urfave/cli/v3 from 3.14.0 to 3.15.0\n\nBumps [github.com/urfave/cli/v3](https://github.com/urfave/cli) from 3.14.0 to 3.15.0.\n- [Release notes](https://github.com/urfave/cli/releases)\n- [Changelog](https://github.com/urfave/cli/blob/main/docs/CHANGELOG.md)\n- [Commits](https://github.com/urfave/cli/compare/v3.14.0...v3.15.0)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/urfave/cli/v3\n  dependency-version: 3.15.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/8ad2ad39debb199fbfc0575b7d8dc8d89f563ff9",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/8db0ab313b782e6254d9c50155b43869338f3e04",
+       "sha": "8db0ab313b782e6254d9c50155b43869338f3e04",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/8db0ab313b782e6254d9c50155b43869338f3e04"
+      }
+     ],
+     "sha": "8ad2ad39debb199fbfc0575b7d8dc8d89f563ff9",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/8ad2ad39debb199fbfc0575b7d8dc8d89f563ff9"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14327 from containerd/dependabot/go_modules/github.com/urfave/cli/v3-3.14.0\n\nbuild(deps): bump github.com/urfave/cli/v3 from 3.11.0 to 3.14.0"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/8db0ab313b782e6254d9c50155b43869338f3e04",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/9df3f7333ef648f16f0d2507cdb2371ffd732168",
+       "sha": "9df3f7333ef648f16f0d2507cdb2371ffd732168",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/9df3f7333ef648f16f0d2507cdb2371ffd732168"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/55062f8710eebb9bc9302c00be066c5a42ab1332",
+       "sha": "55062f8710eebb9bc9302c00be066c5a42ab1332",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/55062f8710eebb9bc9302c00be066c5a42ab1332"
+      }
+     ],
+     "sha": "8db0ab313b782e6254d9c50155b43869338f3e04",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/8db0ab313b782e6254d9c50155b43869338f3e04"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14827 from containerd/dependabot/go_modules/google.golang.org/grpc-1.86.0\n\nbuild(deps): bump google.golang.org/grpc from 1.85.0 to 1.86.0"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/9df3f7333ef648f16f0d2507cdb2371ffd732168",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/5b1c75c560d1b6dec43372e57bd56938cdd81695",
+       "sha": "5b1c75c560d1b6dec43372e57bd56938cdd81695",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/5b1c75c560d1b6dec43372e57bd56938cdd81695"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/43ca1fa97e7357c33486407c1eb268e679b23f84",
+       "sha": "43ca1fa97e7357c33486407c1eb268e679b23f84",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/43ca1fa97e7357c33486407c1eb268e679b23f84"
+      }
+     ],
+     "sha": "9df3f7333ef648f16f0d2507cdb2371ffd732168",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/9df3f7333ef648f16f0d2507cdb2371ffd732168"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14810 from person-3/critest\n\nscript/setup: update critools to v1.38.0"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/5b1c75c560d1b6dec43372e57bd56938cdd81695",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/8991bff84acd9263bf248f0291821001c4d6cfa1",
+       "sha": "8991bff84acd9263bf248f0291821001c4d6cfa1",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/8991bff84acd9263bf248f0291821001c4d6cfa1"
+      }
+     ],
+     "sha": "5b1c75c560d1b6dec43372e57bd56938cdd81695",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/5b1c75c560d1b6dec43372e57bd56938cdd81695"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "ci: skip the critest list streaming test on Windows\n\ncritest v1.38.0 added \"CRI list streaming should list more than 5000\ncontainers\", which creates 5100 containers. On the Windows runner it was\nstill populating its fixture after 50 minutes, and the job was cancelled\nat the timeout.\n\nAssisted-by: Claude Opus 5.5 <somebody@example.com>\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/8991bff84acd9263bf248f0291821001c4d6cfa1",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/271b3682ae06fb168ba46aabc540ec7c0a3a7abd",
+       "sha": "271b3682ae06fb168ba46aabc540ec7c0a3a7abd",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/271b3682ae06fb168ba46aabc540ec7c0a3a7abd"
+      }
+     ],
+     "sha": "8991bff84acd9263bf248f0291821001c4d6cfa1",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/8991bff84acd9263bf248f0291821001c4d6cfa1"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "contrib: fix CRI-in-UserNS (systemd) hang and task limit\n\nWhen critest failed, `set -e` in docker-entrypoint.sh aborted the script\nbefore `critest.sh exit` ran, so the exit code was never written and\nsystemd was never powered off. The job then hung until the timeout.\nRecord the critest exit code directly, and treat a missing exit code as\na failure in the workflow.\n\nThe failure itself came from the \"CRI list streaming\" test added in\ncritest v1.38.0, which creates 40 pods. containerd and its shims run in\ncritest.service, whose default TasksMax is 15% of the container's\npids.max (2048 in rootless Podman by default). Thread creation then\nfailed with EAGAIN. Set TasksMax=infinity for the unit.\n\nAssisted-by: Claude Opus 5.5 <somebody@example.com>\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/271b3682ae06fb168ba46aabc540ec7c0a3a7abd",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/6e07c5431d16b03fcda00e2d58ba8c97a8b2a745",
+       "sha": "6e07c5431d16b03fcda00e2d58ba8c97a8b2a745",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/6e07c5431d16b03fcda00e2d58ba8c97a8b2a745"
+      }
+     ],
+     "sha": "271b3682ae06fb168ba46aabc540ec7c0a3a7abd",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/271b3682ae06fb168ba46aabc540ec7c0a3a7abd"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "script/runsc: skip CgroupNamespaces critest tests\n\ncritest v1.38.0 added CgroupNamespaces tests, which run because runsc\nalways lists \"cgroup\" in its features namespaces, so containerd reports\ncgroup_namespaces: true for the runsc handler.\n\nThe tests read /proc/self/ns/cgroup inside the container. gVisor creates\nthat file only after cgroup v2 has been mounted in the sandbox, but the\ndefault is --in-sandbox-cgroup=v1, so `readlink` exits with status 1.\nThe NamespaceMode_NODE tests cannot pass in any case: the gVisor sandbox\nkernel never shares the host cgroup namespace. The user-namespace\nvariants also fail at RunPodSandbox, as with the existing\nUserNamespaces skip.\n\nAssisted-by: Claude Opus 5.5 <somebody@example.com>\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/6e07c5431d16b03fcda00e2d58ba8c97a8b2a745",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/0d6ac48134e44b53923a2d39b8846feeb616705f",
+       "sha": "0d6ac48134e44b53923a2d39b8846feeb616705f",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/0d6ac48134e44b53923a2d39b8846feeb616705f"
+      }
+     ],
+     "sha": "6e07c5431d16b03fcda00e2d58ba8c97a8b2a745",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/6e07c5431d16b03fcda00e2d58ba8c97a8b2a745"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "script/setup: update critools to v1.38.0\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/0d6ac48134e44b53923a2d39b8846feeb616705f",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      }
+     ],
+     "sha": "0d6ac48134e44b53923a2d39b8846feeb616705f",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/0d6ac48134e44b53923a2d39b8846feeb616705f"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump google.golang.org/grpc from 1.85.0 to 1.86.0\n\nBumps [google.golang.org/grpc](https://github.com/grpc/grpc-go) from 1.85.0 to 1.86.0.\n- [Release notes](https://github.com/grpc/grpc-go/releases)\n- [Commits](https://github.com/grpc/grpc-go/compare/v1.85.0...v1.86.0)\n\n---\nupdated-dependencies:\n- dependency-name: google.golang.org/grpc\n  dependency-version: 1.86.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/43ca1fa97e7357c33486407c1eb268e679b23f84",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      }
+     ],
+     "sha": "43ca1fa97e7357c33486407c1eb268e679b23f84",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/43ca1fa97e7357c33486407c1eb268e679b23f84"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump go.opentelemetry.io/contrib/propagators/envcar\n\nBumps the otel group with 1 update: [go.opentelemetry.io/contrib/propagators/envcar](https://github.com/open-telemetry/opentelemetry-go-contrib).\n\n\nUpdates `go.opentelemetry.io/contrib/propagators/envcar` from 0.72.0 to 0.73.0\n- [Release notes](https://github.com/open-telemetry/opentelemetry-go-contrib/releases)\n- [Changelog](https://github.com/open-telemetry/opentelemetry-go-contrib/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/open-telemetry/opentelemetry-go-contrib/compare/zpages/v0.72.0...zpages/v0.73.0)\n\n---\nupdated-dependencies:\n- dependency-name: go.opentelemetry.io/contrib/propagators/envcar\n  dependency-version: 0.73.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: otel\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/04b0a68367f5116716e548ec1da07e4a3698b824",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      }
+     ],
+     "sha": "04b0a68367f5116716e548ec1da07e4a3698b824",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/04b0a68367f5116716e548ec1da07e4a3698b824"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump crazy-max/ghaction-github-runtime from 4.0.0 to 4.1.0\n\nBumps [crazy-max/ghaction-github-runtime](https://github.com/crazy-max/ghaction-github-runtime) from 4.0.0 to 4.1.0.\n- [Release notes](https://github.com/crazy-max/ghaction-github-runtime/releases)\n- [Commits](https://github.com/crazy-max/ghaction-github-runtime/compare/04d248b84655b509d8c44dc1d6f990c879747487...878d8b7a6623bf7103d29f99dc61bf060c1253a5)\n\n---\nupdated-dependencies:\n- dependency-name: crazy-max/ghaction-github-runtime\n  dependency-version: 4.1.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/9aef4b7920ffd6c4560148f4a73a7f6ad42f0c9f",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      }
+     ],
+     "sha": "9aef4b7920ffd6c4560148f4a73a7f6ad42f0c9f",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/9aef4b7920ffd6c4560148f4a73a7f6ad42f0c9f"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump peter-evans/create-pull-request from 8.1.1 to 8.1.3\n\nBumps [peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) from 8.1.1 to 8.1.3.\n- [Release notes](https://github.com/peter-evans/create-pull-request/releases)\n- [Commits](https://github.com/peter-evans/create-pull-request/compare/5f6978faf089d4d20b00c7766989d076bb2fc7f1...3ffccacd46053766916f087ce41d627c0b8cf2d1)\n\n---\nupdated-dependencies:\n- dependency-name: peter-evans/create-pull-request\n  dependency-version: 8.1.3\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/a7fe2c8a6a6f36ac01da8773b96135d4b6c17c9e",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      }
+     ],
+     "sha": "a7fe2c8a6a6f36ac01da8773b96135d4b6c17c9e",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/a7fe2c8a6a6f36ac01da8773b96135d4b6c17c9e"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump the moby-sys group with 2 updates\n\nBumps the moby-sys group with 2 updates: [github.com/moby/sys/mountinfo](https://github.com/moby/sys) and [github.com/moby/sys/symlink](https://github.com/moby/sys).\n\n\nUpdates `github.com/moby/sys/mountinfo` from 0.7.4 to 0.8.0\n- [Release notes](https://github.com/moby/sys/releases)\n- [Commits](https://github.com/moby/sys/compare/mountinfo/v0.7.4...mountinfo/v0.8.0)\n\nUpdates `github.com/moby/sys/symlink` from 0.3.0 to 0.3.1\n- [Release notes](https://github.com/moby/sys/releases)\n- [Commits](https://github.com/moby/sys/compare/user/v0.3.0...mount/v0.3.1)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/moby/sys/mountinfo\n  dependency-version: 0.8.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: moby-sys\n- dependency-name: github.com/moby/sys/symlink\n  dependency-version: 0.3.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: moby-sys\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/03bd7bafae5333de564714d10f94a61253184ba8",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      }
+     ],
+     "sha": "03bd7bafae5333de564714d10f94a61253184ba8",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/03bd7bafae5333de564714d10f94a61253184ba8"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump the codeql-actions group with 3 updates\n\nBumps the codeql-actions group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql-actions\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql-actions\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql-actions\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/d7cafb034c324fc021fb4e1fd536377043ac8da1",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      }
+     ],
+     "sha": "d7cafb034c324fc021fb4e1fd536377043ac8da1",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/d7cafb034c324fc021fb4e1fd536377043ac8da1"
+    },
+    {
+     "author": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "commit": {
+      "message": "build(deps): bump golang.org/x/mod\n\nBumps the golang-x group with 1 update: [golang.org/x/mod](https://github.com/golang/mod).\n\n\nUpdates `golang.org/x/mod` from 0.43.0 to 0.44.0\n- [Commits](https://github.com/golang/mod/compare/v0.43.0...v0.44.0)\n\n---\nupdated-dependencies:\n- dependency-name: golang.org/x/mod\n  dependency-version: 0.44.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n  dependency-group: golang-x\n...\n\nSigned-off-by: Somebody <somebody@example.com>"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/fcce5e4d13260ce32c1eb671ff9b654139fc4184",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+       "sha": "4480c2277912b09e297011a01fad5791579442ed",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+      }
+     ],
+     "sha": "fcce5e4d13260ce32c1eb671ff9b654139fc4184",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/fcce5e4d13260ce32c1eb671ff9b654139fc4184"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14039 from chrishenzie/kep-5474-writable-cgroups\n\ncri: support cgroup_mount_mode (KEP-5474)"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/4480c2277912b09e297011a01fad5791579442ed",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/f1cd12a551882e5c3446e9ab630d083716d5cb19",
+       "sha": "f1cd12a551882e5c3446e9ab630d083716d5cb19",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/f1cd12a551882e5c3446e9ab630d083716d5cb19"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/e4374a0ddb95ba5be4ce474476724820328cb0b7",
+       "sha": "e4374a0ddb95ba5be4ce474476724820328cb0b7",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/e4374a0ddb95ba5be4ce474476724820328cb0b7"
+      }
+     ],
+     "sha": "4480c2277912b09e297011a01fad5791579442ed",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/4480c2277912b09e297011a01fad5791579442ed"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14812 from akhilerm/k8s-1.38\n\ndep: Update k8s dependencies to v0.38.0"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/f1cd12a551882e5c3446e9ab630d083716d5cb19",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/6e3ca997eea1da9fa9f5b524e600f02cc29729c7",
+       "sha": "6e3ca997eea1da9fa9f5b524e600f02cc29729c7",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/6e3ca997eea1da9fa9f5b524e600f02cc29729c7"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/6b41ec9bc00c2c76b1d51f8713a4a3db82942e9c",
+       "sha": "6b41ec9bc00c2c76b1d51f8713a4a3db82942e9c",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/6b41ec9bc00c2c76b1d51f8713a4a3db82942e9c"
+      }
+     ],
+     "sha": "f1cd12a551882e5c3446e9ab630d083716d5cb19",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/f1cd12a551882e5c3446e9ab630d083716d5cb19"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14708 from gangli113/ctr-import-skip-missing\n\ntransfer: support skipping missing content on image import"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/6e3ca997eea1da9fa9f5b524e600f02cc29729c7",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/5d319c58acd496302aae7b7e0398f429971483b5",
+       "sha": "5d319c58acd496302aae7b7e0398f429971483b5",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/5d319c58acd496302aae7b7e0398f429971483b5"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/bb8922dc7d80d375b39a2aab2a4f8c2d5aeab32d",
+       "sha": "bb8922dc7d80d375b39a2aab2a4f8c2d5aeab32d",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/bb8922dc7d80d375b39a2aab2a4f8c2d5aeab32d"
+      }
+     ],
+     "sha": "6e3ca997eea1da9fa9f5b524e600f02cc29729c7",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/6e3ca997eea1da9fa9f5b524e600f02cc29729c7"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14676 from dmcgowan/content-cleaner\n\nAdd Cleanup to the content store"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/5d319c58acd496302aae7b7e0398f429971483b5",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/aefe23a7594d74ace2068aad0ebd5bb604683801",
+       "sha": "aefe23a7594d74ace2068aad0ebd5bb604683801",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/aefe23a7594d74ace2068aad0ebd5bb604683801"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/999d041ffe7cc7b93df044ccd140f2a19571bde4",
+       "sha": "999d041ffe7cc7b93df044ccd140f2a19571bde4",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/999d041ffe7cc7b93df044ccd140f2a19571bde4"
+      }
+     ],
+     "sha": "5d319c58acd496302aae7b7e0398f429971483b5",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/5d319c58acd496302aae7b7e0398f429971483b5"
+    },
+    {
+     "author": {
+      "login": "person-1",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14727 from fuweid/chaos-v1-part-1\n\nintegration/chaos/fault: init fault pkg"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/aefe23a7594d74ace2068aad0ebd5bb604683801",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/03880288c96bd9526177eacfa3a0d64a69043294",
+       "sha": "03880288c96bd9526177eacfa3a0d64a69043294",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/03880288c96bd9526177eacfa3a0d64a69043294"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/c5206bd85c2954efac2a24ac4e54aa9bb4f5dd05",
+       "sha": "c5206bd85c2954efac2a24ac4e54aa9bb4f5dd05",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/c5206bd85c2954efac2a24ac4e54aa9bb4f5dd05"
+      }
+     ],
+     "sha": "aefe23a7594d74ace2068aad0ebd5bb604683801",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/aefe23a7594d74ace2068aad0ebd5bb604683801"
+    },
+    {
+     "author": {
+      "login": "person-3",
+      "type": "User"
+     },
+     "commit": {
+      "message": "Merge pull request #14813 from ningmingxiao/update_runc\n\nupdate runc binary to v1.6.1 to fix CVE-2026-133553"
+     },
+     "html_url": "https://github.com/containerd/containerd/commit/03880288c96bd9526177eacfa3a0d64a69043294",
+     "parents": [
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/f44f49c7019e72d41bfad4e852d7ab25f07637d8",
+       "sha": "f44f49c7019e72d41bfad4e852d7ab25f07637d8",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/f44f49c7019e72d41bfad4e852d7ab25f07637d8"
+      },
+      {
+       "html_url": "https://github.com/containerd/containerd/commit/7c755287153c21dad9d5e1a646dde152b200883a",
+       "sha": "7c755287153c21dad9d5e1a646dde152b200883a",
+       "url": "https://api.github.com/repos/containerd/containerd/commits/7c755287153c21dad9d5e1a646dde152b200883a"
+      }
+     ],
+     "sha": "03880288c96bd9526177eacfa3a0d64a69043294",
+     "url": "https://api.github.com/repos/containerd/containerd/commits/03880288c96bd9526177eacfa3a0d64a69043294"
+    }
+   ],
+   "headers": {
+    "link": "<https://api.github.com/repositories/46089560/commits?per_page=30&sha=8f7d548cb917374025d081a24fb5043faea5965f&page=2>; rel=\"next\", <https://api.github.com/repositories/46089560/commits?per_page=30&sha=8f7d548cb917374025d081a24fb5043faea5965f&page=597>; rel=\"last\""
+   },
+   "status": 200
+  },
+  "https://api.github.com/repos/containerd/containerd/community/profile": {
+   "body": {
+    "files": {
+     "code_of_conduct_file": {
+      "html_url": "https://github.com/containerd/containerd/blob/main/code-of-conduct.md",
+      "url": "https://api.github.com/repos/containerd/containerd/contents/code-of-conduct.md"
+     },
+     "contributing": {
+      "html_url": "https://github.com/containerd/containerd/blob/main/CONTRIBUTING.md",
+      "url": "https://api.github.com/repos/containerd/containerd/contents/CONTRIBUTING.md"
+     },
+     "pull_request_template": null
+    },
+    "updated_at": "2019-06-26T13:56:49Z"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/containerd/containerd/git/trees/HEAD?recursive=1": {
+   "body": {
+    "sha": "8f7d548cb917374025d081a24fb5043faea5965f",
+    "tree": [
+     {
+      "path": ".devcontainer/Dockerfile",
+      "type": "blob"
+     },
+     {
+      "path": ".devcontainer/devcontainer.json",
+      "type": "blob"
+     },
+     {
+      "path": ".devcontainer/setup.sh",
+      "type": "blob"
+     },
+     {
+      "path": ".devcontainer/welcome-message.txt",
+      "type": "blob"
+     },
+     {
+      "path": ".gitattributes",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/cri_kep.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yaml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/dependabot.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/api-release.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/buf-breaking.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/build-test-images.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/ci.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/codeql.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/erofs-integration.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/fuzz.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/images.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/links.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/nightly.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/node-e2e.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/release-support.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/release.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/scorecards.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/stale.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/windows-hyperv-periodic-trigger.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/windows-hyperv-periodic.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/windows-periodic-trigger.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".github/workflows/windows-periodic.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".gitignore",
+      "type": "blob"
+     },
+     {
+      "path": ".golangci.yml",
+      "type": "blob"
+     },
+     {
+      "path": ".lycheeignore",
+      "type": "blob"
+     },
+     {
+      "path": ".mailmap",
+      "type": "blob"
+     },
+     {
+      "path": "ADOPTERS.md",
+      "type": "blob"
+     },
+     {
+      "path": "AGENTS.md",
+      "type": "blob"
+     },
+     {
+      "path": "BUILDING.md",
+      "type": "blob"
+     },
+     {
+      "path": "CLAUDE.md",
+      "type": "blob"
+     },
+     {
+      "path": "CONTRIBUTING.md",
+      "type": "blob"
+     },
+     {
+      "path": "LICENSE",
+      "type": "blob"
+     },
+     {
+      "path": "Makefile",
+      "type": "blob"
+     },
+     {
+      "path": "Makefile.darwin",
+      "type": "blob"
+     },
+     {
+      "path": "Makefile.freebsd",
+      "type": "blob"
+     },
+     {
+      "path": "Makefile.linux",
+      "type": "blob"
+     },
+     {
+      "path": "Makefile.windows",
+      "type": "blob"
+     },
+     {
+      "path": "NOTICE",
+      "type": "blob"
+     },
+     {
+      "path": "README.md",
+      "type": "blob"
+     },
+     {
+      "path": "RELEASES.md",
+      "type": "blob"
+     },
+     {
+      "path": "ROADMAP.md",
+      "type": "blob"
+     },
+     {
+      "path": "SCOPE.md",
+      "type": "blob"
+     },
+     {
+      "path": "code-of-conduct.md",
+      "type": "blob"
+     },
+     {
+      "path": "codecov.yml",
+      "type": "blob"
+     },
+     {
+      "path": "containerd.service",
+      "type": "blob"
+     },
+     {
+      "path": "contrib/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "contrib/ansible/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "contrib/aws/snapshotter_bench_cf.yml",
+      "type": "blob"
+     },
+     {
+      "path": "contrib/aws/snapshotter_bench_readme.md",
+      "type": "blob"
+     },
+     {
+      "path": "contrib/gvisor/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/NRI.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/PLUGINS.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/RUNC.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/client-opts.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/containerd-2.0.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/content-flow.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/cri/architecture.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/cri/config.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/cri/crictl.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/cri/decryption.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/cri/registry.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/cri/testing.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/features.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/fsverity.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/garbage-collection.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/getting-started.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/hosts.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/image-verification.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/man/containerd-config.8.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/man/containerd-config.toml.5.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/managed-opt.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/mounts.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/namespaces.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/ops.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/rootless.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/runtime-v2.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/sandbox-api.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/security/OPERATOR_GUIDELINES.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/security/THREAT_MODEL.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/security/TRIAGE_GUIDE.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/shim-capabilities.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/snapshotters/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/snapshotters/blockfile.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/snapshotters/devmapper.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/snapshotters/erofs.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/snapshotters/remote-snapshotter.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/stream_processors.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/tracing.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/transfer.md",
+      "type": "blob"
+     },
+     {
+      "path": "docs/user-namespaces/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "go.mod",
+      "type": "blob"
+     },
+     {
+      "path": "go.sum",
+      "type": "blob"
+     },
+     {
+      "path": "integration/images/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "releases/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "releases/cri-containerd.DEPRECATED.txt",
+      "type": "blob"
+     },
+     {
+      "path": "script/vm/README.md",
+      "type": "blob"
+     },
+     {
+      "path": "vendor/modules.txt",
+      "type": "blob"
+     }
+    ],
+    "truncated": false,
+    "url": "https://api.github.com/repos/containerd/containerd/git/trees/8f7d548cb917374025d081a24fb5043faea5965f"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/containerd/.github/HEAD/.github/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/containerd/.github/HEAD/AI_POLICY.md": {
+   "body": null,
+   "headers": {},
+   "status": 404
+  },
+  "https://raw.githubusercontent.com/containerd/containerd/8f7d548cb917374025d081a24fb5043faea5965f/AGENTS.md": {
+   "body": "# AGENTS.md\n\n## Preparing changes\n\nBefore contributing, read [CONTRIBUTING.md](CONTRIBUTING.md) and the [org-wide contribution guide](https://github.com/containerd/project/blob/main/CONTRIBUTING.md). They cover change scope, tests, license headers, commit sign-offs, and AI attribution.\n\nFor AI-assisted work, follow the org guide's [Coding Agent Usage](https://github.com/containerd/project/blob/main/CONTRIBUTING.md#coding-agent-usage) policy and the repository's [submission requirements](CONTRIBUTING.md#automated-and-ai-generated-contributions). The human contributor reviews all content before submission and writes replies to review comments and issue discussions. Automated PR creation requires prior maintainer approval.\n\n- Before adding a capability, check [SCOPE.md](SCOPE.md). Its allow-list governs features and components.\n- Before adding packages or source files, read [Where to put packages](CONTRIBUTING.md#where-to-put-packages).\n- Before changing a public API or protobuf definition, read [Public API Stability](RELEASES.md#public-api-stability).\n- Before changing daemon configuration, read [Daemon Configuration](RELEASES.md#daemon-configuration) for compatibility and migration requirements.\n\nWhen requirements leave behavior or API names ambiguous, resolve them with the human contributor before implementing the change.\n\n## Build and validation\n\n- **Builds and dependencies:** read [BUILDING.md](BUILDING.md) for prerequisites, binary targets, build tags, and vendoring. Regenerate `vendor/` with `make vendor`; never hand-edit vendored files.\n- **Protobuf changes:** follow [Updating protobuf files](CONTRIBUTING.md#updating-protobuf-files) to regenerate code and check formatting. Never hand-edit generated protobuf code.\n- **Lint:** run `make check` with the tools from [Setting up your local environment](CONTRIBUTING.md#setting-up-your-local-environment). If prerequisites are unavailable, report the blocker.\n- **Tests:** use [Testing containerd](BUILDING.md#testing-containerd) to select the suite and privileges needed for the changed behavior. Check for skipped tests before reporting coverage. For CRI changes, also read [CRI Plugin Testing Guide](docs/cri/testing.md).\n\nRun `make clean-test` only on a dedicated test host: it kills every `containerd` and `runc` process and removes runtime state.\n\nFix failing checks at the cause, or explain to the human contributor why the check is wrong. Never delete or weaken tests, add `//nolint`, or bypass a check just to make CI pass.\n\n## Subsystem context\n\nRead the relevant docs before changing a subsystem:\n\n| Area                                      | Reference                                        |\n| ----------------------------------------- | ------------------------------------------------ |\n| Plugin registration and dependencies      | [Plugin model](docs/PLUGINS.md)                  |\n| Task execution and shim lifecycle         | [Runtime v2](docs/runtime-v2.md)                 |\n| Sandbox controllers                       | [Sandbox API](docs/sandbox-api.md)               |\n| CRI requests and kubelet integration      | [CRI architecture](docs/cri/architecture.md)     |\n| Content, snapshots, and their labels      | [Content flow](docs/content-flow.md)             |\n| Resource retention and garbage collection | [Garbage collection](docs/garbage-collection.md) |\n| Namespace propagation through context     | [Namespaces](docs/namespaces.md)                 |\n| Daemon-side image transfers               | [Transfer service](docs/transfer.md)             |\n\n## Security findings\n\nBefore scanning for security issues, evaluating a suspected vulnerability, or drafting a security report, read all three:\n\n- [Threat model](docs/security/THREAT_MODEL.md): trust boundaries, trusted components, and security exclusions.\n- [Triage guide](docs/security/TRIAGE_GUIDE.md): required evidence and finding classifications.\n- [Operator baseline](docs/security/OPERATOR_GUIDELINES.md#1-baseline-security-requirements): deployment assumptions used in triage.\n\nApply their scope and evidence requirements before calling a finding a vulnerability. Findings outside the threat model are not vulnerabilities.\n\nRaise suspected non-public vulnerabilities privately with the human contributor, who decides whether to use the [Security Advisories portal](https://github.com/containerd/containerd/security). Never disclose them in issues, PRs, commits, review comments, or public chat; containerd channels in the CNCF Slack are public.\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/containerd/containerd/8f7d548cb917374025d081a24fb5043faea5965f/CLAUDE.md": {
+   "body": "AGENTS.md",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/containerd/containerd/8f7d548cb917374025d081a24fb5043faea5965f/CONTRIBUTING.md": {
+   "body": "# Contributors' Guide\n\nThis guide will help familiarize contributors to the `containerd/containerd` repository.\n\n## Prerequisite\n\nFirst read the containerd project's [general guidelines around contribution](https://github.com/containerd/project/blob/main/CONTRIBUTING.md)\nwhich apply to all containerd projects.\n\n## Getting started\n\nSee [`BUILDING.md`](https://github.com/containerd/containerd/blob/main/BUILDING.md) for instructions for setting up a development environment.\n\nIf you are also a new user to containerd, you can first check out the [_Getting started with containerd_](https://github.com/containerd/containerd/blob/main/docs/getting-started.md) guide.\n\n## Setting up your local environment\n\nAt a minimum, the dev tools from `script/setup/install-dev-tools` should be installed.\nRun `make install-deps` to install dependencies used for running and developing the CRI plugin.\nOther install scripts under `script/setup` may need to be run depending on your environment and your preference for installing libraries and dependencies.\nThe versions used by `containerd/containerd` CI can be found in `script/setup` and referred to if installing manually.\n\n```\n$ script/setup/install-dev-tools\n$ make install-deps\n```\n\n## Pull request expectations\n\n- Before starting work on an issue, check whether an open pull request already\n  addresses it: look at the issue's linked pull requests and search open pull\n  requests for the issue number.\n- Document features and enhancements, both at the code level and in the\n  user-facing docs under `docs/`.\n- Test at the levels that fit the change: unit, integration, or end-to-end.\n  For failure injection in integration tests, use the failpoint pattern\n  (`internal/failpoint`, `integration/failpoint`).\n- Run `make check` and the tests that cover your change locally before opening\n  or updating a pull request.\n- Monitor your pull request's CI runs and make sure your changes are not\n  responsible for failures.\n\n## Automated and AI-generated contributions\n\nPull requests must be opened by a human. Any use of automation to create\npull requests must be approved by a maintainer. Accounts creating pull requests\nusing automation without prior approval may be restricted from the containerd\norganization.\n\nAll AI-generated or AI-assisted submissions - whether code, PR descriptions,\nor comments - must be reviewed by the human author before being submitted.\nThe human author is responsible for the correctness and quality of all content\nin their pull request and any associated comments.\n\n## Code style\n\n- Go files adhere to standard Go formatting and styling\n- Protobuf files use tabs for indentation\n- Other files must not contain trailing whitespace and should end with a single new line character\n\nUse the `check` command in the makefile to verify your code matches the expected style.\n\n```\nmake check\n```\n\n## Updating protobuf files\n\nEnsure protoc and dev tools have been installed, then run `make protos`\n\n> **Note**\n> When running `make protos`, the current working directory should be found under the `GOPATH` environment\n> variable to ensure protoc can properly resolve the paths of protofiles in the project.\n\n## Naming packages\n\nPackage names should be short and simple. Avoid using `_` and repeating words from parent directories.\n\n### Where to put packages\n\nTry to put a new package under the appropriate root directories. The root directory is reserved for\nconfiguration and build files, no source files will be accepted in root since containerd v2.0.\n\n- `api` - All protobuf service definitions and types used by services\n- `bin` - Autogenerated during build, do not check in file here\n- `client` - All Go files for the containerd client (formerly in `containerd/containerd` root in 1.x)\n- `cmd` - All Go main packages and the packages used only for that main package\n- `contrib` - Files, configurations, and packages related to external tools or libraries\n- `core` - Core Go packages with interface definitions and built-in implementations\n- `docs` - All containerd technical documentation using markdown\n- `internal` - All utility packages used by containerd and not intended for direct import\n- `man`- All containerd reference manuals used for the `man` command\n- `pkg` - Non-core Go packages used by clients and other containerd packages\n- `plugins` - All included containerd plugins which are registered via init\n- `releases` - All release note files\n- `script` - All scripts used for testing, development, and CI\n- `test` - Test scripts used for external end to end testing of containerd, do not add new files here\n- `vendor` - Autogenerated vendor files from `make vendor` command, do not manually edit files here\n- `version` - Version package with the current containerd version\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/containerd/containerd/8f7d548cb917374025d081a24fb5043faea5965f/README.md": {
+   "body": "![containerd banner light mode](https://raw.githubusercontent.com/cncf/artwork/master/projects/containerd/horizontal/color/containerd-horizontal-color.png#gh-light-mode-only)\n![containerd banner dark mode](https://raw.githubusercontent.com/cncf/artwork/master/projects/containerd/horizontal/white/containerd-horizontal-white.png#gh-dark-mode-only)\n\n[![PkgGoDev](https://pkg.go.dev/badge/github.com/containerd/containerd/v2)](https://pkg.go.dev/github.com/containerd/containerd/v2)\n[![Build Status](https://github.com/containerd/containerd/actions/workflows/ci.yml/badge.svg?event=merge_group)](https://github.com/containerd/containerd/actions?query=workflow%3ACI+event%3Amerge_group)\n[![Nightlies](https://github.com/containerd/containerd/workflows/Nightly/badge.svg)](https://github.com/containerd/containerd/actions?query=workflow%3ANightly)\n[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/1271/badge)](https://bestpractices.coreinfrastructure.org/projects/1271)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/containerd/containerd/badge)](https://scorecard.dev/viewer/?uri=github.com/containerd/containerd)\n[![Check Links](https://github.com/containerd/containerd/actions/workflows/links.yml/badge.svg)](https://github.com/containerd/containerd/actions/workflows/links.yml)\n\ncontainerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability. It is available as a daemon for Linux and Windows, which can manage the complete container lifecycle of its host system: image transfer and storage, container execution and supervision, low-level storage and network attachments, etc.\n\ncontainerd is a member of CNCF with ['graduated'](https://landscape.cncf.io/?selected=containerd) status.\n\ncontainerd is designed to be embedded into a larger system, rather than being used directly by developers or end-users.\n\n![architecture](docs/historical/design/architecture.png)\n\n## Announcements\n\n### Now Recruiting\n\nWe are a large inclusive OSS project that is welcoming help of any kind shape or form:\n* Documentation help is needed to make the product easier to consume and extend.\n* We need OSS community outreach/organizing help to get the word out; manage\nand create messaging and educational content; and help with social media, community forums/groups, and google groups.\n* We are actively inviting new [security advisors](https://github.com/containerd/project/blob/main/GOVERNANCE.md#security-advisors) to join the team.\n* New subprojects are being created, core and non-core that could use additional development help.\n* Each of the [containerd projects](https://github.com/containerd) has a list of issues currently being worked on or that need help resolving.\n  - If the issue has not already been assigned to someone or has not made recent progress, and you are interested, please inquire.\n  - If you are interested in starting with a smaller/beginner-level issue, look for issues with an `exp/beginner` tag, for example [containerd/containerd beginner issues.](https://github.com/containerd/containerd/issues?q=is%3Aissue+is%3Aopen+label%3Aexp%2Fbeginner)\n\n## Getting Started\n\nSee our documentation on [containerd.io](https://containerd.io):\n* [for ops and admins](docs/ops.md)\n* [namespaces](docs/namespaces.md)\n* [client options](docs/client-opts.md)\n\nTo get started contributing to containerd, see [CONTRIBUTING](CONTRIBUTING.md).\n\nIf you are interested in trying out containerd see our example at [Getting Started](docs/getting-started.md).\n\n## Nightly builds\n\nThere are nightly builds available for download [here](https://github.com/containerd/containerd/actions?query=workflow%3ANightly).\nBinaries are generated from `main` branch every night for `Linux` and `Windows`.\n\nPlease be aware: nightly builds might have critical bugs, it's not recommended for use in production and no support provided.\n\n## Kubernetes (k8s) CI Dashboard Group\n\nThe [k8s CI dashboard group for containerd](https://testgrid.k8s.io/containerd) contains test results regarding\nthe health of kubernetes when run against main and a number of containerd release branches.\n\n- [containerd-periodics](https://testgrid.k8s.io/containerd-periodic)\n\n## Runtime Requirements\n\nRuntime requirements for containerd are very minimal. Most interactions with\nthe Linux and Windows container feature sets are handled via [runc](https://github.com/opencontainers/runc) and/or\nOS-specific libraries (e.g. [hcsshim](https://github.com/Microsoft/hcsshim) for Microsoft).\nThe current required version of `runc` is described in [RUNC.md](docs/RUNC.md).\n\nThere are specific features\nused by containerd core code and snapshotters that will require a minimum kernel\nversion on Linux. With the understood caveat of distro kernel versioning, a\nreasonable starting point for Linux is a minimum 4.x kernel version.\n\nThe overlay filesystem snapshotter, used by default, uses features that were\nfinalized in the 4.x kernel series. If you choose to use btrfs, there may\nbe more flexibility in kernel version (minimum recommended is 3.18), but will\nrequire the btrfs kernel module and btrfs tools to be installed on your Linux\ndistribution.\n\nTo use Linux checkpoint and restore features, you will need `criu` installed on\nyour system.\n\nBuild requirements for developers are listed in [BUILDING](BUILDING.md).\n\n\n## Supported Registries\n\nAny registry which is compliant with the [OCI Distribution Specification](https://github.com/opencontainers/distribution-spec)\nis supported by containerd.\n\nFor configuring registries, see [registry host configuration documentation](docs/hosts.md)\n\n## Features\n\nFor a detailed overview of containerd's core concepts and the features it supports,\nplease refer to the [FEATURES.MD](./docs/features.md) document.\n\n### Releases and API Stability\n\nPlease see [RELEASES.md](RELEASES.md) for details on versioning and stability\nof containerd components.\n\nDownloadable 64-bit Intel/AMD binaries of all official releases are available on\nour [releases page](https://github.com/containerd/containerd/releases). Binaries\nare published for additional platforms as well; see\n[Platform Support](RELEASES.md#platform-support) for the full list of platforms\nand the level of support for each.\n\nFor other architectures and distribution support, you will find that many\nLinux distributions package their own containerd and provide it across several\narchitectures, such as [Canonical's Ubuntu packaging](https://launchpad.net/ubuntu/bionic/+package/containerd).\n\n#### Enabling command auto-completion\n\nStarting with containerd 1.4, the urfave client feature for auto-creation of bash and zsh\nautocompletion data is enabled. To use the autocomplete feature in a bash shell for example, source\nthe autocomplete/ctr file in your `.bashrc`, or manually like:\n\n```\n$ source ./contrib/autocomplete/ctr\n```\n\n#### Distribution of `ctr` autocomplete for bash and zsh\n\nFor bash, copy the `contrib/autocomplete/ctr` script into\n`/etc/bash_completion.d/` and rename it to `ctr`. The `zsh_autocomplete`\nfile is also available and can be used similarly for zsh users.\n\nProvide documentation to users to `source` this file into their shell if\nyou don't place the autocomplete file in a location where it is automatically\nloaded for the user's shell environment.\n\n### CRI\n\n`cri` is a [containerd](https://containerd.io/) plugin implementation of the Kubernetes [container runtime interface (CRI)](https://github.com/kubernetes/cri-api/blob/master/pkg/apis/runtime/v1/api.proto). With it, you are able to use containerd as the container runtime for a Kubernetes cluster.\n\n![cri](./docs/cri/cri.png)\n\n#### CRI Status\n\n`cri` is a native plugin of containerd. Since containerd 1.1, the cri plugin is built into the release binaries and enabled by default.\n\nThe `cri` plugin has reached GA status, representing that it is:\n* Feature complete\n* Works with Kubernetes 1.10 and above\n* Passes all [CRI validation tests](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-node/cri-validation.md).\n* Passes all [node e2e tests](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-node/e2e-node-tests.md).\n* Passes all [e2e tests](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-testing/e2e-tests.md).\n\nSee results on the containerd k8s [test dashboard](https://testgrid.k8s.io/containerd)\n\n#### Validating Your `cri` Setup\nA Kubernetes incubator project, [cri-tools](https://github.com/kubernetes-sigs/cri-tools), includes programs for exercising CRI implementations. More importantly, cri-tools includes the program `critest` which is used for running [CRI Validation Testing](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-node/cri-validation.md).\n\n#### CRI Guides\n* [Installing with Ansible and Kubeadm](contrib/ansible/README.md)\n* [For Non-Ansible Users, Performing a Custom Installation Using the Release Tarball and Kubeadm](docs/getting-started.md)\n* [CRI Plugin Testing Guide](./docs/cri/testing.md)\n* [Debugging Pods, Containers, and Images with `crictl`](./docs/cri/crictl.md)\n* [Configuring `cri` Plugins](./docs/cri/config.md)\n* [Configuring containerd](https://github.com/containerd/containerd/blob/main/docs/man/containerd-config.8.md)\n\n### Communication\n\nFor async communication and long-running discussions please use issues and pull requests on the GitHub repo.\nThis will be the best place to discuss design and implementation.\n\nFor sync communication catch us in the `#containerd` and `#containerd-dev` Slack channels on Cloud Native Computing Foundation's (CNCF) Slack - `cloud-native.slack.com`. Everyone is welcome to join and chat. [Get Invite to CNCF Slack.](https://slack.cncf.io)\n\nJoin our next community meeting hosted on Zoom. The schedule is posted on the [CNCF Calendar](https://www.cncf.io/calendar/) (search 'containerd' to filter).\n\n### Security audit\n\nSecurity audits for the containerd project are hosted on our website. Please see the [security page at containerd.io](https://containerd.io/security/) for more information.\n\n### Reporting security issues\n\nPlease follow the instructions at [containerd/project](https://github.com/containerd/project/blob/main/SECURITY.md#reporting-a-vulnerability)\n\n## Licenses\n\nThe containerd codebase is released under the [Apache 2.0 license](LICENSE).\nThe README.md file and files in the \"docs\" folder are licensed under the\nCreative Commons Attribution 4.0 International License. You may obtain a\ncopy of the license, titled CC-BY-4.0, at http://creativecommons.org/licenses/by/4.0/.\n\n## Project details\n\n**containerd** is the primary open source project within the broader containerd GitHub organization.\nHowever, all projects within the repo have common maintainership, governance, and contributing\nguidelines which are stored in a `project` repository commonly for all containerd projects.\n\nPlease find all these core project documents, including the:\n * [Project governance](https://github.com/containerd/project/blob/main/GOVERNANCE.md),\n * [Maintainers](https://github.com/containerd/project/blob/main/MAINTAINERS),\n * and [Contributing guidelines](https://github.com/containerd/project/blob/main/CONTRIBUTING.md)\n\ninformation in our [`containerd/project`](https://github.com/containerd/project) repository.\n\n## Adoption\n\nInterested to see who is using containerd? Are you using containerd in a project?\nPlease add yourself via pull request to our [ADOPTERS.md](./ADOPTERS.md) file.\n",
+   "headers": {},
+   "status": 200
+  },
+  "https://raw.githubusercontent.com/containerd/containerd/8f7d548cb917374025d081a24fb5043faea5965f/code-of-conduct.md": {
+   "body": "## containerd Community Code of Conduct\n\ncontainerd follows the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md).\n",
+   "headers": {},
+   "status": 200
+  }
+ },
+ "argv": [
+  "containerd/containerd"
+ ],
+ "recorded": "2026-12-22T14:23:09Z"
+}

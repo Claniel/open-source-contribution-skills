@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Source Contribution Skills for Claude Code, Codex, Cursor and Gemini CLI</title>
+<meta name="description" content="Seven tested Agent Skills for contributing to open source: find a good first issue, check the AI policy, CLA and DCO, find duplicate pull requests, reproduce and fix the bug, prove the fix, write the pull request and handle the review.">
+<link rel="canonical" href="https://claniel.github.io/open-source-contribution-skills/">
+<meta name="theme-color" content="#241a4d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Open Source Contribution Skills">
+<meta property="og:description" content="Fewer and better pull requests. Seven tested Agent Skills from a good first issue to a merged bug fix.">
+<meta property="og:url" content="https://claniel.github.io/open-source-contribution-skills/">
+<meta property="og:image" content="https://claniel.github.io/open-source-contribution-skills/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Open Source Contribution Skills",
+      "description": "Agent Skills (SKILL.md) for contributing to open source projects: good first issues, contribution rules and AI policies, duplicate pull requests, regression tests, evidence, pull request text and reviews. Works with Claude Code, OpenAI Codex, Cursor and Gemini CLI.",
+      "url": "https://claniel.github.io/open-source-contribution-skills/",
+      "codeRepository": "https://github.com/Claniel/open-source-contribution-skills",
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT",
+      "version": "1.0.0",
+      "author": {"@type": "Person", "name": "Claniel", "url": "https://github.com/Claniel"},
+      "keywords": "open source contribution, good first issue, pull request, AI policy, CLA, DCO, regression test, code review, Agent Skills, Claude Code, Codex, Cursor, Gemini CLI"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How do I make my first open source contribution?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Pick a project that you use, find a small confirmed bug, and make sure that nobody works on it. Read CONTRIBUTING, reproduce the bug, write a test that fails, fix it with as few lines as possible, and explain it in a few plain sentences."}},
+        {"@type": "Question", "name": "Can I use AI for open source pull requests?",
+         "acceptedAnswer": {"@type": "Answer", "text": "It depends on the project. Some forbid it, some want it disclosed, many say nothing. Check first, disclose when asked, and only send what you understand yourself."}},
+        {"@type": "Question", "name": "How do I know if there is already a pull request for an issue?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Search for the issue number, for keywords, and for open pull requests that change the same file. Many pull requests never mention the issue number."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root {
+  --paper: #faf7f1; --card: #ffffff; --ink: #221c38; --soft: #5d5674; --line: #e4ddd0; --violet: #5b3fd0; --deep: #241a4d;
+  --coral: #ff7a59; --coral-text: #b83a18; --mint: #1f7a5c; --code: #241a4d; --codetext: #efeaff;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #15112a; --card: #1e1838; --ink: #efeaff; --soft: #b5acd0; --line: #362d5c; --violet: #b9a7ff; --coral-text: #ff9b80; --mint: #6fd3ac; --code: #0f0b21; }
+}
+*, *::before { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+h1, h2, h3, nav, .btn, .tag, footer, summary { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+a { color: var(--violet); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 22px; }
+header { background: var(--deep); color: #efeaff; }
+nav { display: flex; align-items: center; gap: 22px; padding: 18px 0; font-size: 15px; }
+nav a { color: #cfc4ff; text-decoration: none; }
+nav a:hover { color: #fff; }
+nav .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; margin-right: auto; }
+.hero { padding: 54px 0 70px; }
+.hero h1 { font-size: clamp(34px, 6vw, 58px); line-height: 1.06; letter-spacing: -0.03em; margin: 0 0 20px; max-width: 20ch; }
+.hero h1 em { display: block; font-style: normal; color: var(--coral); }
+.hero p { font-size: 20px; color: #d6cdf5; max-width: 62ch; margin: 0 0 28px; }
+.btn { display: inline-block; padding: 12px 22px; border-radius: 999px; font-weight: 650; text-decoration: none; margin: 0 10px 10px 0; }
+.btn.main { background: var(--coral); color: #2b0f06; }
+.btn.main:hover { background: #ff9275; }
+.btn.plain { color: #efeaff; border: 1px solid #6a5ba8; }
+.btn.plain:hover { background: #33276a; }
+section { padding: 56px 0 8px; }
+h2 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 6px; }
+.sub { color: var(--soft); margin: 0 0 26px; }
+.box { position: relative; margin: 0 0 14px; }
+.box span { display: block; font: 600 14px/1.4 system-ui, sans-serif; margin-bottom: 6px; color: var(--soft); }
+pre { margin: 0; background: var(--code); color: var(--codetext); border-radius: 12px; padding: 16px 78px 16px 18px; font: 14px/1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.copy { position: absolute; right: 10px; bottom: 10px; font: 600 12px/1 system-ui, sans-serif; color: #efeaff; background: #4a3a94; border: 0; border-radius: 6px; padding: 8px 10px; cursor: pointer; }
+.copy:hover { background: #5b49b0; }
+ol.path { list-style: none; margin: 0; padding: 0; position: relative; }
+ol.path li:not(:last-child)::after { content: ""; position: absolute; left: 17px; top: 28px; bottom: -4px; width: 4px; background: var(--violet); opacity: .45; }
+ol.path li { position: relative; padding: 0 0 30px 58px; }
+ol.path li::before { content: ""; position: absolute; left: 5px; top: 2px; width: 28px; height: 28px; border-radius: 50%; background: var(--paper); border: 5px solid var(--violet); }
+ol.path li:last-child::before { background: var(--coral); border-color: var(--coral); }
+ol.path h3 { margin: 0; font-size: 19px; }
+ol.path h3 a { text-decoration: none; }
+ol.path h3 a:hover { text-decoration: underline; }
+ol.path p { margin: 4px 0 6px; }
+.ask { color: var(--coral-text); font-style: italic; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display: block; border-radius: 14px; }
+figcaption { color: var(--soft); font-size: 15px; margin-top: 8px; }
+.two { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+.card h3 { margin: 0 0 8px; font-size: 18px; }
+.card ul { margin: 0; padding-left: 20px; }
+.card li { margin-bottom: 6px; }
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 15px 0; font-weight: 600; }
+details p { margin: 0 0 18px; color: var(--soft); }
+footer { margin-top: 60px; border-top: 1px solid var(--line); padding: 26px 0 46px; font-size: 14px; color: var(--soft); }
+@media (max-width: 620px) { nav a:not(.brand) { display: none; } nav a.gh { display: inline !important; } pre { padding-right: 18px; padding-bottom: 50px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="./"><img src="icon.svg" width="30" height="30" alt="">Contribution Skills</a>
+      <a href="#install">Install</a><a href="#path">The skills</a><a href="#tested">Tested</a><a href="#faq">FAQ</a>
+      <a class="gh" href="https://github.com/Claniel/open-source-contribution-skills">GitHub</a>
+    </nav>
+    <div class="hero">
+      <h1>Fewer pull requests. <em>Better ones.</em></h1>
+      <p>Seven tested Agent Skills for open source contribution. They take you from a good first issue to a bug fix that maintainers are happy to merge, and they say stop when a project does not want it. For Claude Code, Codex, Cursor and Gemini CLI.</p>
+      <a class="btn main" href="#install">Install with one line</a><a class="btn plain" href="https://github.com/Claniel/open-source-contribution-skills">Read the code</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<section id="install">
+  <h2>Install</h2>
+  <p class="sub">Plain folders with a <code>SKILL.md</code> and small Python scripts. No packages, no account, no token needed.</p>
+  <div class="box"><span>Claude Code</span><pre>/plugin marketplace add Claniel/open-source-contribution-skills
+/plugin install open-source-contribution@open-source-contribution-skills</pre><button class="copy" type="button">Copy</button></div>
+  <div class="box"><span>Codex, Cursor, Gemini CLI and many more</span><pre>npx skills add Claniel/open-source-contribution-skills</pre><button class="copy" type="button">Copy</button></div>
+</section>
+
+<section id="path">
+  <h2>One path, seven skills</h2>
+  <p class="sub">Use the whole path or only the step you need.</p>
+  <ol class="path">
+    <li><h3><a href="https://github.com/Claniel/open-source-contribution-skills/blob/main/skills/find-good-first-issue/SKILL.md">find-good-first-issue</a></h3><p>Lists the best open bugs of a project and checks one: assigned, claimed, linked pull request, clear enough to start.</p><p class="ask">"Find me a good first issue in this project"</p></li>
+    <li><h3><a href="https://github.com/Claniel/open-source-contribution-skills/blob/main/skills/check-contribution-rules/SKILL.md">check-contribution-rules</a></h3><p>AI policy, CLA, DCO, template, branch, commit style, changelog and tests, with links to the exact lines.</p><p class="ask">"Does this project accept AI generated pull requests?"</p></li>
+    <li><h3><a href="https://github.com/Claniel/open-source-contribution-skills/blob/main/skills/check-duplicate-work/SKILL.md">check-duplicate-work</a></h3><p>Finds pull requests by issue number, keywords and touched files, and fixes that landed without a word.</p><p class="ask">"Is somebody already fixing issue 123?"</p></li>
+    <li><h3><a href="https://github.com/Claniel/open-source-contribution-skills/blob/main/skills/reproduce-and-fix-bug/SKILL.md">reproduce-and-fix-bug</a></h3><p>See the bug, write the failing test, find the cause, change as little as possible.</p><p class="ask">"Reproduce this issue and fix it"</p></li>
+    <li><h3><a href="https://github.com/Claniel/open-source-contribution-skills/blob/main/skills/prove-bug-fix/SKILL.md">prove-bug-fix</a></h3><p>Runs the test on the old and the fixed code in separate worktrees and prints an evidence table.</p><p class="ask">"Does this test really fail without my fix?"</p></li>
+    <li><h3><a href="https://github.com/Claniel/open-source-contribution-skills/blob/main/skills/write-pull-request/SKILL.md">write-pull-request</a></h3><p>A short, honest text in the project's template. A checker finds empty sections, local paths, secrets and filler.</p><p class="ask">"Write the pull request for this branch"</p></li>
+    <li><h3><a href="https://github.com/Claniel/open-source-contribution-skills/blob/main/skills/handle-pr-review/SKILL.md">handle-pr-review</a></h3><p>Shows what waits for you, helps with reviews, failing checks, silence and a friendly no.</p><p class="ask">"The maintainer asked for changes, what now?"</p></li>
+  </ol>
+</section>
+
+<section aria-labelledby="demo-h">
+  <h2 id="demo-h">What it looks like</h2>
+  <p class="sub">Real output on public projects and on the practice project.</p>
+  <figure><img src="demo.svg" alt="Terminal output of three scripts: contribution rules with a quoted AI policy, a duplicate pull request, and a before and after table for a bug fix."><figcaption>Shortened, not edited.</figcaption></figure>
+</section>
+
+<section>
+  <div class="two">
+    <div class="card"><h3>It will not</h3><ul><li>work around a project that forbids AI help</li><li>sign a CLA or a DCO for you</li><li>send pull requests in bulk</li><li>write anything to GitHub by itself</li></ul></div>
+    <div class="card" id="tested"><h3>It is tested with</h3><ul><li>ten real test runners, from pytest to maven</li><li>a practice project with a planted bug</li><li>recorded and live answers of the GitHub API</li><li>real installs with Claude Code, the skills CLI and Gemini CLI</li></ul></div>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <details><summary>How do I make my first open source contribution?</summary><p>Pick a project that you use, find a small confirmed bug, and make sure that nobody works on it. Read CONTRIBUTING, reproduce the bug, write a test that fails, fix it with as few lines as possible, and explain it in a few plain sentences.</p></details>
+  <details><summary>Can I use AI for open source pull requests?</summary><p>It depends on the project. Some forbid it, some want it disclosed, many say nothing. Check first, disclose when asked, and only send what you understand yourself.</p></details>
+  <details><summary>How do I know if there is already a pull request for an issue?</summary><p>Search for the issue number, for keywords, and for open pull requests that change the same file. Many pull requests never mention the issue number.</p></details>
+  <details><summary>I am a maintainer. What do I get from this?</summary><p>Link it for contributors who use coding agents, and write down your AI policy. Tools can only follow what is written.</p></details>
+</section>
+</main>
+<footer><div class="wrap">MIT licensed. <a href="https://github.com/Claniel/open-source-contribution-skills">Source on GitHub</a> · <a href="https://github.com/Claniel/open-source-contribution-skills/issues">Report a problem</a></div></footer>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    navigator.clipboard.writeText(b.parentElement.querySelector("pre").textContent.trim()).then(function () {
+      b.textContent = "Copied";
+      setTimeout(function () { b.textContent = "Copy"; }, 1500);
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+{
+ "answers": {
+  "https://api.github.com/repos/Textualize/rich": {
+   "body": {
+    "archived": false,
+    "created_at": "2019-11-10T15:28:09Z",
+    "default_branch": "main",
+    "fork": false,
+    "full_name": "Textualize/rich",
+    "has_pull_requests": true,
+    "html_url": "https://github.com/Textualize/rich",
+    "id": 220809393,
+    "mirror_url": null,
+    "name": "rich",
+    "pull_request_creation_policy": "collaborators_only",
+    "updated_at": "2026-12-22T14:01:20Z",
+    "url": "https://api.github.com/repos/Textualize/rich"
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/Textualize/rich/issues/4245": {
+   "body": {
+    "assignees": [],
+    "author_association": "NONE",
+    "body": "- [x] I checked the Rich text documentation and searched open and closed issues for this behavior.\n- [x] I could not find it in the FAQ.\n\n**Describe the bug**\n\nA style start before the beginning of a `Text` value makes a later slice hang. This also happens with `stylize_before`.\n\n```python\nfrom rich.text import Text\n\ntext = Text(\"abc\")\ntext.stylize(\"red\", -4)\nprint(text[1:])  # does not return\n```\n\nWith `-3` instead of `-4`, the slice returns `bc`. With `-4`, `text.spans` contains `Span(-1, 3, \"red\")` and the slice did not complete in a bounded 2-second subprocess. I also reproduced the hang with `stylize_before(\"red\", -4)`.\n\n**Expected behavior**\n\nSlicing should finish, either by clipping an out-of-range style span or by rejecting the invalid start.\n\n**Platform**\n\nWindows 11, CPython 3.14.8, Rich 15.0.0 from main commit `9d8f9a372cc5916fd4781fec207ced7ddac2f08f`. No terminal rendering is needed to reproduce this.",
+    "closed_at": null,
+    "comments": 1,
+    "created_at": "2026-11-01T01:18:59Z",
+    "html_url": "https://github.com/Textualize/rich/issues/4245",
+    "id": 6141875371,
+    "labels": [
+     {
+      "id": 2200581776,
+      "name": "Needs triage",
+      "url": "https://api.github.com/repos/Textualize/rich/labels/Needs%20triage"
+     }
+    ],
+    "locked": false,
+    "number": 4245,
+    "state": "open",
+    "state_reason": null,
+    "status": {
+     "id": 8,
+     "name": "In review"
+    },
+    "title": "[BUG] Out-of-range negative style start hangs Text slicing",
+    "type": null,
+    "updated_at": "2026-12-13T10:48:30Z",
+    "url": "https://api.github.com/repos/Textualize/rich/issues/4245",
+    "user": {
+     "login": "person-1",
+     "type": "User"
+    }
+   },
+   "headers": {},
+   "status": 200
+  },
+  "https://api.github.com/repos/Textualize/rich/issues/4245/timeline?per_page=100": {
+   "body": [
+    {
+     "commit_id": null,
+     "commit_url": null,
+     "created_at": "2026-11-01T01:19:00Z",
+     "event": "labeled",
+     "id": 34807614613,
+     "url": "https://api.github.com/repos/Textualize/rich/issues/events/34807614613"
+    },
+    {
+     "author_association": "NONE",
+     "body": "I reproduced this bug and prepared a minimal fix that clamps out-of-range negative style start indices to zero in both `Text.stylize()` and `Text.stylize_before()`.\n\nThe original reproduction hangs, while all 9 focused regression tests pass with the patch.\n\nThe investigation and implementation were AI-assisted using ChatGPT (GPT-6). The reproduction and targeted tests were executed locally.\n\nPer the project's AI contribution policy, would @person-3 approve this approach for a PR? I can submit the patch and regression tests after approval.",
+     "created_at": "2026-11-02T03:43:43Z",
+     "event": "commented",
+     "html_url": "https://github.com/Textualize/rich/issues/4245#issuecomment-6568524623",
+     "id": 6568524623,
+     "updated_at": "2026-11-02T03:43:43Z",
+     "url": "https://api.github.com/repos/Textualize/rich/issues/comments/6568524623",
+     "user": {
+      "login": "person-2",
+      "type": "User"
+     }
+    },
+    {
+     "commit_id": null,
+     "commit_url": null,
+     "created_at": "2026-11-02T03:43:45Z",
+     "event": "mentioned",
+     "id": 34872476352,
+     "url": "https://api.github.com/repos/Textualize/rich/issues/events/34872476352"
+    },
+    {
+     "commit_id": null,
+     "commit_url": null,
+     "created_at": "2026-11-02T03:43:46Z",
+     "event": "subscribed",
+     "id": 34872476662,
+     "url": "https://api.github.com/repos/Textualize/rich/issues/events/34872476662"
+    },
+    {
+     "commit_id": "b68936723670c8f5a2750a2b2334480bc4a7390e",
+     "commit_url": "https://api.github.com/repos/jasonshao116/rich/commits/b68936723670c8f5a2750a2b2334480bc4a7390e",
+     "created_at": "2026-11-20T00:57:50Z",
+     "event": "referenced",
+     "id": 36718786786,
+     "url": "https://api.github.com/repos/Textualize/rich/issues/events/36718786786"
+    },
+    {
+     "created_at": "2026-12-13T10:48:29Z",
+     "event": "cross-referenced",
+     "source": {
+      "issue": {
+       "assignees": [],
+       "author_association": "COLLABORATOR",
+       "body": "## Type of changes\n\n- [x] Bug fix\n- [ ] New feature\n- [ ] Documentation / docstrings\n- [x] Tests\n- [ ] Other\n\n## AI?\n\n- [x] AI was used to generate this PR\n\n## Checklist\n\n- [x] I've run the latest [black](https://github.com/psf/black) with default args on new code.\n- [x] I've updated CHANGELOG.md and CONTRIBUTORS.md where appropriate (see note about typos above).\n- [x] I've added tests for new code.\n- [x] I accept that @person-3 may be pedantic in the code review.\n\n## Description\n\nFixes #4245.\n\n`Text.stylize` and `Text.stylize_before` normalise a negative `start` with `length + start`, but a start before the beginning of the text stayed negative (e.g. `Text(\"abc\").stylize(\"red\", -4)` gave `Span(-1, 3)`). `Text.divide` bisects assuming span starts are non-negative, so slicing such a text looped forever.\n\nThis clamps the normalised start to 0, matching slice semantics (`\"abc\"[-4:] == \"abc\"`). Spans whose start is already within range are unaffected.\n\nAdded a test for both methods covering the span and a subsequent slice. Full test suite, black and mypy pass.\n",
+       "closed_at": null,
+       "comments": 3,
+       "created_at": "2026-12-13T10:48:28Z",
+       "draft": false,
+       "html_url": "https://github.com/Textualize/rich/pull/4287",
+       "id": 6979317423,
+       "labels": [],
+       "locked": false,
+       "number": 4287,
+       "pull_request": {
+        "html_url": "https://github.com/Textualize/rich/pull/4287",
+        "merged_at": null,
+        "url": "https://api.github.com/repos/Textualize/rich/pulls/4287"
+       },
+       "repository": {
+        "full_name": "Textualize/rich"
+       },
+       "state": "open",
+       "state_reason": null,
+       "title": "Clamp negative stylize start to the beginning of the text",
+       "type": null,
+       "updated_at": "2026-12-16T11:06:16Z",
+       "url": "https://api.github.com/repos/Textualize/rich/issues/4287",
+       "user": {
+        "login": "person-5",
+        "type": "User"
+       }
+      },
+      "type": "issue"
+     },
+     "updated_at": "2026-12-13T10:48:29Z"
+    }
+   ],
+   "headers": {},
+   "status": 200
+  }
+ },
+ "argv": [
+  "check",
+  "Textualize/rich#4245"
+ ],
+ "recorded": "2026-12-22T13:49:12Z"
+}
